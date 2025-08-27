@@ -33,6 +33,28 @@ import org.springframework.boot.micrometer.metrics.autoconfigure.export.properti
  */
 public class StatsdPropertiesConfigAdapter extends PropertiesConfigAdapter<StatsdProperties> implements StatsdConfig {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StatsdPropertiesConfigAdapter
+	 *
+	 * - 继承: PropertiesConfigAdapter<StatsdProperties>
+	 *
+	 * - 实现/混入: StatsdConfig
+	 *
+	 * - 关联类型: StatsdConfig, StatsdFlavor, StatsdProtocol, PropertiesConfigAdapter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StatsdPropertiesConfigAdapter - 继承:
+	 * PropertiesConfigAdapter<StatsdProperties> - 实现/混入: StatsdConfig - 关联类型:
+	 * StatsdConfig, StatsdFlavor, StatsdProtocol, PropertiesConfigAdapter - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	public StatsdPropertiesConfigAdapter(StatsdProperties properties) {
 		super(properties);
 	}

@@ -29,6 +29,28 @@ import org.springframework.web.servlet.mvc.method.annotation.ResponseEntityExcep
 @ControllerAdvice(basePackageClasses = SomeController.class)
 public class MyControllerAdvice extends ResponseEntityExceptionHandler {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyControllerAdvice
+	 *
+	 * - 继承: ResponseEntityExceptionHandler
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: HttpStatus, ResponseEntity, ControllerAdvice, ExceptionHandler,
+	 * ResponseBody, ResponseEntityExceptionHandler
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyControllerAdvice - 继承: ResponseEntityExceptionHandler - 实现/混入: 无 -
+	 * 关联类型: HttpStatus, ResponseEntity, ControllerAdvice, ExceptionHandler, ResponseBody,
+	 * ResponseEntityExceptionHandler - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@ResponseBody
 	@ExceptionHandler(MyException.class)
 	public ResponseEntity<?> handleControllerException(HttpServletRequest request, Throwable ex) {

@@ -42,6 +42,29 @@ import org.springframework.util.ObjectUtils;
  */
 public class ParentAwareNamingStrategy extends MetadataNamingStrategy implements ApplicationContextAware {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ParentAwareNamingStrategy
+	 *
+	 * - 继承: MetadataNamingStrategy
+	 *
+	 * - 实现/混入: ApplicationContextAware
+	 *
+	 * - 关联类型: BeansException, ApplicationContext, ApplicationContextAware,
+	 * JmxAttributeSource, MetadataNamingStrategy, JmxUtils, ObjectNameManager, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ParentAwareNamingStrategy - 继承: MetadataNamingStrategy - 实现/混入:
+	 * ApplicationContextAware - 关联类型: BeansException, ApplicationContext,
+	 * ApplicationContextAware, JmxAttributeSource, MetadataNamingStrategy, JmxUtils,
+	 * ObjectNameManager, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@SuppressWarnings("NullAway.Init")
 	private ApplicationContext applicationContext;
 

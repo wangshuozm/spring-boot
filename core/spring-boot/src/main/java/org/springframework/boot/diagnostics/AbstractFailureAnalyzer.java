@@ -31,6 +31,26 @@ import org.springframework.util.Assert;
  */
 public abstract class AbstractFailureAnalyzer<T extends Throwable> implements FailureAnalyzer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractFailureAnalyzer
+	 *
+	 * - 继承: Throwable>
+	 *
+	 * - 实现/混入: FailureAnalyzer
+	 *
+	 * - 关联类型: ResolvableType, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractFailureAnalyzer - 继承: Throwable> - 实现/混入: FailureAnalyzer -
+	 * 关联类型: ResolvableType, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public @Nullable FailureAnalysis analyze(Throwable failure) {
 		T cause = findCause(failure, getCauseType());

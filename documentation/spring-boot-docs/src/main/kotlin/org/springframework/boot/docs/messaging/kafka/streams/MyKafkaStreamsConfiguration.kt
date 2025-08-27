@@ -28,7 +28,14 @@ import org.springframework.kafka.annotation.EnableKafkaStreams
 @Suppress("UNUSED_PARAMETER")
 @Configuration(proxyBeanMethods = false)
 @EnableKafkaStreams
-class MyKafkaStreamsConfiguration {
+class MyKafkaStreamsConfiguration {    /* 中文注释-类关系
+  - 类名: MyKafkaStreamsConfiguration
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: Bean, Configuration, EnableKafkaStreams
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Bean
 	@Suppress("DEPRECATION")

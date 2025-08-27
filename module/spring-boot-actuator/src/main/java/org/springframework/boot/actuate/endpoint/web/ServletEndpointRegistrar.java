@@ -55,6 +55,28 @@ import org.springframework.util.StringUtils;
 @SuppressWarnings("removal")
 public class ServletEndpointRegistrar implements ServletContextInitializer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ServletEndpointRegistrar
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ServletContextInitializer
+	 *
+	 * - 关联类型: Access, EndpointAccessResolver, ServletContextInitializer, Assert,
+	 * StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ServletEndpointRegistrar - 继承: 无 - 实现/混入: ServletContextInitializer
+	 * - 关联类型: Access, EndpointAccessResolver, ServletContextInitializer, Assert,
+	 * StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Set<String> READ_ONLY_ACCESS_REQUEST_METHODS = Set.of("GET", "HEAD");
 
 	private static final Log logger = LogFactory.getLog(ServletEndpointRegistrar.class);

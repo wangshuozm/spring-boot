@@ -31,6 +31,27 @@ import org.springframework.core.env.ConfigurableEnvironment;
  */
 public class RandomValuePropertySourceEnvironmentPostProcessor implements EnvironmentPostProcessor, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RandomValuePropertySourceEnvironmentPostProcessor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: EnvironmentPostProcessor, Ordered
+	 *
+	 * - 关联类型: SpringApplication, DeferredLogFactory, Ordered, ConfigurableEnvironment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RandomValuePropertySourceEnvironmentPostProcessor - 继承: 无 - 实现/混入:
+	 * EnvironmentPostProcessor, Ordered - 关联类型: SpringApplication, DeferredLogFactory,
+	 * Ordered, ConfigurableEnvironment - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * The default order of this post-processor.
 	 */

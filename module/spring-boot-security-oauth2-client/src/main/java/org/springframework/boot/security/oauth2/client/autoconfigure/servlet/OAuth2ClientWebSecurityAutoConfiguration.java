@@ -52,6 +52,30 @@ import static org.springframework.security.config.Customizer.withDefaults;
 @ConditionalOnWebApplication(type = Type.SERVLET)
 public final class OAuth2ClientWebSecurityAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OAuth2ClientWebSecurityAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * ConditionalOnMissingBean, ConditionalOnWebApplication, Type,
+	 * ConditionalOnDefaultWebSecurity, ManagementWebSecurityAutoConfiguration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OAuth2ClientWebSecurityAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * AutoConfiguration, ConditionalOnBean, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnWebApplication, Type, ConditionalOnDefaultWebSecurity,
+	 * ManagementWebSecurityAutoConfiguration - 说明: 该类通过继承/实现与相关类型建立关系，且在成员 /方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnMissingBean
 	OAuth2AuthorizedClientRepository authorizedClientRepository(OAuth2AuthorizedClientService authorizedClientService) {

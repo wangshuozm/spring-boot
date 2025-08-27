@@ -39,6 +39,26 @@ import org.springframework.util.Assert;
 @FunctionalInterface
 public interface WritableJson {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WritableJson
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: WritableResource, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WritableJson - 继承: 无 - 实现/混入: 无 - 关联类型: WritableResource, Assert -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Write the JSON to the provided {@link Appendable}.
 	 * @param out the {@link Appendable} to receive the JSON

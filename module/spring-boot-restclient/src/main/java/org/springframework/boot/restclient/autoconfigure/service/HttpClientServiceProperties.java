@@ -33,6 +33,27 @@ import org.springframework.boot.restclient.autoconfigure.AbstractRestClientPrope
 @ConfigurationProperties("spring.http.client.service")
 public class HttpClientServiceProperties extends AbstractRestClientProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HttpClientServiceProperties
+	 *
+	 * - 继承: AbstractRestClientProperties
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, AbstractRestClientProperties
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HttpClientServiceProperties - 继承: AbstractRestClientProperties -
+	 * 实现/混入: 无 - 关联类型: ConfigurationProperties, AbstractRestClientProperties - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Group settings.
 	 */

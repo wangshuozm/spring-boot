@@ -64,6 +64,31 @@ import org.springframework.util.StringUtils;
 @EnableConfigurationProperties(PrometheusProperties.class)
 public final class PrometheusMetricsExportAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PrometheusMetricsExportAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Clock, PrometheusConfig, PrometheusMeterRegistry, ObjectProvider,
+	 * ConditionalOnAvailableEndpoint, PrometheusPushGatewayManager,
+	 * PrometheusScrapeEndpoint, AutoConfiguration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PrometheusMetricsExportAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * Clock, PrometheusConfig, PrometheusMeterRegistry, ObjectProvider,
+	 * ConditionalOnAvailableEndpoint, PrometheusPushGatewayManager,
+	 * PrometheusScrapeEndpoint, AutoConfiguration - 说明: 该类通过继承/实现与相关类型建立关系，且在成员
+	 * /方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnMissingBean
 	PrometheusConfig prometheusConfig(PrometheusProperties prometheusProperties) {

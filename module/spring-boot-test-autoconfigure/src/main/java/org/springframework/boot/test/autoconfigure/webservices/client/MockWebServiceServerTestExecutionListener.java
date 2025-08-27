@@ -33,6 +33,29 @@ import org.springframework.ws.test.client.MockWebServiceServer;
  */
 public class MockWebServiceServerTestExecutionListener extends AbstractTestExecutionListener {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MockWebServiceServerTestExecutionListener
+	 *
+	 * - 继承: AbstractTestExecutionListener
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ApplicationContext, Ordered, TestContext, TestExecutionListener,
+	 * AbstractTestExecutionListener, ClassUtils, MockWebServiceServer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MockWebServiceServerTestExecutionListener - 继承:
+	 * AbstractTestExecutionListener - 实现/混入: 无 - 关联类型: ApplicationContext, Ordered,
+	 * TestContext, TestExecutionListener, AbstractTestExecutionListener, ClassUtils,
+	 * MockWebServiceServer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final boolean MOCK_SERVER_PRESENT = ClassUtils.isPresent(
 			"org.springframework.ws.test.client.MockWebServiceServer",
 			MockWebServiceServerTestExecutionListener.class.getClassLoader());

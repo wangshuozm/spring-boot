@@ -32,6 +32,26 @@ import org.springframework.cache.Cache;
 @FunctionalInterface
 public interface CacheMeterBinderProvider<C extends Cache> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CacheMeterBinderProvider
+	 *
+	 * - 继承: Cache>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Tag, MeterBinder, Cache
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CacheMeterBinderProvider - 继承: Cache> - 实现/混入: 无 - 关联类型: Tag,
+	 * MeterBinder, Cache - 说明: 该类通过继承/实现与相关类型建立关系，且在成员 /方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Return the {@link MeterBinder} managing the specified {@link Cache} or {@code null}
 	 * if the specified {@link Cache} is not supported.

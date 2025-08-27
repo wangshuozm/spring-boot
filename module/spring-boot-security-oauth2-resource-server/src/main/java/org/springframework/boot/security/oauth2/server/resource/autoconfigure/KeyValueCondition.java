@@ -31,6 +31,29 @@ import org.springframework.util.StringUtils;
  */
 class KeyValueCondition extends SpringBootCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: KeyValueCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionMessage, ConditionOutcome, SpringBootCondition, ConditionContext,
+	 * Environment, AnnotatedTypeMetadata, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: KeyValueCondition - 继承: SpringBootCondition - 实现/混入: 无 - 关联类型:
+	 * ConditionMessage, ConditionOutcome, SpringBootCondition, ConditionContext,
+	 * Environment, AnnotatedTypeMetadata, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public ConditionOutcome getMatchOutcome(ConditionContext context, AnnotatedTypeMetadata metadata) {
 		ConditionMessage.Builder message = ConditionMessage.forCondition("Public Key Value Condition");

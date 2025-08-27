@@ -69,6 +69,29 @@ import org.springframework.util.StringUtils;
  */
 final class ModifiedClassPathClassLoader extends URLClassLoader {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ModifiedClassPathClassLoader
+	 *
+	 * - 继承: URLClassLoader
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: MergedAnnotation, MergedAnnotations, AntPathMatcher, ClassUtils,
+	 * ConcurrentReferenceHashMap, ObjectUtils, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ModifiedClassPathClassLoader - 继承: URLClassLoader - 实现/混入: 无 - 关联类型:
+	 * MergedAnnotation, MergedAnnotations, AntPathMatcher, ClassUtils,
+	 * ConcurrentReferenceHashMap, ObjectUtils, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Map<List<AnnotatedElement>, ModifiedClassPathClassLoader> cache = new ConcurrentReferenceHashMap<>();
 
 	private static final Pattern INTELLIJ_CLASSPATH_JAR_PATTERN = Pattern.compile(".*classpath(\\d+)?\\.jar");

@@ -54,6 +54,27 @@ import org.springframework.boot.buildpack.platform.socket.UnixDomainSocket;
  */
 final class LocalHttpClientTransport extends HttpClientTransport {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LocalHttpClientTransport
+	 *
+	 * - 继承: HttpClientTransport
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ResolvedDockerHost, NamedPipeSocket, UnixDomainSocket
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LocalHttpClientTransport - 继承: HttpClientTransport - 实现/混入: 无 -
+	 * 关联类型: ResolvedDockerHost, NamedPipeSocket, UnixDomainSocket - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String DOCKER_SCHEME = "docker";
 
 	private static final int DEFAULT_DOCKER_PORT = 2376;

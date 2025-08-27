@@ -27,6 +27,26 @@ import org.testcontainers.utility.MountableFile;
  */
 public class MailpitContainer extends GenericContainer<MailpitContainer> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MailpitContainer
+	 *
+	 * - 继承: GenericContainer<MailpitContainer>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MailpitContainer - 继承: GenericContainer<MailpitContainer> - 实现/混入: 无
+	 * - 关联类型: 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final int DEFAULT_SMTP_PORT = 1025;
 
 	private static final int DEFAULT_POP3_PORT = 1110;

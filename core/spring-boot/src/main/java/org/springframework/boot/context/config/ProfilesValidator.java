@@ -40,6 +40,28 @@ import org.springframework.util.StringUtils;
  */
 final class ProfilesValidator implements BindHandler {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ProfilesValidator
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BindHandler
+	 *
+	 * - 关联类型: BindContext, BindHandler, Bindable, Binder, ConfigurationPropertyName,
+	 * Assert, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ProfilesValidator - 继承: 无 - 实现/混入: BindHandler - 关联类型: BindContext,
+	 * BindHandler, Bindable, Binder, ConfigurationPropertyName, Assert, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String ALLOWED_CHARS = "-_.+@";
 
 	private final boolean validate;

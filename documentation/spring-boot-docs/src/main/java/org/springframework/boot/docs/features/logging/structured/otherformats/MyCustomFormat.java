@@ -22,6 +22,27 @@ import org.springframework.boot.logging.structured.StructuredLogFormatter;
 
 class MyCustomFormat implements StructuredLogFormatter<ILoggingEvent> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyCustomFormat
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: StructuredLogFormatter<ILoggingEvent>
+	 *
+	 * - 关联类型: StructuredLogFormatter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyCustomFormat - 继承: 无 - 实现/混入:
+	 * StructuredLogFormatter<ILoggingEvent> - 关联类型: StructuredLogFormatter - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public String format(ILoggingEvent event) {
 		return "time=" + event.getInstant() + " level=" + event.getLevel() + " message=" + event.getMessage() + "\n";

@@ -31,6 +31,27 @@ import org.springframework.util.ReflectionUtils;
  */
 class ClearCachesApplicationListener implements ApplicationListener<ContextRefreshedEvent> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ClearCachesApplicationListener
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationListener<ContextRefreshedEvent>
+	 *
+	 * - 关联类型: ApplicationListener, ContextRefreshedEvent, ReflectionUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ClearCachesApplicationListener - 继承: 无 - 实现/混入: ApplicationListener<
+	 * ContextRefreshedEvent> - 关联类型: ApplicationListener, ContextRefreshedEvent,
+	 * ReflectionUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void onApplicationEvent(ContextRefreshedEvent event) {
 		ReflectionUtils.clearCache();

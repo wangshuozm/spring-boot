@@ -28,6 +28,27 @@ import org.springframework.web.filter.FormContentFilter;
  */
 public class OrderedFormContentFilter extends FormContentFilter implements OrderedFilter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OrderedFormContentFilter
+	 *
+	 * - 继承: FormContentFilter
+	 *
+	 * - 实现/混入: OrderedFilter
+	 *
+	 * - 关联类型: Ordered, FormContentFilter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OrderedFormContentFilter - 继承: FormContentFilter - 实现/混入:
+	 * OrderedFilter - 关联类型: Ordered, FormContentFilter - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Higher order to ensure the filter is applied before Spring Security.
 	 */

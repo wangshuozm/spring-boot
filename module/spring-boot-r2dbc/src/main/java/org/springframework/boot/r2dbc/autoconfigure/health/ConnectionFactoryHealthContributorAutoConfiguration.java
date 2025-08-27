@@ -45,6 +45,35 @@ import org.springframework.context.annotation.Bean;
 public final class ConnectionFactoryHealthContributorAutoConfiguration
 		extends CompositeReactiveHealthContributorConfiguration<ConnectionFactoryHealthIndicator, ConnectionFactory> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConnectionFactoryHealthContributorAutoConfiguration
+	 *
+	 * - 继承:
+	 * CompositeReactiveHealthContributorConfiguration<ConnectionFactoryHealthIndicator
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurableListableBeanFactory, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * ConditionalOnMissingBean, CompositeReactiveHealthContributorConfiguration,
+	 * ConditionalOnEnabledHealthIndicator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: ConnectionFactoryHealthContributorAutoConfiguration - 继承:
+	 * CompositeReactiveHealthContributorConfiguration < ConnectionFactoryHealthIndicator
+	 * - 实现 / 混入: 无 - 关联类型: ConfigurableListableBeanFactory, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * ConditionalOnMissingBean, CompositeReactiveHealthContributorConfiguration,
+	 * ConditionalOnEnabledHealthIndicator - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 /
+	 * 方法中组合使用导入类型。
+	 */
+
 	ConnectionFactoryHealthContributorAutoConfiguration() {
 		super(ConnectionFactoryHealthIndicator::new);
 	}

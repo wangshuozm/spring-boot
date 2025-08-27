@@ -53,6 +53,30 @@ import org.springframework.web.multipart.support.StandardServletMultipartResolve
 @EnableConfigurationProperties(MultipartProperties.class)
 public final class MultipartAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MultipartAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AutoConfiguration, EnableAutoConfiguration, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass, ConditionalOnMissingBean, ConditionalOnWebApplication, Type,
+	 * EnableConfigurationProperties
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MultipartAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * AutoConfiguration, EnableAutoConfiguration, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass, ConditionalOnMissingBean, ConditionalOnWebApplication, Type,
+	 * EnableConfigurationProperties - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Well-known name for the MultipartResolver object in the bean factory for this
 	 * namespace.

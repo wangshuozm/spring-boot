@@ -18,7 +18,14 @@ package org.springframework.boot.docs.web.servlet.springmvc
 
 import org.springframework.data.repository.CrudRepository
 
-interface CustomerRepository : CrudRepository<Customer, Long> {
+interface CustomerRepository : CrudRepository<Customer, Long> {    /* 中文注释-类关系
+  - 类名: CustomerRepository
+  - 继承: CrudRepository<Customer, Long>
+  - 实现/混入: 无
+  - 关联类型: CrudRepository
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	fun findByUser(user: User?): List<Customer>?
 

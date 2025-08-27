@@ -32,6 +32,26 @@ import org.apache.maven.shared.artifact.filter.collection.AbstractArtifactFeatur
  */
 public class MatchingGroupIdFilter extends AbstractArtifactFeatureFilter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MatchingGroupIdFilter
+	 *
+	 * - 继承: AbstractArtifactFeatureFilter
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MatchingGroupIdFilter - 继承: AbstractArtifactFeatureFilter - 实现/混入: 无
+	 * - 关联类型: 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new instance with the CSV groupId values that should be excluded.
 	 * @param exclude the group values to exclude

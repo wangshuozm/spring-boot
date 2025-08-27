@@ -30,6 +30,27 @@ import org.springframework.boot.web.servlet.ServletContextInitializer;
 @FunctionalInterface
 public interface ServletWebServerFactory extends WebServerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ServletWebServerFactory
+	 *
+	 * - 继承: WebServerFactory
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: WebServer, WebServerFactory, ServletContextInitializer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ServletWebServerFactory - 继承: WebServerFactory - 实现/混入: 无 - 关联类型:
+	 * WebServer, WebServerFactory, ServletContextInitializer - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Gets a new fully configured but paused {@link WebServer} instance. Clients should
 	 * not be able to connect to the returned server until {@link WebServer#start()} is

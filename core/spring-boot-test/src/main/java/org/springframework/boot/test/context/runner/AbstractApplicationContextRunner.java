@@ -112,6 +112,32 @@ import org.springframework.util.CollectionUtils;
  */
 public abstract class AbstractApplicationContextRunner<SELF extends AbstractApplicationContextRunner<SELF, C, A>, C extends ConfigurableApplicationContext, A extends ApplicationContextAssertProvider<C>> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractApplicationContextRunner
+	 *
+	 * - 继承: AbstractApplicationContextRunner<SELF
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeanDefinition, BeanDefinitionCustomizer, ConfigurableListableBeanFactory,
+	 * AbstractAutowireCapableBeanFactory, BeanDefinitionRegistry, BeanNameGenerator,
+	 * DefaultListableBeanFactory, Configurations
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: AbstractApplicationContextRunner - 继承:
+	 * AbstractApplicationContextRunner < SELF - 实现 / 混入: 无 - 关联类型: BeanDefinition,
+	 * BeanDefinitionCustomizer, ConfigurableListableBeanFactory,
+	 * AbstractAutowireCapableBeanFactory, BeanDefinitionRegistry, BeanNameGenerator,
+	 * DefaultListableBeanFactory, Configurations - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 /
+	 * 方法中组合使用导入类型。
+	 */
+
 	private final RunnerConfiguration<C> runnerConfiguration;
 
 	private final Function<RunnerConfiguration<C>, SELF> instanceFactory;

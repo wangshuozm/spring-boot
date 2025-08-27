@@ -33,6 +33,27 @@ import org.springframework.http.server.reactive.ServerHttpResponse;
  */
 class RecordableServerHttpResponse implements RecordableHttpResponse {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RecordableServerHttpResponse
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: RecordableHttpResponse
+	 *
+	 * - 关联类型: RecordableHttpResponse, HttpStatus, ServerHttpResponse
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RecordableServerHttpResponse - 继承: 无 - 实现/混入: RecordableHttpResponse
+	 * - 关联类型: RecordableHttpResponse, HttpStatus, ServerHttpResponse - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final int status;
 
 	private final Map<String, List<String>> headers;

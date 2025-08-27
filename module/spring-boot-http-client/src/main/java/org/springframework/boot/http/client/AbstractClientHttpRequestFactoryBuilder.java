@@ -38,6 +38,28 @@ import org.springframework.util.Assert;
 abstract class AbstractClientHttpRequestFactoryBuilder<T extends ClientHttpRequestFactory>
 		implements ClientHttpRequestFactoryBuilder<T> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractClientHttpRequestFactoryBuilder
+	 *
+	 * - 继承: ClientHttpRequestFactory>
+	 *
+	 * - 实现/混入: ClientHttpRequestFactoryBuilder<T>
+	 *
+	 * - 关联类型: LambdaSafe, ClientHttpRequestFactory, Contract, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractClientHttpRequestFactoryBuilder - 继承:
+	 * ClientHttpRequestFactory> - 实现/混入: ClientHttpRequestFactoryBuilder<T> - 关联类型:
+	 * LambdaSafe, ClientHttpRequestFactory, Contract, Assert - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final List<Consumer<T>> customizers;
 
 	protected AbstractClientHttpRequestFactoryBuilder(@Nullable List<Consumer<T>> customizers) {

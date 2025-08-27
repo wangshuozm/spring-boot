@@ -42,6 +42,29 @@ import org.springframework.security.oauth2.client.registration.ClientRegistratio
 		ReactiveOAuth2ClientConfigurations.ReactiveOAuth2AuthorizedClientServiceConfiguration.class })
 public final class ReactiveOAuth2ClientAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ReactiveOAuth2ClientAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Flux, AutoConfiguration, EnableAutoConfiguration, ConditionalOnClass,
+	 * ConditionalOnWebApplication, Type, NoneNestedConditions, Conditional
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ReactiveOAuth2ClientAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * Flux, AutoConfiguration, EnableAutoConfiguration, ConditionalOnClass,
+	 * ConditionalOnWebApplication, Type, NoneNestedConditions, Conditional - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	static class NonServletApplicationCondition extends NoneNestedConditions {
 
 		NonServletApplicationCondition() {

@@ -32,6 +32,29 @@ import org.springframework.data.jdbc.repository.config.AbstractJdbcConfiguration
  */
 public final class DataJdbcTypeExcludeFilter extends StandardAnnotationCustomizableTypeExcludeFilter<DataJdbcTest> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DataJdbcTypeExcludeFilter
+	 *
+	 * - 继承: StandardAnnotationCustomizableTypeExcludeFilter<DataJdbcTest>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: TypeExcludeFilter, StandardAnnotationCustomizableTypeExcludeFilter,
+	 * AbstractJdbcConfiguration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DataJdbcTypeExcludeFilter - 继承:
+	 * StandardAnnotationCustomizableTypeExcludeFilter <DataJdbcTest> - 实现/混入: 无 - 关联类型:
+	 * TypeExcludeFilter, StandardAnnotationCustomizableTypeExcludeFilter,
+	 * AbstractJdbcConfiguration - 说明: 该类通过继承/ 实现与相关类型建立关系， 且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final Set<Class<?>> DEFAULT_INCLUDES = Collections.singleton(AbstractJdbcConfiguration.class);
 
 	DataJdbcTypeExcludeFilter(Class<?> testClass) {

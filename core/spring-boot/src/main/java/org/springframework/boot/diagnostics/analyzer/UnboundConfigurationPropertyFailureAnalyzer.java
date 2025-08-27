@@ -34,6 +34,30 @@ import org.springframework.util.Assert;
 class UnboundConfigurationPropertyFailureAnalyzer
 		extends AbstractFailureAnalyzer<UnboundConfigurationPropertiesException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: UnboundConfigurationPropertyFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<UnboundConfigurationPropertiesException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BindException, UnboundConfigurationPropertiesException,
+	 * ConfigurationProperty, AbstractFailureAnalyzer, FailureAnalysis, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: UnboundConfigurationPropertyFailureAnalyzer - 继承:
+	 * AbstractFailureAnalyzer < UnboundConfigurationPropertiesException> - 实现/混入: 无 -
+	 * 关联类型: BindException, UnboundConfigurationPropertiesException,
+	 * ConfigurationProperty, AbstractFailureAnalyzer, FailureAnalysis, Assert - 说明:
+	 * 该类通过继承/ 实现与相关类型建立关系 ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected FailureAnalysis analyze(Throwable rootFailure, UnboundConfigurationPropertiesException cause) {
 		BindException exception = findCause(rootFailure, BindException.class);

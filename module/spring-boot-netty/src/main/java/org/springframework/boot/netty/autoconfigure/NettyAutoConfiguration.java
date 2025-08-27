@@ -37,6 +37,29 @@ import org.springframework.context.annotation.Bean;
 @EnableConfigurationProperties(NettyProperties.class)
 public final class NettyAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NettyAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: LazyInitializationExcludeFilter, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnClass, EnableConfigurationProperties, Bean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NettyAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * LazyInitializationExcludeFilter, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionalOnClass, EnableConfigurationProperties, Bean - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	NettyAutoConfiguration(NettyProperties properties) {
 		if (properties.getLeakDetection() != null) {
 			NettyProperties.LeakDetection leakDetection = properties.getLeakDetection();

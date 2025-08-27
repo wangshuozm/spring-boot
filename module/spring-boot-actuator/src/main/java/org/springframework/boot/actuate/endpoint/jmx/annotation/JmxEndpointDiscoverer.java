@@ -49,6 +49,29 @@ import org.springframework.context.annotation.ImportRuntimeHints;
 public class JmxEndpointDiscoverer extends EndpointDiscoverer<ExposableJmxEndpoint, JmxOperation>
 		implements JmxEndpointsSupplier {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JmxEndpointDiscoverer
+	 *
+	 * - 继承: EndpointDiscoverer<ExposableJmxEndpoint
+	 *
+	 * - 实现/混入: JmxEndpointsSupplier
+	 *
+	 * - 关联类型: MemberCategory, RuntimeHints, RuntimeHintsRegistrar, Access,
+	 * EndpointFilter, EndpointId, OperationFilter, DiscoveredOperationMethod
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JmxEndpointDiscoverer - 继承: EndpointDiscoverer<ExposableJmxEndpoint
+	 * - 实现/混入: JmxEndpointsSupplier - 关联类型: MemberCategory, RuntimeHints,
+	 * RuntimeHintsRegistrar, Access, EndpointFilter, EndpointId, OperationFilter,
+	 * DiscoveredOperationMethod - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@link JmxEndpointDiscoverer} instance.
 	 * @param applicationContext the source application context

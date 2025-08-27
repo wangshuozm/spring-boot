@@ -32,6 +32,29 @@ import org.springframework.context.annotation.Conditional;
  */
 class NotReactiveWebApplicationOrVirtualThreadsExecutorEnabledCondition extends AnyNestedCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NotReactiveWebApplicationOrVirtualThreadsExecutorEnabledCondition
+	 *
+	 * - 继承: AnyNestedCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AnyNestedCondition, ConditionalOnBean, ConditionalOnThreading,
+	 * SpringBootCondition, TaskExecutionAutoConfiguration, Threading, Conditional
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NotReactiveWebApplicationOrVirtualThreadsExecutorEnabledCondition -
+	 * 继承: AnyNestedCondition - 实现/混入: 无 - 关联类型: AnyNestedCondition, ConditionalOnBean,
+	 * ConditionalOnThreading, SpringBootCondition, TaskExecutionAutoConfiguration,
+	 * Threading, Conditional - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	NotReactiveWebApplicationOrVirtualThreadsExecutorEnabledCondition() {
 		super(ConfigurationPhase.REGISTER_BEAN);
 	}

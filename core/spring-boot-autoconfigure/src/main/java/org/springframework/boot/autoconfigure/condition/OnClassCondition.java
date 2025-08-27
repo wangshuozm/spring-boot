@@ -45,6 +45,29 @@ import org.springframework.util.StringUtils;
 @Order(Ordered.HIGHEST_PRECEDENCE)
 class OnClassCondition extends FilteringSpringBootCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OnClassCondition
+	 *
+	 * - 继承: FilteringSpringBootCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AutoConfigurationImportFilter, AutoConfigurationMetadata, Style, Condition,
+	 * ConditionContext, Ordered, Order, AnnotatedTypeMetadata
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OnClassCondition - 继承: FilteringSpringBootCondition - 实现/混入: 无 -
+	 * 关联类型: AutoConfigurationImportFilter, AutoConfigurationMetadata, Style, Condition,
+	 * ConditionContext, Ordered, Order, AnnotatedTypeMetadata - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected final @Nullable ConditionOutcome[] getOutcomes(@Nullable String[] autoConfigurationClasses,
 			AutoConfigurationMetadata autoConfigurationMetadata) {

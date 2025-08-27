@@ -33,6 +33,26 @@ import org.apache.commons.logging.LogFactory;
  */
 public final class SnakeTimer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SnakeTimer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SnakeTimer - 继承: 无 - 实现/混入: 无 - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final long TICK_DELAY = 100;
 
 	private static final Object MONITOR = new Object();

@@ -83,6 +83,29 @@ import static org.springframework.web.reactive.function.server.RouterFunctions.r
  */
 public class DefaultErrorWebExceptionHandler extends AbstractErrorWebExceptionHandler {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DefaultErrorWebExceptionHandler
+	 *
+	 * - 继承: AbstractErrorWebExceptionHandler
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Flux, Mono, ErrorProperties, Resources, ErrorAttributeOptions, Include,
+	 * DefaultErrorAttributes, ErrorAttributes
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DefaultErrorWebExceptionHandler - 继承:
+	 * AbstractErrorWebExceptionHandler - 实现/混入: 无 - 关联类型: Flux, Mono, ErrorProperties,
+	 * Resources, ErrorAttributeOptions, Include, DefaultErrorAttributes, ErrorAttributes
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final MediaType TEXT_HTML_UTF8 = new MediaType("text", "html", StandardCharsets.UTF_8);
 
 	private static final Map<HttpStatus.Series, String> SERIES_VIEWS;

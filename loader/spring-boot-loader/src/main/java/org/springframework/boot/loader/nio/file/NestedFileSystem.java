@@ -43,6 +43,26 @@ import org.springframework.boot.loader.net.protocol.nested.NestedLocation;
  */
 class NestedFileSystem extends FileSystem {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NestedFileSystem
+	 *
+	 * - 继承: FileSystem
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: NestedLocation
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NestedFileSystem - 继承: FileSystem - 实现/混入: 无 - 关联类型: NestedLocation
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Set<String> SUPPORTED_FILE_ATTRIBUTE_VIEWS = Set.of("basic");
 
 	private static final String FILE_SYSTEMS_CLASS_NAME = FileSystems.class.getName();

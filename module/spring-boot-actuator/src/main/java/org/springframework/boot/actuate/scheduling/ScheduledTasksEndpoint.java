@@ -62,6 +62,30 @@ import org.springframework.util.MultiValueMap;
 @ImportRuntimeHints(ScheduledTasksEndpointRuntimeHints.class)
 public class ScheduledTasksEndpoint {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ScheduledTasksEndpoint
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar,
+	 * OperationResponseBody, Endpoint, ReadOperation, ScheduledTasksEndpointRuntimeHints,
+	 * ImportRuntimeHints
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ScheduledTasksEndpoint - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar,
+	 * OperationResponseBody, Endpoint, ReadOperation, ScheduledTasksEndpointRuntimeHints,
+	 * ImportRuntimeHints - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Collection<ScheduledTaskHolder> scheduledTaskHolders;
 
 	public ScheduledTasksEndpoint(Collection<ScheduledTaskHolder> scheduledTaskHolders) {
@@ -223,6 +247,31 @@ public class ScheduledTasksEndpoint {
 	}
 
 	private enum TaskType {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: TaskType
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar,
+		 * OperationResponseBody, Endpoint, ReadOperation,
+		 * ScheduledTasksEndpointRuntimeHints, ImportRuntimeHints
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: TaskType - 继承: 无 - 实现/混入: 无 - 关联类型:
+		 * BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar,
+		 * OperationResponseBody, Endpoint, ReadOperation,
+		 * ScheduledTasksEndpointRuntimeHints, ImportRuntimeHints - 说明:
+		 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		CRON(CronTask.class,
 				(scheduledTask) -> new CronTaskDescriptor(scheduledTask, (CronTask) scheduledTask.getTask())),

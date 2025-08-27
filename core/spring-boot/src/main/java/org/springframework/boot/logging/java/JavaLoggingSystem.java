@@ -57,6 +57,30 @@ import org.springframework.util.StringUtils;
  */
 public class JavaLoggingSystem extends AbstractLoggingSystem {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JavaLoggingSystem
+	 *
+	 * - 继承: AbstractLoggingSystem
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ApplicationResourceLoader, AbstractLoggingSystem, LogFile, LogLevel,
+	 * LoggerConfiguration, LoggingInitializationContext, LoggingSystem,
+	 * LoggingSystemFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JavaLoggingSystem - 继承: AbstractLoggingSystem - 实现/混入: 无 - 关联类型:
+	 * ApplicationResourceLoader, AbstractLoggingSystem, LogFile, LogLevel,
+	 * LoggerConfiguration, LoggingInitializationContext, LoggingSystem,
+	 * LoggingSystemFactory - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final LogLevels<Level> LEVELS = new LogLevels<>();
 
 	static {

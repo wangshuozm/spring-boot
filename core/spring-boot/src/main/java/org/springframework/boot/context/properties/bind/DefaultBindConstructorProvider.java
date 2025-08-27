@@ -39,6 +39,29 @@ import org.springframework.util.ClassUtils;
  */
 class DefaultBindConstructorProvider implements BindConstructorProvider {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DefaultBindConstructorProvider
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BindConstructorProvider
+	 *
+	 * - 关联类型: BeanUtils, Autowired, KotlinDetector, MergedAnnotations, SearchStrategy,
+	 * Assert, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DefaultBindConstructorProvider - 继承: 无 - 实现/混入:
+	 * BindConstructorProvider - 关联类型: BeanUtils, Autowired, KotlinDetector,
+	 * MergedAnnotations, SearchStrategy, Assert, ClassUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public @Nullable Constructor<?> getBindConstructor(Bindable<?> bindable, boolean isNestedConstructorBinding) {
 		Constructors constructors = Constructors.getConstructors(bindable.getType().resolve(),

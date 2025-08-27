@@ -60,6 +60,30 @@ import org.springframework.util.ObjectUtils;
 public abstract class ContainerConnectionDetailsFactory<C extends Container<?>, D extends ConnectionDetails>
 		implements ConnectionDetailsFactory<ContainerConnectionSource<C>, D> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ContainerConnectionDetailsFactory
+	 *
+	 * - 继承: Container<?>
+	 *
+	 * - 实现/混入: ConnectionDetailsFactory<ContainerConnectionSource<C>, D>
+	 *
+	 * - 关联类型: RuntimeHints, RuntimeHintsRegistrar, BeansException, InitializingBean,
+	 * ConnectionDetails, ConnectionDetailsFactory, Origin, OriginProvider
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ContainerConnectionDetailsFactory - 继承: Container<?> - 实现/混入:
+	 * ConnectionDetailsFactory < ContainerConnectionSource <C>, D> - 关联类型: RuntimeHints,
+	 * RuntimeHintsRegistrar, BeansException, InitializingBean, ConnectionDetails,
+	 * ConnectionDetailsFactory, Origin, OriginProvider - 说明: 该类通过继承/实现与相关类型建立关系，
+	 * 且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Constant passed to the constructor when any connection name is accepted.
 	 */

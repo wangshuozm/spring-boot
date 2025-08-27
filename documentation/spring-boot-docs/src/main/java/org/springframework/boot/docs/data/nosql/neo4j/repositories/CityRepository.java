@@ -22,6 +22,26 @@ import org.springframework.data.neo4j.repository.Neo4jRepository;
 
 public interface CityRepository extends Neo4jRepository<City, Long> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CityRepository
+	 *
+	 * - 继承: Neo4jRepository<City
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Neo4jRepository
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CityRepository - 继承: Neo4jRepository<City - 实现/混入: 无 - 关联类型:
+	 * Neo4jRepository - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	Optional<City> findOneByNameAndState(String name, String state);
 
 }

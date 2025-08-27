@@ -39,6 +39,26 @@ import org.springframework.boot.loader.net.util.UrlDecoder;
  */
 class UrlJarFileFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: UrlJarFileFactory
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: NestedLocation, UrlDecoder
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: UrlJarFileFactory - 继承: 无 - 实现/混入: 无 - 关联类型: NestedLocation,
+	 * UrlDecoder - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@link UrlJarFile} or {@link UrlNestedJarFile} instance.
 	 * @param jarFileUrl the jar file URL

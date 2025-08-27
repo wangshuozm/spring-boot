@@ -32,6 +32,27 @@ import org.springframework.util.ClassUtils;
  */
 class DockerComposeSkipCheck {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DockerComposeSkipCheck
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: SpringApplicationAotProcessor, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DockerComposeSkipCheck - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * SpringApplicationAotProcessor, ClassUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Set<String> REQUIRED_CLASSES = Set.of("org.junit.jupiter.api.Test", "org.junit.Test");
 
 	private static final Set<String> SKIPPED_STACK_ELEMENTS;

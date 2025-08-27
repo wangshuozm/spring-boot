@@ -32,6 +32,30 @@ import org.springframework.web.reactive.resource.VersionResourceResolver;
  */
 class ResourceChainResourceHandlerRegistrationCustomizer implements ResourceHandlerRegistrationCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ResourceChainResourceHandlerRegistrationCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ResourceHandlerRegistrationCustomizer
+	 *
+	 * - 关联类型: Resources, Assert, ResourceChainRegistration, ResourceHandlerRegistration,
+	 * EncodedResourceResolver, ResourceResolver, VersionResourceResolver
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ResourceChainResourceHandlerRegistrationCustomizer - 继承: 无 - 实现/混入:
+	 * ResourceHandlerRegistrationCustomizer - 关联类型: Resources, Assert,
+	 * ResourceChainRegistration, ResourceHandlerRegistration, EncodedResourceResolver,
+	 * ResourceResolver, VersionResourceResolver - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Resources resourceProperties;
 
 	ResourceChainResourceHandlerRegistrationCustomizer(Resources resources) {

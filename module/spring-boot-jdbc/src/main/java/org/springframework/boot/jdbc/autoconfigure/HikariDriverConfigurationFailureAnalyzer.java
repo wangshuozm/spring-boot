@@ -30,6 +30,28 @@ import org.springframework.jdbc.CannotGetJdbcConnectionException;
  */
 class HikariDriverConfigurationFailureAnalyzer extends AbstractFailureAnalyzer<CannotGetJdbcConnectionException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HikariDriverConfigurationFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<CannotGetJdbcConnectionException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractFailureAnalyzer, FailureAnalysis, CannotGetJdbcConnectionException
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HikariDriverConfigurationFailureAnalyzer - 继承:
+	 * AbstractFailureAnalyzer < CannotGetJdbcConnectionException> - 实现/混入: 无 - 关联类型:
+	 * AbstractFailureAnalyzer, FailureAnalysis, CannotGetJdbcConnectionException - 说明:
+	 * 该类通过继承/实现与相关类型建立关系， 且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String EXPECTED_MESSAGE = "cannot use driverClassName and dataSourceClassName together.";
 
 	@Override

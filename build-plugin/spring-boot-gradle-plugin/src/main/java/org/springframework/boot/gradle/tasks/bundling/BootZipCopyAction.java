@@ -80,6 +80,29 @@ import org.springframework.util.StringUtils;
  */
 class BootZipCopyAction implements CopyAction {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BootZipCopyAction
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: CopyAction
+	 *
+	 * - 关联类型: DependencyDescriptor, DefaultLaunchScript, FileUtils, JarModeLibrary,
+	 * Layer, LayersIndex, LibraryCoordinates, LoaderImplementation
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BootZipCopyAction - 继承: 无 - 实现/混入: CopyAction - 关联类型:
+	 * DependencyDescriptor, DefaultLaunchScript, FileUtils, JarModeLibrary, Layer,
+	 * LayersIndex, LibraryCoordinates, LoaderImplementation - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	static final long CONSTANT_TIME_FOR_ZIP_ENTRIES = OffsetDateTime.of(1980, 2, 1, 0, 0, 0, 0, ZoneOffset.UTC)
 		.toInstant()
 		.toEpochMilli();
@@ -217,6 +240,29 @@ class BootZipCopyAction implements CopyAction {
 	 * Internal process used to copy {@link FileCopyDetails file details} to the zip file.
 	 */
 	private class Processor {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: Processor
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: DependencyDescriptor, DefaultLaunchScript, FileUtils, JarModeLibrary,
+		 * Layer, LayersIndex, LibraryCoordinates, LoaderImplementation
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: Processor - 继承: 无 - 实现/混入: 无 - 关联类型: DependencyDescriptor,
+		 * DefaultLaunchScript, FileUtils, JarModeLibrary, Layer, LayersIndex,
+		 * LibraryCoordinates, LoaderImplementation - 说明:
+		 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		private final ZipArchiveOutputStream out;
 
@@ -525,6 +571,29 @@ class BootZipCopyAction implements CopyAction {
 	@FunctionalInterface
 	private interface ZipEntryCustomizer {
 
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: ZipEntryCustomizer
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: DependencyDescriptor, DefaultLaunchScript, FileUtils, JarModeLibrary,
+		 * Layer, LayersIndex, LibraryCoordinates, LoaderImplementation
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: ZipEntryCustomizer - 继承: 无 - 实现/混入: 无 - 关联类型:
+		 * DependencyDescriptor, DefaultLaunchScript, FileUtils, JarModeLibrary, Layer,
+		 * LayersIndex, LibraryCoordinates, LoaderImplementation - 说明:
+		 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
+
 		ZipEntryCustomizer NONE = (entry) -> {
 		};
 
@@ -542,6 +611,29 @@ class BootZipCopyAction implements CopyAction {
 	 */
 	@FunctionalInterface
 	private interface ZipEntryContentWriter {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: ZipEntryContentWriter
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: DependencyDescriptor, DefaultLaunchScript, FileUtils, JarModeLibrary,
+		 * Layer, LayersIndex, LibraryCoordinates, LoaderImplementation
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: ZipEntryContentWriter - 继承: 无 - 实现/混入: 无 - 关联类型:
+		 * DependencyDescriptor, DefaultLaunchScript, FileUtils, JarModeLibrary, Layer,
+		 * LayersIndex, LibraryCoordinates, LoaderImplementation - 说明:
+		 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		/**
 		 * Write the entry data.

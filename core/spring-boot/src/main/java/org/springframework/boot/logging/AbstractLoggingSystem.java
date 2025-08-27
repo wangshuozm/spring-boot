@@ -42,6 +42,28 @@ import org.springframework.util.SystemPropertyUtils;
  */
 public abstract class AbstractLoggingSystem extends LoggingSystem {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractLoggingSystem
+	 *
+	 * - 继承: LoggingSystem
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Environment, ClassPathResource, Assert, ClassUtils, StringUtils,
+	 * SystemPropertyUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractLoggingSystem - 继承: LoggingSystem - 实现/混入: 无 - 关联类型:
+	 * Environment, ClassPathResource, Assert, ClassUtils, StringUtils,
+	 * SystemPropertyUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	protected static final Comparator<LoggerConfiguration> CONFIGURATION_COMPARATOR = new LoggerConfigurationComparator(
 			ROOT_LOGGER_NAME);
 

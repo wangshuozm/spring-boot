@@ -30,6 +30,26 @@ import org.springframework.core.annotation.MergedAnnotations;
  */
 public interface TestcontainerBeanDefinition extends BeanDefinition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TestcontainerBeanDefinition
+	 *
+	 * - 继承: BeanDefinition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeanDefinition, MergedAnnotations
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TestcontainerBeanDefinition - 继承: BeanDefinition - 实现/混入: 无 - 关联类型:
+	 * BeanDefinition, MergedAnnotations - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Return the container image name or {@code null} if the image name is not yet known.
 	 * @return the container image name

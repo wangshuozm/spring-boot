@@ -41,6 +41,31 @@ import org.springframework.web.context.WebApplicationContext;
 public final class WebApplicationContextRunner extends
 		AbstractApplicationContextRunner<WebApplicationContextRunner, ConfigurableWebApplicationContext, AssertableWebApplicationContext> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebApplicationContextRunner
+	 *
+	 * - 继承: AbstractApplicationContextRunner<WebApplicationContextRunner
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AssertableWebApplicationContext,
+	 * AnnotationConfigServletWebApplicationContext, Contract, MockServletContext,
+	 * ConfigurableWebApplicationContext, WebApplicationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: WebApplicationContextRunner - 继承: AbstractApplicationContextRunner
+	 * < WebApplicationContextRunner - 实现 / 混入: 无 - 关联类型: AssertableWebApplicationContext,
+	 * AnnotationConfigServletWebApplicationContext, Contract, MockServletContext,
+	 * ConfigurableWebApplicationContext, WebApplicationContext - 说明: 该类通过继承 / 实现与相关类型建立关系
+	 * ， 且在成员 / 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@link WebApplicationContextRunner} instance using an
 	 * {@link AnnotationConfigServletWebApplicationContext} with a

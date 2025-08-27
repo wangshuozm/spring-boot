@@ -31,6 +31,27 @@ import org.springframework.security.oauth2.jwt.ReactiveJwtDecoder;
 @FunctionalInterface
 public interface JwkSetUriReactiveJwtDecoderBuilderCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JwkSetUriReactiveJwtDecoderBuilderCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JwkSetUriReactiveJwtDecoderBuilder, ReactiveJwtDecoder
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JwkSetUriReactiveJwtDecoderBuilderCustomizer - 继承: 无 - 实现/混入: 无 -
+	 * 关联类型: JwkSetUriReactiveJwtDecoderBuilder, ReactiveJwtDecoder - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员 /方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Customize the given {@code builder}.
 	 * @param builder the {@code builder} to customize

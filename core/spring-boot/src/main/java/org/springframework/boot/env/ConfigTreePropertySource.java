@@ -78,6 +78,29 @@ import org.springframework.util.StringUtils;
  */
 public class ConfigTreePropertySource extends EnumerablePropertySource<Path> implements OriginLookup<String> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConfigTreePropertySource
+	 *
+	 * - 继承: EnumerablePropertySource<Path>
+	 *
+	 * - 实现/混入: OriginLookup<String>
+	 *
+	 * - 关联类型: ApplicationConversionService, Origin, OriginLookup, OriginProvider,
+	 * TextResourceOrigin, Location, EnumerablePropertySource, Environment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConfigTreePropertySource - 继承: EnumerablePropertySource<Path> -
+	 * 实现/混入: OriginLookup<String> - 关联类型: ApplicationConversionService, Origin,
+	 * OriginLookup, OriginProvider, TextResourceOrigin, Location,
+	 * EnumerablePropertySource, Environment - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final int MAX_DEPTH = 100;
 
 	private final Map<String, PropertyFile> propertyFiles;

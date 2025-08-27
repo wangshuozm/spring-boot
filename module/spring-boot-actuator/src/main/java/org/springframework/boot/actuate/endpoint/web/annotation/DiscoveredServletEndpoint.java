@@ -36,6 +36,30 @@ import org.springframework.util.Assert;
 @SuppressWarnings("removal")
 class DiscoveredServletEndpoint extends AbstractDiscoveredEndpoint<Operation> implements ExposableServletEndpoint {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DiscoveredServletEndpoint
+	 *
+	 * - 继承: AbstractDiscoveredEndpoint<Operation>
+	 *
+	 * - 实现/混入: ExposableServletEndpoint
+	 *
+	 * - 关联类型: Access, EndpointId, Operation, AbstractDiscoveredEndpoint,
+	 * EndpointDiscoverer, EndpointServlet, ExposableServletEndpoint, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DiscoveredServletEndpoint - 继承:
+	 * AbstractDiscoveredEndpoint<Operation> - 实现/混入: ExposableServletEndpoint - 关联类型:
+	 * Access, EndpointId, Operation, AbstractDiscoveredEndpoint, EndpointDiscoverer,
+	 * EndpointServlet, ExposableServletEndpoint, Assert - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final String rootPath;
 
 	private final EndpointServlet endpointServlet;

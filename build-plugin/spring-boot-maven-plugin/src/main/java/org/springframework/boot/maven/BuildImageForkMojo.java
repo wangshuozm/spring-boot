@@ -39,6 +39,26 @@ import org.apache.maven.project.MavenProjectHelper;
 @Execute(phase = LifecyclePhase.PACKAGE)
 public class BuildImageForkMojo extends BuildImageMojo {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BuildImageForkMojo
+	 *
+	 * - 继承: BuildImageMojo
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BuildImageForkMojo - 继承: BuildImageMojo - 实现/混入: 无 - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Inject
 	public BuildImageForkMojo(MavenProjectHelper projectHelper) {
 		super(projectHelper);

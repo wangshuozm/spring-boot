@@ -54,6 +54,31 @@ import org.springframework.web.util.UriComponentsBuilder;
 @ImportRuntimeHints(WebFluxEndpointHandlerMappingRuntimeHints.class)
 public class WebFluxEndpointHandlerMapping extends AbstractWebFluxEndpointHandlerMapping implements InitializingBean {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebFluxEndpointHandlerMapping
+	 *
+	 * - 继承: AbstractWebFluxEndpointHandlerMapping
+	 *
+	 * - 实现/混入: InitializingBean
+	 *
+	 * - 关联类型: BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar,
+	 * Reflective, ReflectiveRuntimeHintsRegistrar, InitializingBean,
+	 * OperationResponseBody, EndpointLinksResolver
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebFluxEndpointHandlerMapping - 继承:
+	 * AbstractWebFluxEndpointHandlerMapping - 实现/混入: InitializingBean - 关联类型:
+	 * BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar, Reflective,
+	 * ReflectiveRuntimeHintsRegistrar, InitializingBean, OperationResponseBody,
+	 * EndpointLinksResolver - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final EndpointLinksResolver linksResolver;
 
 	/**

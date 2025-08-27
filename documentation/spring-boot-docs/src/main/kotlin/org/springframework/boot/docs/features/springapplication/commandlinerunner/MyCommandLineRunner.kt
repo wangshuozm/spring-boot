@@ -20,7 +20,14 @@ import org.springframework.boot.CommandLineRunner
 import org.springframework.stereotype.Component
 
 @Component
-class MyCommandLineRunner : CommandLineRunner {
+class MyCommandLineRunner : CommandLineRunner {    /* 中文注释-类关系
+  - 类名: MyCommandLineRunner
+  - 继承: CommandLineRunner
+  - 实现/混入: 无
+  - 关联类型: CommandLineRunner, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun run(vararg args: String) {
 		// Do something...

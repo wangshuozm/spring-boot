@@ -35,6 +35,29 @@ import org.springframework.context.annotation.Bean;
 @EnableAutoConfiguration
 public class SampleServletApplication extends SpringBootServletInitializer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SampleServletApplication
+	 *
+	 * - 继承: SpringBootServletInitializer
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: SpringApplication, SpringBootConfiguration, EnableAutoConfiguration,
+	 * SpringApplicationBuilder, SpringBootServletInitializer, Bean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SampleServletApplication - 继承: SpringBootServletInitializer - 实现/混入:
+	 * 无 - 关联类型: SpringApplication, SpringBootConfiguration, EnableAutoConfiguration,
+	 * SpringApplicationBuilder, SpringBootServletInitializer, Bean - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@SuppressWarnings("serial")
 	@Bean
 	public Servlet dispatcherServlet() {

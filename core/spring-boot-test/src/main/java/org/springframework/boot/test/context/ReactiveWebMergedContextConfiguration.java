@@ -27,6 +27,27 @@ import org.springframework.test.context.MergedContextConfiguration;
  */
 public class ReactiveWebMergedContextConfiguration extends MergedContextConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ReactiveWebMergedContextConfiguration
+	 *
+	 * - 继承: MergedContextConfiguration
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: MergedContextConfiguration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ReactiveWebMergedContextConfiguration - 继承:
+	 * MergedContextConfiguration - 实现/混入: 无 - 关联类型: MergedContextConfiguration - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	public ReactiveWebMergedContextConfiguration(MergedContextConfiguration mergedConfig) {
 		super(mergedConfig);
 	}

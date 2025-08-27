@@ -31,6 +31,27 @@ import org.springframework.web.socket.handler.TextWebSocketHandler;
 
 public class SnakeWebSocketHandler extends TextWebSocketHandler {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SnakeWebSocketHandler
+	 *
+	 * - 继承: TextWebSocketHandler
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Assert, CloseStatus, TextMessage, WebSocketSession, TextWebSocketHandler
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SnakeWebSocketHandler - 继承: TextWebSocketHandler - 实现/混入: 无 - 关联类型:
+	 * Assert, CloseStatus, TextMessage, WebSocketSession, TextWebSocketHandler - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final AtomicInteger snakeIds = new AtomicInteger();
 
 	private static final Random random = new Random();

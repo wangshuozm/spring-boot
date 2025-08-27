@@ -25,7 +25,14 @@ import org.springframework.ws.test.server.ResponseMatchers
 import org.springframework.xml.transform.StringSource
 
 @WebServiceServerTest(ExampleEndpoint::class)
-class MyWebServiceServerTests(@Autowired val client: MockWebServiceClient) {
+class MyWebServiceServerTests(@Autowired val client: MockWebServiceClient) {    /* 中文注释-类关系
+  - 类名: MyWebServiceServerTests
+  - 继承: MockWebServiceClient)
+  - 实现/混入: 无
+  - 关联类型: Autowired, WebServiceServerTest, MockWebServiceClient, RequestCreators, ResponseMatchers, StringSource
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Test
 	fun mockServerCall() {

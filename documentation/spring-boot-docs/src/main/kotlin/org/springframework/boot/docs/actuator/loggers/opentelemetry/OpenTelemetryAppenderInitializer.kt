@@ -24,7 +24,14 @@ import org.springframework.stereotype.Component
 @Component
 class OpenTelemetryAppenderInitializer(
 	private val openTelemetry: OpenTelemetry
-) : InitializingBean {
+) : InitializingBean {    /* 中文注释-类关系
+  - 类名: OpenTelemetryAppenderInitializer
+  - 继承: OpenTelemetry
+  - 实现/混入: 无
+  - 关联类型: InitializingBean, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun afterPropertiesSet() = OpenTelemetryAppender.install(openTelemetry)
 

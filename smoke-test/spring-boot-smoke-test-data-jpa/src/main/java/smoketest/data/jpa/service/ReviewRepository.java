@@ -25,6 +25,26 @@ import org.springframework.data.repository.Repository;
 
 interface ReviewRepository extends Repository<Review, Long> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ReviewRepository
+	 *
+	 * - 继承: Repository<Review
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Page, Pageable, Repository
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ReviewRepository - 继承: Repository<Review - 实现/混入: 无 - 关联类型: Page,
+	 * Pageable, Repository - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	Page<Review> findByHotel(Hotel hotel, Pageable pageable);
 
 	Review findByHotelAndIndex(Hotel hotel, int index);

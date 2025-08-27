@@ -35,6 +35,29 @@ import org.springframework.context.annotation.ImportRuntimeHints;
 @ImportRuntimeHints(SslInfoContributorRuntimeHints.class)
 public class SslInfoContributor implements InfoContributor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SslInfoContributor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: InfoContributor
+	 *
+	 * - 关联类型: BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar,
+	 * Builder, SslInfoContributorRuntimeHints, SslInfo, ImportRuntimeHints
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SslInfoContributor - 继承: 无 - 实现/混入: InfoContributor - 关联类型:
+	 * BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar, Builder,
+	 * SslInfoContributorRuntimeHints, SslInfo, ImportRuntimeHints - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final SslInfo sslInfo;
 
 	public SslInfoContributor(SslInfo sslInfo) {

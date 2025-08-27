@@ -33,6 +33,28 @@ import org.springframework.boot.micrometer.metrics.autoconfigure.export.properti
  */
 class GraphitePropertiesConfigAdapter extends PropertiesConfigAdapter<GraphiteProperties> implements GraphiteConfig {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: GraphitePropertiesConfigAdapter
+	 *
+	 * - 继承: PropertiesConfigAdapter<GraphiteProperties>
+	 *
+	 * - 实现/混入: GraphiteConfig
+	 *
+	 * - 关联类型: GraphiteConfig, GraphiteProtocol, PropertiesConfigAdapter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: GraphitePropertiesConfigAdapter - 继承:
+	 * PropertiesConfigAdapter<GraphiteProperties> - 实现/混入: GraphiteConfig - 关联类型:
+	 * GraphiteConfig, GraphiteProtocol, PropertiesConfigAdapter - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	GraphitePropertiesConfigAdapter(GraphiteProperties properties) {
 		super(properties);
 	}

@@ -41,6 +41,29 @@ import org.springframework.util.StringUtils;
  */
 public class ConnectionFactoryHealthIndicator extends AbstractReactiveHealthIndicator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConnectionFactoryHealthIndicator
+	 *
+	 * - 继承: AbstractReactiveHealthIndicator
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Flux, Mono, AbstractReactiveHealthIndicator, Health, HealthIndicator,
+	 * Status, Assert, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConnectionFactoryHealthIndicator - 继承:
+	 * AbstractReactiveHealthIndicator - 实现/混入: 无 - 关联类型: Flux, Mono,
+	 * AbstractReactiveHealthIndicator, Health, HealthIndicator, Status, Assert,
+	 * StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final ConnectionFactory connectionFactory;
 
 	private final @Nullable String validationQuery;

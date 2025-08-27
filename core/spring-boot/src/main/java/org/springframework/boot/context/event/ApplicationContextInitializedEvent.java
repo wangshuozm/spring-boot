@@ -31,6 +31,27 @@ import org.springframework.context.ConfigurableApplicationContext;
 @SuppressWarnings("serial")
 public class ApplicationContextInitializedEvent extends SpringApplicationEvent {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ApplicationContextInitializedEvent
+	 *
+	 * - 继承: SpringApplicationEvent
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: SpringApplication, ApplicationContext, ConfigurableApplicationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ApplicationContextInitializedEvent - 继承: SpringApplicationEvent -
+	 * 实现/混入: 无 - 关联类型: SpringApplication, ApplicationContext,
+	 * ConfigurableApplicationContext - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final ConfigurableApplicationContext context;
 
 	/**

@@ -31,6 +31,30 @@ import org.springframework.boot.opentelemetry.autoconfigure.logging.Transport;
 class OpenTelemetryLoggingDockerComposeConnectionDetailsFactory
 		extends DockerComposeConnectionDetailsFactory<OpenTelemetryLoggingConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OpenTelemetryLoggingDockerComposeConnectionDetailsFactory
+	 *
+	 * - 继承: DockerComposeConnectionDetailsFactory<OpenTelemetryLoggingConnectionDetails>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, OpenTelemetryLoggingConnectionDetails, Transport
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: OpenTelemetryLoggingDockerComposeConnectionDetailsFactory - 继承:
+	 * DockerComposeConnectionDetailsFactory < OpenTelemetryLoggingConnectionDetails> - 实现
+	 * / 混入: 无 - 关联类型: RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, OpenTelemetryLoggingConnectionDetails, Transport -
+	 * 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 / 方法中组合使用导入类型。
+	 */
+
 	private static final String[] OPENTELEMETRY_IMAGE_NAMES = { "otel/opentelemetry-collector-contrib",
 			"grafana/otel-lgtm" };
 

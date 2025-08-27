@@ -37,6 +37,28 @@ import org.springframework.boot.context.properties.PropertyMapper;
  */
 public class CachingConnectionFactoryConfigurer extends AbstractConnectionFactoryConfigurer<CachingConnectionFactory> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CachingConnectionFactoryConfigurer
+	 *
+	 * - 继承: AbstractConnectionFactoryConfigurer<CachingConnectionFactory>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: CachingConnectionFactory, PropertyMapper
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CachingConnectionFactoryConfigurer - 继承:
+	 * AbstractConnectionFactoryConfigurer < CachingConnectionFactory> - 实现/混入: 无 - 关联类型:
+	 * CachingConnectionFactory, PropertyMapper - 说明: 该类通过继承/ 实现与相关类型建立关系， 且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Creates a new configurer that will configure the connection factory using the given
 	 * {@code properties}.

@@ -21,7 +21,14 @@ import org.springframework.beans.factory.annotation.Autowired
 import org.springframework.boot.test.autoconfigure.jooq.JooqTest
 
 @JooqTest
-class MyJooqTests(@Autowired val dslContext: DSLContext) {
+class MyJooqTests(@Autowired val dslContext: DSLContext) {    /* 中文注释-类关系
+  - 类名: MyJooqTests
+  - 继承: DSLContext)
+  - 实现/混入: 无
+  - 关联类型: Autowired, JooqTest
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	// ...
 

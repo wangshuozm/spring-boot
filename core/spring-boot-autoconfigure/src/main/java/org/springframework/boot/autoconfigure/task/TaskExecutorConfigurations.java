@@ -56,6 +56,30 @@ import org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor;
  */
 class TaskExecutorConfigurations {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TaskExecutorConfigurations
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeanFactory, ObjectProvider, BeanFactoryPostProcessor, AnyNestedCondition,
+	 * ConditionalOnMissingBean, ConditionalOnProperty, ConditionalOnThreading,
+	 * SimpleAsyncTaskExecutorBuilder
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TaskExecutorConfigurations - 继承: 无 - 实现/混入: 无 - 关联类型: BeanFactory,
+	 * ObjectProvider, BeanFactoryPostProcessor, AnyNestedCondition,
+	 * ConditionalOnMissingBean, ConditionalOnProperty, ConditionalOnThreading,
+	 * SimpleAsyncTaskExecutorBuilder - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static @Nullable TaskDecorator getTaskDecorator(ObjectProvider<TaskDecorator> taskDecorator) {
 		List<TaskDecorator> taskDecorators = taskDecorator.orderedStream().toList();
 		if (taskDecorators.size() == 1) {

@@ -33,6 +33,26 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 @ConfigurationProperties("spring.task.execution")
 public class TaskExecutionProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TaskExecutionProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TaskExecutionProperties - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurationProperties - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Pool pool = new Pool();
 
 	private final Simple simple = new Simple();

@@ -46,6 +46,28 @@ import org.springframework.boot.actuate.endpoint.web.annotation.WebEndpoint;
 @WebEndpoint(id = "prometheus")
 public class PrometheusScrapeEndpoint {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PrometheusScrapeEndpoint
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Endpoint, OptionalParameter, ReadOperation, WebEndpointResponse,
+	 * WebEndpoint
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PrometheusScrapeEndpoint - 继承: 无 - 实现/混入: 无 - 关联类型: Endpoint,
+	 * OptionalParameter, ReadOperation, WebEndpointResponse, WebEndpoint - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final int METRICS_SCRAPE_CHARS_EXTRA = 1024;
 
 	private final PrometheusRegistry prometheusRegistry;

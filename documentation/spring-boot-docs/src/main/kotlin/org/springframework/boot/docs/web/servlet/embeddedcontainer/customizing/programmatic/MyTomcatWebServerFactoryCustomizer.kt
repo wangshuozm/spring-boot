@@ -22,7 +22,14 @@ import org.springframework.stereotype.Component
 import java.time.Duration
 
 @Component
-class MyTomcatWebServerFactoryCustomizer : WebServerFactoryCustomizer<TomcatServletWebServerFactory> {
+class MyTomcatWebServerFactoryCustomizer : WebServerFactoryCustomizer<TomcatServletWebServerFactory> {    /* 中文注释-类关系
+  - 类名: MyTomcatWebServerFactoryCustomizer
+  - 继承: WebServerFactoryCustomizer<TomcatServletWebServerFactory>
+  - 实现/混入: 无
+  - 关联类型: WebServerFactoryCustomizer, TomcatServletWebServerFactory, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun customize(server: TomcatServletWebServerFactory) {
 		server.addConnectorCustomizers({ connector -> connector.asyncTimeout = Duration.ofSeconds(20).toMillis() })

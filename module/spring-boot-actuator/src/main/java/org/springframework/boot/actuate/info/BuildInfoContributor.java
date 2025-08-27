@@ -39,6 +39,31 @@ import org.springframework.core.env.PropertySource;
 @ImportRuntimeHints(BuildInfoContributorRuntimeHints.class)
 public class BuildInfoContributor extends InfoPropertiesInfoContributor<BuildProperties> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BuildInfoContributor
+	 *
+	 * - 继承: InfoPropertiesInfoContributor<BuildProperties>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar,
+	 * BuildInfoContributorRuntimeHints, BuildProperties, ImportRuntimeHints,
+	 * PropertiesPropertySource, PropertySource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BuildInfoContributor - 继承: InfoPropertiesInfoContributor
+	 * <BuildProperties> - 实现/混入: 无 - 关联类型: BindingReflectionHintsRegistrar, RuntimeHints,
+	 * RuntimeHintsRegistrar, BuildInfoContributorRuntimeHints, BuildProperties,
+	 * ImportRuntimeHints, PropertiesPropertySource, PropertySource - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	public BuildInfoContributor(BuildProperties properties) {
 		super(properties, Mode.FULL);
 	}

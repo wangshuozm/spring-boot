@@ -43,6 +43,27 @@ import org.springframework.core.io.ClassPathResource;
  */
 public class FilteredClassLoader extends URLClassLoader implements SmartClassLoader {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FilteredClassLoader
+	 *
+	 * - 继承: URLClassLoader
+	 *
+	 * - 实现/混入: SmartClassLoader
+	 *
+	 * - 关联类型: SmartClassLoader, ClassPathResource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FilteredClassLoader - 继承: URLClassLoader - 实现/混入: SmartClassLoader -
+	 * 关联类型: SmartClassLoader, ClassPathResource - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Collection<Predicate<String>> classesFilters;
 
 	private final Collection<Predicate<String>> resourcesFilters;

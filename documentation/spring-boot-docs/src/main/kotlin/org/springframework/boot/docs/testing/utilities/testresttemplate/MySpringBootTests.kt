@@ -28,7 +28,14 @@ import org.springframework.context.annotation.Bean
 import java.time.Duration
 
 @SpringBootTest(webEnvironment = WebEnvironment.RANDOM_PORT)
-class MySpringBootTests(@Autowired val template: TestRestTemplate) {
+class MySpringBootTests(@Autowired val template: TestRestTemplate) {    /* 中文注释-类关系
+  - 类名: MySpringBootTests
+  - 继承: TestRestTemplate)
+  - 实现/混入: 无
+  - 关联类型: Autowired, SpringBootTest, WebEnvironment, TestConfiguration, TestRestTemplate, RestTemplateBuilder, Bean
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Test
 	fun testRequest() {

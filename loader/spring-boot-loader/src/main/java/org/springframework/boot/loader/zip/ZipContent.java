@@ -62,6 +62,26 @@ import org.springframework.boot.loader.log.DebugLogger;
  */
 public final class ZipContent implements Closeable {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ZipContent
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Closeable
+	 *
+	 * - 关联类型: DebugLogger
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ZipContent - 继承: 无 - 实现/混入: Closeable - 关联类型: DebugLogger - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String META_INF = "META-INF/";
 
 	private static final byte[] SIGNATURE_SUFFIX = ".DSA".getBytes(StandardCharsets.UTF_8);
@@ -399,6 +419,26 @@ public final class ZipContent implements Closeable {
 	 */
 	public enum Kind {
 
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: Kind
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: DebugLogger
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: Kind - 继承: 无 - 实现/混入: 无 - 关联类型: DebugLogger - 说明:
+		 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
+
 		/**
 		 * Content from a standard zip file.
 		 */
@@ -693,6 +733,26 @@ public final class ZipContent implements Closeable {
 	 * A single zip content entry.
 	 */
 	public class Entry {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: Entry
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: DebugLogger
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: Entry - 继承: 无 - 实现/混入: 无 - 关联类型: DebugLogger - 说明:
+		 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		private final int lookupIndex;
 

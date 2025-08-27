@@ -56,6 +56,28 @@ import org.springframework.util.Assert;
  */
 public class ImageArchive implements TarArchive {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ImageArchive
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: TarArchive
+	 *
+	 * - 关联类型: JsonNode, ObjectMapper, ArrayNode, ObjectNode, Content, IOConsumer,
+	 * InspectedContent, Layout
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ImageArchive - 继承: 无 - 实现/混入: TarArchive - 关联类型: JsonNode,
+	 * ObjectMapper, ArrayNode, ObjectNode, Content, IOConsumer, InspectedContent, Layout
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Instant WINDOWS_EPOCH_PLUS_SECOND = OffsetDateTime.of(1980, 1, 1, 0, 0, 1, 0, ZoneOffset.UTC)
 		.toInstant();
 

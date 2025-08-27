@@ -48,6 +48,28 @@ import org.springframework.web.filter.OncePerRequestFilter;
  */
 public class HttpExchangesFilter extends OncePerRequestFilter implements Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HttpExchangesFilter
+	 *
+	 * - 继承: OncePerRequestFilter
+	 *
+	 * - 实现/混入: Ordered
+	 *
+	 * - 关联类型: HttpExchange, HttpExchangeRepository, Include, Ordered, HttpStatus,
+	 * OncePerRequestFilter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HttpExchangesFilter - 继承: OncePerRequestFilter - 实现/混入: Ordered -
+	 * 关联类型: HttpExchange, HttpExchangeRepository, Include, Ordered, HttpStatus,
+	 * OncePerRequestFilter - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	// Not LOWEST_PRECEDENCE, but near the end, so it has a good chance of catching all
 	// enriched headers, but users can add stuff after this if they want to
 	private int order = Ordered.LOWEST_PRECEDENCE - 10;

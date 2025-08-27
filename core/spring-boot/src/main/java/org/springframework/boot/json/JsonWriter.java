@@ -79,6 +79,26 @@ import org.springframework.util.StringUtils;
 @FunctionalInterface
 public interface JsonWriter<T> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JsonWriter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Series, Extractor, Assert, ObjectUtils, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JsonWriter - 继承: 无 - 实现/混入: 无 - 关联类型: Series, Extractor, Assert,
+	 * ObjectUtils, StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Write the given instance to the provided {@link Appendable}.
 	 * @param instance the instance to write (may be {@code null}

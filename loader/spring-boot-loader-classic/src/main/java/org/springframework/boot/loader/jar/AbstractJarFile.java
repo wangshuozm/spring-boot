@@ -30,6 +30,26 @@ import java.security.Permission;
  */
 abstract class AbstractJarFile extends java.util.jar.JarFile {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractJarFile
+	 *
+	 * - 继承: JarFile
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractJarFile - 继承: JarFile - 实现/混入: 无 - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@link AbstractJarFile}.
 	 * @param file the root jar file.

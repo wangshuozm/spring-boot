@@ -47,6 +47,26 @@ import com.sun.jna.platform.win32.Kernel32;
  */
 public class NamedPipeSocket extends Socket {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NamedPipeSocket
+	 *
+	 * - 继承: Socket
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NamedPipeSocket - 继承: Socket - 实现/混入: 无 - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final int WAIT_INTERVAL = 100;
 
 	private static final long TIMEOUT = TimeUnit.MILLISECONDS.toNanos(1000);

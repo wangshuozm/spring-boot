@@ -40,6 +40,28 @@ import org.springframework.boot.buildpack.platform.docker.type.VolumeName;
  */
 public abstract class AbstractBuildLog implements BuildLog {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractBuildLog
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BuildLog
+	 *
+	 * - 关联类型: LogUpdateEvent, TotalProgressEvent, Binding, Image, ImagePlatform,
+	 * ImageReference, VolumeName
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractBuildLog - 继承: 无 - 实现/混入: BuildLog - 关联类型: LogUpdateEvent,
+	 * TotalProgressEvent, Binding, Image, ImagePlatform, ImageReference, VolumeName - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void start(BuildRequest request) {
 		log("Building image '" + request.getName() + "'");

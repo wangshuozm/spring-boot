@@ -23,7 +23,14 @@ import org.springframework.boot.health.contributor.Status
 import org.springframework.context.annotation.Configuration
 
 @Configuration(proxyBeanMethods = false)
-class MyHealthMetricsExportConfiguration(registry: MeterRegistry, healthEndpoint: HealthEndpoint) {
+class MyHealthMetricsExportConfiguration(registry: MeterRegistry, healthEndpoint: HealthEndpoint) {    /* 中文注释-类关系
+  - 类名: MyHealthMetricsExportConfiguration
+  - 继承: MeterRegistry, healthEndpoint:
+  - 实现/混入: 无
+  - 关联类型: Gauge, MeterRegistry, HealthEndpoint, Status, Configuration
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	init {
 		// This example presumes common tags (such as the app) are applied elsewhere

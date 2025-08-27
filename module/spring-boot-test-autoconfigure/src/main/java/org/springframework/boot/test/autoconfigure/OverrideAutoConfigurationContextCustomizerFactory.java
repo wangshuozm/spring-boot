@@ -38,6 +38,31 @@ import org.springframework.test.context.TestContextAnnotationUtils;
  */
 class OverrideAutoConfigurationContextCustomizerFactory implements ContextCustomizerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OverrideAutoConfigurationContextCustomizerFactory
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ContextCustomizerFactory
+	 *
+	 * - 关联类型: AotDetector, EnableAutoConfiguration, TestPropertyValues,
+	 * ConfigurableApplicationContext, ContextConfigurationAttributes, ContextCustomizer,
+	 * ContextCustomizerFactory, MergedContextConfiguration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OverrideAutoConfigurationContextCustomizerFactory - 继承: 无 - 实现/混入:
+	 * ContextCustomizerFactory - 关联类型: AotDetector, EnableAutoConfiguration,
+	 * TestPropertyValues, ConfigurableApplicationContext, ContextConfigurationAttributes,
+	 * ContextCustomizer, ContextCustomizerFactory, MergedContextConfiguration - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public @Nullable ContextCustomizer createContextCustomizer(Class<?> testClass,
 			List<ContextConfigurationAttributes> configurationAttributes) {

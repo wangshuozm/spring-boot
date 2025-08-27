@@ -55,6 +55,30 @@ import org.springframework.web.servlet.config.annotation.EnableWebMvc;
 class WebMvcEndpointChildContextConfiguration {
 
 	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebMvcEndpointChildContextConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ListableBeanFactory, ManagementContextConfiguration, ManagementContextType,
+	 * ConditionalOnBean, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnWebApplication, Type
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebMvcEndpointChildContextConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ListableBeanFactory, ManagementContextConfiguration, ManagementContextType,
+	 * ConditionalOnBean, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnWebApplication, Type - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
+	/*
 	 * The error controller is present but not mapped as an endpoint in this context
 	 * because of the DispatcherServlet having had its HandlerMapping explicitly disabled.
 	 * So we expose the same feature but only for machine endpoints.

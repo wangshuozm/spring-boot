@@ -64,6 +64,29 @@ import org.springframework.util.StringUtils;
  */
 public class RandomValuePropertySource extends PropertySource<Random> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RandomValuePropertySource
+	 *
+	 * - 继承: PropertySource<Random>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurableEnvironment, MutablePropertySources, PropertySource,
+	 * StandardEnvironment, LogMessage, Assert, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RandomValuePropertySource - 继承: PropertySource<Random> - 实现/混入: 无 -
+	 * 关联类型: ConfigurableEnvironment, MutablePropertySources, PropertySource,
+	 * StandardEnvironment, LogMessage, Assert, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Name of the random {@link PropertySource}.
 	 */

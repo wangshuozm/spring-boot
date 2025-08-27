@@ -33,6 +33,26 @@ import org.springframework.util.Assert;
  */
 public final class ObjectContent<T> implements AssertProvider<ObjectContentAssert<T>> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ObjectContent
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: AssertProvider<ObjectContentAssert<T>>
+	 *
+	 * - 关联类型: ResolvableType, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ObjectContent - 继承: 无 - 实现/混入: AssertProvider<ObjectContentAssert<
+	 * T>> - 关联类型: ResolvableType, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private final @Nullable ResolvableType type;
 
 	private final T object;

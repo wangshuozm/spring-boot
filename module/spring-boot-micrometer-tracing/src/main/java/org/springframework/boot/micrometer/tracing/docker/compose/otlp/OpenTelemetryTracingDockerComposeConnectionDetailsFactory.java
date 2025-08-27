@@ -32,6 +32,30 @@ import org.springframework.boot.micrometer.tracing.autoconfigure.otlp.Transport;
 class OpenTelemetryTracingDockerComposeConnectionDetailsFactory
 		extends DockerComposeConnectionDetailsFactory<OtlpTracingConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OpenTelemetryTracingDockerComposeConnectionDetailsFactory
+	 *
+	 * - 继承: DockerComposeConnectionDetailsFactory<OtlpTracingConnectionDetails>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, OtlpTracingConnectionDetails, Transport
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释- 类关系 - 类名: OpenTelemetryTracingDockerComposeConnectionDetailsFactory - 继承:
+	 * DockerComposeConnectionDetailsFactory < OtlpTracingConnectionDetails> - 实现/混入: 无 -
+	 * 关联类型: RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, OtlpTracingConnectionDetails, Transport - 说明:
+	 * 该类通过继承/ 实现与相关类型建立关系 ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String[] OPENTELEMETRY_IMAGE_NAMES = { "otel/opentelemetry-collector-contrib",
 			"grafana/otel-lgtm" };
 

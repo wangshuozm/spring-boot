@@ -38,6 +38,30 @@ import org.springframework.util.ConcurrentReferenceHashMap;
  */
 public class ConcurrentReferenceCachingMetadataReaderFactory extends SimpleMetadataReaderFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConcurrentReferenceCachingMetadataReaderFactory
+	 *
+	 * - 继承: SimpleMetadataReaderFactory
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Resource, ResourceLoader, CachingMetadataReaderFactory, MetadataReader,
+	 * MetadataReaderFactory, SimpleMetadataReaderFactory, ConcurrentReferenceHashMap
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConcurrentReferenceCachingMetadataReaderFactory - 继承:
+	 * SimpleMetadataReaderFactory - 实现/混入: 无 - 关联类型: Resource, ResourceLoader,
+	 * CachingMetadataReaderFactory, MetadataReader, MetadataReaderFactory,
+	 * SimpleMetadataReaderFactory, ConcurrentReferenceHashMap - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Map<String, MetadataReader> classNameCache = new ConcurrentReferenceHashMap<>();
 
 	private final Map<Resource, MetadataReader> resourceCache = new ConcurrentReferenceHashMap<>();

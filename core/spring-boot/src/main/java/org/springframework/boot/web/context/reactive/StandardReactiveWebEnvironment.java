@@ -30,6 +30,27 @@ import org.springframework.core.env.StandardEnvironment;
  */
 public class StandardReactiveWebEnvironment extends StandardEnvironment implements ConfigurableReactiveWebEnvironment {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StandardReactiveWebEnvironment
+	 *
+	 * - 继承: StandardEnvironment
+	 *
+	 * - 实现/混入: ConfigurableReactiveWebEnvironment
+	 *
+	 * - 关联类型: Environment, MutablePropertySources, StandardEnvironment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StandardReactiveWebEnvironment - 继承: StandardEnvironment - 实现/混入:
+	 * ConfigurableReactiveWebEnvironment - 关联类型: Environment, MutablePropertySources,
+	 * StandardEnvironment - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	public StandardReactiveWebEnvironment() {
 		super();
 	}

@@ -33,6 +33,27 @@ import com.fasterxml.jackson.databind.SerializerProvider;
  */
 public abstract class JsonObjectSerializer<T> extends JsonSerializer<T> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JsonObjectSerializer
+	 *
+	 * - 继承: JsonSerializer<T>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonGenerator, JsonMappingException, JsonSerializer, SerializerProvider
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JsonObjectSerializer - 继承: JsonSerializer<T> - 实现/混入: 无 - 关联类型:
+	 * JsonGenerator, JsonMappingException, JsonSerializer, SerializerProvider - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public final void serialize(T value, JsonGenerator jgen, SerializerProvider provider) throws IOException {
 		try {

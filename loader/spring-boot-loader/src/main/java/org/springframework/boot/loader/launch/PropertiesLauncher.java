@@ -75,6 +75,26 @@ import org.springframework.boot.loader.net.protocol.jar.JarUrl;
  */
 public class PropertiesLauncher extends Launcher {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PropertiesLauncher
+	 *
+	 * - 继承: Launcher
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Entry, DebugLogger, JarUrl
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PropertiesLauncher - 继承: Launcher - 实现/混入: 无 - 关联类型: Entry,
+	 * DebugLogger, JarUrl - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Properties key for main class. As a manifest entry can also be specified as
 	 * {@code Start-Class}.

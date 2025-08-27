@@ -30,6 +30,26 @@ import org.springframework.boot.jetty.JettyWebServer;
  */
 class JettyEmbeddedWebAppContext extends WebAppContext {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JettyEmbeddedWebAppContext
+	 *
+	 * - 继承: WebAppContext
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JettyWebServer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JettyEmbeddedWebAppContext - 继承: WebAppContext - 实现/混入: 无 - 关联类型:
+	 * JettyWebServer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	JettyEmbeddedWebAppContext() {
 		setHiddenClassMatcher(new ClassMatcher("org.springframework.boot.loader."));
 	}

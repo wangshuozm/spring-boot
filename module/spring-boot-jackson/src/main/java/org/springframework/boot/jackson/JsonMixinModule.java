@@ -32,6 +32,26 @@ import org.jspecify.annotations.Nullable;
  */
 public class JsonMixinModule extends SimpleModule {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JsonMixinModule
+	 *
+	 * - 继承: SimpleModule
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Module, SimpleModule
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JsonMixinModule - 继承: SimpleModule - 实现/混入: 无 - 关联类型: Module,
+	 * SimpleModule - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Register the specified {@link JsonMixinModuleEntries entries}.
 	 * @param entries the entries to register to this instance

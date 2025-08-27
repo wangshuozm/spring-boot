@@ -57,6 +57,30 @@ import org.springframework.util.Assert;
 @AutoConfiguration(afterName = "org.springframework.boot.r2dbc.autoconfigure.R2dbcAutoConfiguration")
 public final class DevToolsR2dbcAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DevToolsR2dbcAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Mono, DisposableBean, AnnotatedBeanDefinition, BeanDefinition,
+	 * ConfigurableListableBeanFactory, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionMessage
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DevToolsR2dbcAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型: Mono,
+	 * DisposableBean, AnnotatedBeanDefinition, BeanDefinition,
+	 * ConfigurableListableBeanFactory, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionMessage - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Bean
 	InMemoryR2dbcDatabaseShutdownExecutor inMemoryR2dbcDatabaseShutdownExecutor(
 			ApplicationEventPublisher eventPublisher, ConnectionFactory connectionFactory) {

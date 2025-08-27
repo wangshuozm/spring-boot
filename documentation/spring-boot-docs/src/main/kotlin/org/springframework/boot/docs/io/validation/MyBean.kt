@@ -23,7 +23,14 @@ import org.springframework.validation.annotation.Validated
 @Suppress("UNUSED_PARAMETER")
 @Service
 @Validated
-class MyBean {
+class MyBean {    /* 中文注释-类关系
+  - 类名: MyBean
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: Service, Validated
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	fun findByCodeAndAuthor(code: @Size(min = 8, max = 10) String?, author: Author?): Archive? {
 		return null

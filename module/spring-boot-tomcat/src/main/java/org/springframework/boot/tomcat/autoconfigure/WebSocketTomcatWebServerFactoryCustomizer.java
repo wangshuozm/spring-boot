@@ -30,6 +30,28 @@ import org.springframework.boot.web.server.WebServerFactoryCustomizer;
 public class WebSocketTomcatWebServerFactoryCustomizer
 		implements WebServerFactoryCustomizer<ConfigurableTomcatWebServerFactory> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebSocketTomcatWebServerFactoryCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: WebServerFactoryCustomizer<ConfigurableTomcatWebServerFactory>
+	 *
+	 * - 关联类型: ConfigurableTomcatWebServerFactory, WebServerFactoryCustomizer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebSocketTomcatWebServerFactoryCustomizer - 继承: 无 - 实现/混入:
+	 * WebServerFactoryCustomizer < ConfigurableTomcatWebServerFactory> - 关联类型:
+	 * ConfigurableTomcatWebServerFactory, WebServerFactoryCustomizer - 说明: 该类通过继承/
+	 * 实现与相关类型建立关系 ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void customize(ConfigurableTomcatWebServerFactory factory) {
 		factory.addContextCustomizers((context) -> context.addServletContainerInitializer(new WsSci(), null));

@@ -40,6 +40,29 @@ import org.springframework.util.ClassUtils;
  */
 public class ReactorEnvironmentPostProcessor implements EnvironmentPostProcessor, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ReactorEnvironmentPostProcessor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: EnvironmentPostProcessor, Ordered
+	 *
+	 * - 关联类型: SpringApplication, EnvironmentPostProcessor, Threading, Ordered,
+	 * ConfigurableEnvironment, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ReactorEnvironmentPostProcessor - 继承: 无 - 实现/混入:
+	 * EnvironmentPostProcessor, Ordered - 关联类型: SpringApplication,
+	 * EnvironmentPostProcessor, Threading, Ordered, ConfigurableEnvironment, ClassUtils -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String REACTOR_DEBUGAGENT_CLASS = "reactor.tools.agent.ReactorDebugAgent";
 
 	@Override

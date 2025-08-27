@@ -43,6 +43,31 @@ import org.springframework.boot.context.properties.source.IterableConfigurationP
  */
 public class NoUnboundElementsBindHandler extends AbstractBindHandler {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NoUnboundElementsBindHandler
+	 *
+	 * - 继承: AbstractBindHandler
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractBindHandler, BindContext, BindHandler, Bindable,
+	 * UnboundConfigurationPropertiesException, ConfigurationProperty,
+	 * ConfigurationPropertyName, ConfigurationPropertySource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NoUnboundElementsBindHandler - 继承: AbstractBindHandler - 实现/混入: 无 -
+	 * 关联类型: AbstractBindHandler, BindContext, BindHandler, Bindable,
+	 * UnboundConfigurationPropertiesException, ConfigurationProperty,
+	 * ConfigurationPropertyName, ConfigurationPropertySource - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Set<ConfigurationPropertyName> boundNames = new HashSet<>();
 
 	private final Set<ConfigurationPropertyName> attemptedNames = new HashSet<>();

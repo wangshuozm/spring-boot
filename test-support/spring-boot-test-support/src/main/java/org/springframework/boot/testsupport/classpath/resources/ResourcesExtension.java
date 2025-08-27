@@ -52,6 +52,27 @@ import org.springframework.util.StreamUtils;
  */
 class ResourcesExtension implements BeforeEachCallback, AfterEachCallback, ParameterResolver {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ResourcesExtension
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BeforeEachCallback, AfterEachCallback, ParameterResolver
+	 *
+	 * - 关联类型: StreamUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ResourcesExtension - 继承: 无 - 实现/混入: BeforeEachCallback,
+	 * AfterEachCallback, ParameterResolver - 关联类型: StreamUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String RESOURCES_KEY = ResourcesExtension.class.getName() + ".resources";
 
 	private static final String TCCL_KEY = ResourcesExtension.class.getName() + ".tccl";

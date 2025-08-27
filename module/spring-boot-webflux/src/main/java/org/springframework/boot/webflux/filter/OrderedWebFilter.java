@@ -27,6 +27,26 @@ import org.springframework.web.server.WebFilter;
  */
 public interface OrderedWebFilter extends WebFilter, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OrderedWebFilter
+	 *
+	 * - 继承: WebFilter
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Ordered, WebFilter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OrderedWebFilter - 继承: WebFilter - 实现/混入: 无 - 关联类型: Ordered,
+	 * WebFilter - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Filters that wrap the request should be ordered less than or equal to this.
 	 */

@@ -37,6 +37,29 @@ import org.springframework.web.context.WebApplicationContext;
 public interface AssertableWebApplicationContext
 		extends ApplicationContextAssertProvider<ConfigurableWebApplicationContext>, ConfigurableWebApplicationContext {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AssertableWebApplicationContext
+	 *
+	 * - 继承: ApplicationContextAssertProvider<ConfigurableWebApplicationContext>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: WebApplicationContextRunner, ConfigurableWebApplicationContext,
+	 * WebApplicationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AssertableWebApplicationContext - 继承:
+	 * ApplicationContextAssertProvider< ConfigurableWebApplicationContext> - 实现/混入: 无 -
+	 * 关联类型: WebApplicationContextRunner, ConfigurableWebApplicationContext,
+	 * WebApplicationContext - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Factory method to create a new {@link AssertableWebApplicationContext} instance.
 	 * @param contextSupplier a supplier that will either return a fully configured

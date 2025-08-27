@@ -46,6 +46,29 @@ import org.springframework.boot.web.servlet.ServletContextInitializer;
 public interface ConfigurableServletWebServerFactory
 		extends ConfigurableWebServerFactory, ServletWebServerFactory, WebListenerRegistry {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConfigurableServletWebServerFactory
+	 *
+	 * - 继承: ConfigurableWebServerFactory
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurableWebServerFactory, SameSite, MimeMappings,
+	 * WebServerFactoryCustomizer, ServletContextInitializer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConfigurableServletWebServerFactory - 继承:
+	 * ConfigurableWebServerFactory - 实现/混入: 无 - 关联类型: ConfigurableWebServerFactory,
+	 * SameSite, MimeMappings, WebServerFactoryCustomizer, ServletContextInitializer - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	ServletWebServerSettings getSettings();
 
 	/**

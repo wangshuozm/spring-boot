@@ -49,6 +49,26 @@ public @interface Selector {
 	 */
 	enum Match {
 
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: Match
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: 无
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: Match - 继承: 无 - 实现/混入: 无 - 关联类型: 无 - 说明:
+		 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
+
 		/**
 		 * Capture a single item. For example, in the case of a web application a single
 		 * path segment. The parameter value be converted from a {@code String} source.

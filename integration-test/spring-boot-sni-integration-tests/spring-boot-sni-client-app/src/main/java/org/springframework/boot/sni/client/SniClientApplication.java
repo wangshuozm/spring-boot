@@ -30,7 +30,14 @@ import org.springframework.web.client.RestClient;
 import org.springframework.boot.ssl.SslBundles;
 
 @SpringBootApplication
-public class SniClientApplication {
+public class SniClientApplication {    /* 中文注释-类关系
+  - 类名: SniClientApplication
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: CommandLineRunner, WebApplicationType, SpringBootApplication, SpringApplicationBuilder, RestClientSsl, Bean, ResponseEntity, Assert
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	public static void main(String[] args) {
 		new SpringApplicationBuilder(SniClientApplication.class)

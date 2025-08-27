@@ -19,7 +19,14 @@ package org.springframework.boot.docs.features.logging.structured.otherformats
 import ch.qos.logback.classic.spi.ILoggingEvent
 import org.springframework.boot.logging.structured.StructuredLogFormatter
 
-class MyCustomFormat : StructuredLogFormatter<ILoggingEvent> {
+class MyCustomFormat : StructuredLogFormatter<ILoggingEvent> {    /* 中文注释-类关系
+  - 类名: MyCustomFormat
+  - 继承: StructuredLogFormatter<ILoggingEvent>
+  - 实现/混入: 无
+  - 关联类型: StructuredLogFormatter
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun format(event: ILoggingEvent): String {
 		return "time=${event.instant} level=${event.level} message=${event.message}\n"

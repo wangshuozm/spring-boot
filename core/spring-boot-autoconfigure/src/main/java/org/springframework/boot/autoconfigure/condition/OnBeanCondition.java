@@ -88,6 +88,31 @@ import org.springframework.util.StringUtils;
 @Order(Ordered.LOWEST_PRECEDENCE)
 class OnBeanCondition extends FilteringSpringBootCondition implements ConfigurationCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OnBeanCondition
+	 *
+	 * - 继承: FilteringSpringBootCondition
+	 *
+	 * - 实现/混入: ConfigurationCondition
+	 *
+	 * - 关联类型: ScopedProxyUtils, BeanFactory, BeanFactoryUtils, HierarchicalBeanFactory,
+	 * ListableBeanFactory, NoSuchBeanDefinitionException, BeanDefinition,
+	 * ConfigurableListableBeanFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OnBeanCondition - 继承: FilteringSpringBootCondition - 实现/混入:
+	 * ConfigurationCondition - 关联类型: ScopedProxyUtils, BeanFactory, BeanFactoryUtils,
+	 * HierarchicalBeanFactory, ListableBeanFactory, NoSuchBeanDefinitionException,
+	 * BeanDefinition, ConfigurableListableBeanFactory - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public ConfigurationPhase getConfigurationPhase() {
 		return ConfigurationPhase.REGISTER_BEAN;

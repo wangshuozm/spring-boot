@@ -34,6 +34,30 @@ import org.springframework.boot.testcontainers.service.connection.ServiceConnect
 class GrafanaOpenTelemetryMetricsContainerConnectionDetailsFactory
 		extends ContainerConnectionDetailsFactory<LgtmStackContainer, OtlpMetricsConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: GrafanaOpenTelemetryMetricsContainerConnectionDetailsFactory
+	 *
+	 * - 继承: ContainerConnectionDetailsFactory<LgtmStackContainer
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: OtlpMetricsConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: GrafanaOpenTelemetryMetricsContainerConnectionDetailsFactory - 继承:
+	 * ContainerConnectionDetailsFactory < LgtmStackContainer - 实现 / 混入: 无 - 关联类型:
+	 * OtlpMetricsConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 /
+	 * 方法中组合使用导入类型。
+	 */
+
 	GrafanaOpenTelemetryMetricsContainerConnectionDetailsFactory() {
 		super(ANY_CONNECTION_NAME,
 				"org.springframework.boot.micrometer.metrics.autoconfigure.export.otlp.OtlpMetricsExportAutoConfiguration");

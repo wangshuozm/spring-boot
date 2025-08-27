@@ -37,6 +37,30 @@ import org.springframework.util.Assert;
  */
 public class DefaultBootstrapContext implements ConfigurableBootstrapContext {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DefaultBootstrapContext
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ConfigurableBootstrapContext
+	 *
+	 * - 关联类型: ApplicationContext, ApplicationListener, ConfigurableApplicationContext,
+	 * ApplicationEventMulticaster, SimpleApplicationEventMulticaster, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DefaultBootstrapContext - 继承: 无 - 实现/混入:
+	 * ConfigurableBootstrapContext - 关联类型: ApplicationContext, ApplicationListener,
+	 * ConfigurableApplicationContext, ApplicationEventMulticaster,
+	 * SimpleApplicationEventMulticaster, Assert - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Map<Class<?>, InstanceSupplier<?>> instanceSuppliers = new HashMap<>();
 
 	private final Map<Class<?>, Object> instances = new HashMap<>();

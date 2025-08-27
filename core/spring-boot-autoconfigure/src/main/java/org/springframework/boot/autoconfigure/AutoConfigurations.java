@@ -37,6 +37,27 @@ import org.springframework.util.ClassUtils;
  */
 public class AutoConfigurations extends Configurations implements Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AutoConfigurations
+	 *
+	 * - 继承: Configurations
+	 *
+	 * - 实现/混入: Ordered
+	 *
+	 * - 关联类型: Configurations, Ordered, SimpleMetadataReaderFactory, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AutoConfigurations - 继承: Configurations - 实现/混入: Ordered - 关联类型:
+	 * Configurations, Ordered, SimpleMetadataReaderFactory, ClassUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final SimpleMetadataReaderFactory metadataReaderFactory = new SimpleMetadataReaderFactory();
 
 	private static final int ORDER = AutoConfigurationImportSelector.ORDER;

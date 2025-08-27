@@ -33,6 +33,27 @@ import org.springframework.util.StringUtils;
  */
 public class DefaultSourceDirectoryUrlFilter implements SourceDirectoryUrlFilter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DefaultSourceDirectoryUrlFilter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: SourceDirectoryUrlFilter
+	 *
+	 * - 关联类型: StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DefaultSourceDirectoryUrlFilter - 继承: 无 - 实现/混入:
+	 * SourceDirectoryUrlFilter - 关联类型: StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String[] COMMON_ENDINGS = { "/target/classes", "/bin" };
 
 	private static final Pattern URL_MODULE_PATTERN = Pattern.compile(".*/(.+)\\.jar");

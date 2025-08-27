@@ -70,6 +70,29 @@ import org.springframework.util.StringUtils;
 @ConditionalOnProperty(name = "spring.data.redis.client-type", havingValue = "lettuce", matchIfMissing = true)
 class LettuceConnectionConfiguration extends RedisConnectionConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LettuceConnectionConfiguration
+	 *
+	 * - 继承: RedisConnectionConfiguration
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnProperty, ConditionalOnThreading, Refresh, Pool, SslBundle
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LettuceConnectionConfiguration - 继承: RedisConnectionConfiguration -
+	 * 实现/混入: 无 - 关联类型: ObjectProvider, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnProperty, ConditionalOnThreading, Refresh, Pool, SslBundle - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	LettuceConnectionConfiguration(RedisProperties properties,
 			ObjectProvider<RedisStandaloneConfiguration> standaloneConfigurationProvider,
 			ObjectProvider<RedisSentinelConfiguration> sentinelConfigurationProvider,

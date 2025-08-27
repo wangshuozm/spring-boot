@@ -26,7 +26,14 @@ import org.springframework.http.client.ReactorResourceFactory
 import reactor.netty.http.client.HttpClient
 
 @Configuration(proxyBeanMethods = false)
-class MyReactorNettyClientConfiguration {
+class MyReactorNettyClientConfiguration {    /* 中文注释-类关系
+  - 类名: MyReactorNettyClientConfiguration
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: Bean, Configuration, ClientHttpConnector, ReactorClientHttpConnector, ReactorResourceFactory, HttpClient
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Bean
 	fun clientHttpConnector(resourceFactory: ReactorResourceFactory): ClientHttpConnector {

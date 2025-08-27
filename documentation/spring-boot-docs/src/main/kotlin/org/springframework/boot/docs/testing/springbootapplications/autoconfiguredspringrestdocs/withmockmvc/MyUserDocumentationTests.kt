@@ -27,7 +27,14 @@ import org.springframework.test.web.servlet.assertj.MockMvcTester
 
 @WebMvcTest(UserController::class)
 @AutoConfigureRestDocs
-class MyUserDocumentationTests(@Autowired val mvc: MockMvcTester) {
+class MyUserDocumentationTests(@Autowired val mvc: MockMvcTester) {    /* 中文注释-类关系
+  - 类名: MyUserDocumentationTests
+  - 继承: MockMvcTester)
+  - 实现/混入: 无
+  - 关联类型: Autowired, AutoConfigureRestDocs, WebMvcTest, MediaType, MockMvcRestDocumentation, MockMvcTester
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Test
 	fun listUsers() {

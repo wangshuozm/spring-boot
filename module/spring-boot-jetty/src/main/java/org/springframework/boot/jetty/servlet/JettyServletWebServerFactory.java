@@ -119,6 +119,33 @@ import org.springframework.util.StringUtils;
 public class JettyServletWebServerFactory extends JettyWebServerFactory
 		implements ConfigurableJettyWebServerFactory, ConfigurableServletWebServerFactory, ResourceLoaderAware {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JettyServletWebServerFactory
+	 *
+	 * - 继承: JettyWebServerFactory
+	 *
+	 * - 实现/混入: ConfigurableJettyWebServerFactory, ConfigurableServletWebServerFactory,
+	 * ResourceLoaderAware
+	 *
+	 * - 关联类型: ConfigurableJettyWebServerFactory, ForwardHeadersCustomizer,
+	 * JettyServerCustomizer, JettyWebServer, JettyWebServerFactory, ErrorPage, SameSite,
+	 * MimeMappings
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JettyServletWebServerFactory - 继承: JettyWebServerFactory - 实现/混入:
+	 * ConfigurableJettyWebServerFactory, ConfigurableServletWebServerFactory,
+	 * ResourceLoaderAware - 关联类型: ConfigurableJettyWebServerFactory,
+	 * ForwardHeadersCustomizer, JettyServerCustomizer, JettyWebServer,
+	 * JettyWebServerFactory, ErrorPage, SameSite, MimeMappings - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(JettyServletWebServerFactory.class);
 
 	private final ServletWebServerSettings settings = new ServletWebServerSettings();

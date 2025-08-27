@@ -37,6 +37,29 @@ import org.springframework.core.type.AnnotatedTypeMetadata;
  */
 class ClientsConfiguredCondition extends SpringBootCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ClientsConfiguredCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionMessage, ConditionOutcome, SpringBootCondition, Bindable, Binder,
+	 * ConditionContext, Environment, AnnotatedTypeMetadata
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ClientsConfiguredCondition - 继承: SpringBootCondition - 实现/混入: 无 -
+	 * 关联类型: ConditionMessage, ConditionOutcome, SpringBootCondition, Bindable, Binder,
+	 * ConditionContext, Environment, AnnotatedTypeMetadata - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Bindable<Map<String, OAuth2ClientProperties.Registration>> STRING_REGISTRATION_MAP = Bindable
 		.mapOf(String.class, OAuth2ClientProperties.Registration.class);
 

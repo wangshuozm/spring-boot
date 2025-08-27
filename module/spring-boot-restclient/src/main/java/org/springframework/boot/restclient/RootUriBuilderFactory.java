@@ -31,6 +31,28 @@ import org.springframework.web.util.UriTemplateHandler;
  */
 public class RootUriBuilderFactory extends RootUriTemplateHandler implements UriBuilderFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RootUriBuilderFactory
+	 *
+	 * - 继承: RootUriTemplateHandler
+	 *
+	 * - 实现/混入: UriBuilderFactory
+	 *
+	 * - 关联类型: Assert, RestTemplate, UriBuilder, UriBuilderFactory, UriComponentsBuilder,
+	 * UriTemplateHandler
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RootUriBuilderFactory - 继承: RootUriTemplateHandler - 实现/混入:
+	 * UriBuilderFactory - 关联类型: Assert, RestTemplate, UriBuilder, UriBuilderFactory,
+	 * UriComponentsBuilder, UriTemplateHandler - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	RootUriBuilderFactory(String rootUri, UriTemplateHandler delegate) {
 		super(rootUri, delegate);
 	}

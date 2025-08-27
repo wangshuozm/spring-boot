@@ -39,6 +39,28 @@ import org.springframework.web.cors.CorsConfiguration;
 @ConfigurationProperties("spring.graphql.cors")
 public class GraphQlCorsProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: GraphQlCorsProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, PropertyMapper, DurationUnit, CollectionUtils,
+	 * CorsConfiguration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: GraphQlCorsProperties - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurationProperties, PropertyMapper, DurationUnit, CollectionUtils,
+	 * CorsConfiguration - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * List of origins to allow with '*' allowing all origins. When allow-credentials is
 	 * enabled, '*' cannot be used, and setting origin patterns should be considered

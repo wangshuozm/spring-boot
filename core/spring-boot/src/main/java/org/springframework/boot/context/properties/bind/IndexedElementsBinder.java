@@ -43,6 +43,29 @@ import org.springframework.core.ResolvableType;
  */
 abstract class IndexedElementsBinder<T> extends AggregateBinder<T> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: IndexedElementsBinder
+	 *
+	 * - 继承: AggregateBinder<T>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Context, ConfigurationProperty, ConfigurationPropertyName, Form,
+	 * ConfigurationPropertySource, IterableConfigurationPropertySource, ResolvableType
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: IndexedElementsBinder - 继承: AggregateBinder<T> - 实现/混入: 无 - 关联类型:
+	 * Context, ConfigurationProperty, ConfigurationPropertyName, Form,
+	 * ConfigurationPropertySource, IterableConfigurationPropertySource, ResolvableType -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String[] INDEXES;
 	static {
 		INDEXES = new String[10];

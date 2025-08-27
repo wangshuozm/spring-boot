@@ -42,6 +42,29 @@ import org.springframework.security.oauth2.server.authorization.settings.TokenSe
  */
 final class OAuth2AuthorizationServerPropertiesMapper {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OAuth2AuthorizationServerPropertiesMapper
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: PropertyMapper, Client, Registration, AuthorizationGrantType,
+	 * ClientAuthenticationMethod, JwsAlgorithm, MacAlgorithm, SignatureAlgorithm
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OAuth2AuthorizationServerPropertiesMapper - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * PropertyMapper, Client, Registration, AuthorizationGrantType,
+	 * ClientAuthenticationMethod, JwsAlgorithm, MacAlgorithm, SignatureAlgorithm - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private final OAuth2AuthorizationServerProperties properties;
 
 	OAuth2AuthorizationServerPropertiesMapper(OAuth2AuthorizationServerProperties properties) {

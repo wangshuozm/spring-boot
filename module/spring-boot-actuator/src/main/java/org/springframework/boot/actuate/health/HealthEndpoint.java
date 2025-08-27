@@ -46,6 +46,28 @@ import org.springframework.boot.health.registry.ReactiveHealthContributorRegistr
 @Endpoint(id = "health")
 public class HealthEndpoint extends HealthEndpointSupport<Health, HealthDescriptor> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HealthEndpoint
+	 *
+	 * - 继承: HealthEndpointSupport<Health
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ApiVersion, EndpointId, SecurityContext, Endpoint, ReadOperation, Selector,
+	 * Match, Health
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HealthEndpoint - 继承: HealthEndpointSupport< Health - 实现/混入: 无 -
+	 * 关联类型: ApiVersion, EndpointId, SecurityContext, Endpoint, ReadOperation, Selector,
+	 * Match, Health - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Health endpoint id.
 	 */

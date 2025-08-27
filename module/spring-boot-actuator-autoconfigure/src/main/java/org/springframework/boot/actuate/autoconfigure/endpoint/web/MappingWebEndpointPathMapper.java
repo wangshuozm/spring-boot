@@ -36,6 +36,27 @@ import org.springframework.util.StringUtils;
 @Order(Ordered.HIGHEST_PRECEDENCE)
 class MappingWebEndpointPathMapper implements PathMapper {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MappingWebEndpointPathMapper
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: PathMapper
+	 *
+	 * - 关联类型: EndpointId, PathMapper, Ordered, Order, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MappingWebEndpointPathMapper - 继承: 无 - 实现/混入: PathMapper - 关联类型:
+	 * EndpointId, PathMapper, Ordered, Order, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Map<EndpointId, String> pathMapping;
 
 	MappingWebEndpointPathMapper(Map<String, String> pathMapping) {

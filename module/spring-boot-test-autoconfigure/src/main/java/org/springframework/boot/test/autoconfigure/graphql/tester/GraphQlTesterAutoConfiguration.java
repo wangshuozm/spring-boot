@@ -41,6 +41,29 @@ import org.springframework.http.MediaType;
 @ConditionalOnClass({ GraphQL.class, GraphQlTester.class })
 public final class GraphQlTesterAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: GraphQlTesterAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectMapper, ObjectProvider, AutoConfiguration, ConditionalOnBean,
+	 * ConditionalOnClass, ConditionalOnMissingBean, GraphQlAutoConfiguration, Bean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: GraphQlTesterAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ObjectMapper, ObjectProvider, AutoConfiguration, ConditionalOnBean,
+	 * ConditionalOnClass, ConditionalOnMissingBean, GraphQlAutoConfiguration, Bean - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final MediaType APPLICATION_GRAPHQL = new MediaType("application", "graphql+json");
 
 	@Bean

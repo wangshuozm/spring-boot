@@ -47,6 +47,29 @@ import org.springframework.web.context.WebApplicationContext;
 @Order(Ordered.HIGHEST_PRECEDENCE + 20)
 class OnWebApplicationCondition extends FilteringSpringBootCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OnWebApplicationCondition
+	 *
+	 * - 继承: FilteringSpringBootCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AutoConfigurationMetadata, Type, ConfigurableReactiveWebEnvironment,
+	 * ReactiveWebApplicationContext, Condition, ConditionContext, Ordered, Order
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OnWebApplicationCondition - 继承: FilteringSpringBootCondition -
+	 * 实现/混入: 无 - 关联类型: AutoConfigurationMetadata, Type,
+	 * ConfigurableReactiveWebEnvironment, ReactiveWebApplicationContext, Condition,
+	 * ConditionContext, Ordered, Order - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String SERVLET_WEB_APPLICATION_CLASS = "org.springframework.web.context.support.GenericWebApplicationContext";
 
 	private static final String REACTIVE_WEB_APPLICATION_CLASS = "org.springframework.web.reactive.HandlerResult";

@@ -45,6 +45,30 @@ import org.springframework.web.util.pattern.PathPatternRouteMatcher;
 @ConditionalOnClass({ io.rsocket.RSocket.class, RSocketStrategies.class, PooledByteBufAllocator.class })
 public final class RSocketStrategiesAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RSocketStrategiesAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectMapper, CBORFactory, ObjectProvider, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * ConditionalOnMissingBean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RSocketStrategiesAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ObjectMapper, CBORFactory, ObjectProvider, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * ConditionalOnMissingBean - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String PATHPATTERN_ROUTEMATCHER_CLASS = "org.springframework.web.util.pattern.PathPatternRouteMatcher";
 
 	@Bean

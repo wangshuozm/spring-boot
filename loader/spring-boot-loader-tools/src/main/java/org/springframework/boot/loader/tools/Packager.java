@@ -59,6 +59,27 @@ import org.springframework.util.StringUtils;
  */
 public abstract class Packager {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Packager
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: EntryTransformer, UnpackHandler, SpringFactoriesLoader, Assert, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Packager - 继承: 无 - 实现/混入: 无 - 关联类型: EntryTransformer, UnpackHandler,
+	 * SpringFactoriesLoader, Assert, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String MAIN_CLASS_ATTRIBUTE = "Main-Class";
 
 	private static final String START_CLASS_ATTRIBUTE = "Start-Class";

@@ -21,7 +21,14 @@ import org.springframework.boot.context.properties.ConfigurationProperties
 @ConfigurationProperties("my.server")
 class MyServerProperties(
 	var name: String,
-	var host: Host) {
+	var host: Host) {    /* 中文注释-类关系
+  - 类名: MyServerProperties
+  - 继承: String
+  - 实现/混入: 无
+  - 关联类型: ConfigurationProperties
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	class Host(val ip: String, val port: Int = 0)
 

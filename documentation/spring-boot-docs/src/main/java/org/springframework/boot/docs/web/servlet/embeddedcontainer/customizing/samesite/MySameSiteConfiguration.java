@@ -23,6 +23,27 @@ import org.springframework.context.annotation.Configuration;
 @Configuration(proxyBeanMethods = false)
 public class MySameSiteConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MySameSiteConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: CookieSameSiteSupplier, Bean, Configuration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MySameSiteConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * CookieSameSiteSupplier, Bean, Configuration - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean
 	public CookieSameSiteSupplier applicationCookieSameSiteSupplier() {
 		return CookieSameSiteSupplier.ofLax().whenHasNameMatching("myapp.*");

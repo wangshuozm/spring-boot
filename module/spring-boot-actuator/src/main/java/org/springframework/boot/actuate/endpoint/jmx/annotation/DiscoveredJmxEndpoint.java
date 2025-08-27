@@ -32,6 +32,29 @@ import org.springframework.boot.actuate.endpoint.jmx.JmxOperation;
  */
 class DiscoveredJmxEndpoint extends AbstractDiscoveredEndpoint<JmxOperation> implements ExposableJmxEndpoint {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DiscoveredJmxEndpoint
+	 *
+	 * - 继承: AbstractDiscoveredEndpoint<JmxOperation>
+	 *
+	 * - 实现/混入: ExposableJmxEndpoint
+	 *
+	 * - 关联类型: Access, EndpointId, AbstractDiscoveredEndpoint, EndpointDiscoverer,
+	 * ExposableJmxEndpoint, JmxOperation
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DiscoveredJmxEndpoint - 继承: AbstractDiscoveredEndpoint<JmxOperation>
+	 * - 实现/混入: ExposableJmxEndpoint - 关联类型: Access, EndpointId,
+	 * AbstractDiscoveredEndpoint, EndpointDiscoverer, ExposableJmxEndpoint, JmxOperation
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@SuppressWarnings("removal")
 	DiscoveredJmxEndpoint(EndpointDiscoverer<?, ?> discoverer, Object endpointBean, EndpointId id, Access defaultAccess,
 			Collection<JmxOperation> operations) {

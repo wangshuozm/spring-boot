@@ -20,7 +20,14 @@ import org.springframework.beans.factory.annotation.Autowired
 import org.springframework.boot.test.autoconfigure.data.neo4j.DataNeo4jTest
 
 @DataNeo4jTest
-class MyDataNeo4jTests(@Autowired val repository: SomeRepository) {
+class MyDataNeo4jTests(@Autowired val repository: SomeRepository) {    /* 中文注释-类关系
+  - 类名: MyDataNeo4jTests
+  - 继承: SomeRepository)
+  - 实现/混入: 无
+  - 关联类型: Autowired, DataNeo4jTest
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	// ...
 

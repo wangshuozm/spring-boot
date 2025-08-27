@@ -21,7 +21,14 @@ import org.springframework.boot.test.autoconfigure.data.ldap.DataLdapTest
 import org.springframework.ldap.core.LdapTemplate
 
 @DataLdapTest
-class MyDataLdapTests(@Autowired val ldapTemplate: LdapTemplate) {
+class MyDataLdapTests(@Autowired val ldapTemplate: LdapTemplate) {    /* 中文注释-类关系
+  - 类名: MyDataLdapTests
+  - 继承: LdapTemplate)
+  - 实现/混入: 无
+  - 关联类型: Autowired, DataLdapTest, LdapTemplate
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	// ...
 

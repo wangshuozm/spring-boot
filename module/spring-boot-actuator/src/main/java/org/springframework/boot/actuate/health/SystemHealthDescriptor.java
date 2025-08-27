@@ -34,6 +34,27 @@ import org.springframework.boot.health.contributor.Status;
  */
 public final class SystemHealthDescriptor extends CompositeHealthDescriptor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SystemHealthDescriptor
+	 *
+	 * - 继承: CompositeHealthDescriptor
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonInclude, Include, ApiVersion, Status
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SystemHealthDescriptor - 继承: CompositeHealthDescriptor - 实现/混入: 无 -
+	 * 关联类型: JsonInclude, Include, ApiVersion, Status - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Set<String> groups;
 
 	SystemHealthDescriptor(ApiVersion apiVersion, Status status, @Nullable Map<String, HealthDescriptor> components,

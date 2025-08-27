@@ -33,6 +33,26 @@ import org.springframework.core.SmartClassLoader;
  */
 class ResourcesClassLoader extends ClassLoader implements SmartClassLoader {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ResourcesClassLoader
+	 *
+	 * - 继承: ClassLoader
+	 *
+	 * - 实现/混入: SmartClassLoader
+	 *
+	 * - 关联类型: SmartClassLoader
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ResourcesClassLoader - 继承: ClassLoader - 实现/混入: SmartClassLoader -
+	 * 关联类型: SmartClassLoader - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Resources resources;
 
 	ResourcesClassLoader(ClassLoader parent, Resources resources) {

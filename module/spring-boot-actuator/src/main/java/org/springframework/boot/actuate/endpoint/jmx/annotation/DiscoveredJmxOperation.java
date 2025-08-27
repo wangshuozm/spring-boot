@@ -52,6 +52,31 @@ import org.springframework.util.StringUtils;
  */
 class DiscoveredJmxOperation extends AbstractDiscoveredOperation implements JmxOperation {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DiscoveredJmxOperation
+	 *
+	 * - 继承: AbstractDiscoveredOperation
+	 *
+	 * - 实现/混入: JmxOperation
+	 *
+	 * - 关联类型: EndpointId, AbstractDiscoveredOperation, DiscoveredOperationMethod,
+	 * OperationInvoker, OperationParameter, OperationParameters, OperationMethod,
+	 * JmxOperation
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DiscoveredJmxOperation - 继承: AbstractDiscoveredOperation - 实现/混入:
+	 * JmxOperation - 关联类型: EndpointId, AbstractDiscoveredOperation,
+	 * DiscoveredOperationMethod, OperationInvoker, OperationParameter,
+	 * OperationParameters, OperationMethod, JmxOperation - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final JmxAttributeSource jmxAttributeSource = new AnnotationJmxAttributeSource();
 
 	private final String name;

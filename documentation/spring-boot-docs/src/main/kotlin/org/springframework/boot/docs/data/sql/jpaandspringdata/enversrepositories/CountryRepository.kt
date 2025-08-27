@@ -24,7 +24,14 @@ import org.springframework.data.repository.history.RevisionRepository
 
 interface CountryRepository :
 		RevisionRepository<Country, Long, Int>,
-		Repository<Country, Long> {
+		Repository<Country, Long> {    /* 中文注释-类关系
+  - 类名: CountryRepository
+  - 继承: RevisionRepository<Country, Long, Int>
+  - 实现/混入: 无
+  - 关联类型: Country, Page, Pageable, Repository, RevisionRepository
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	fun findAll(pageable: Pageable?): Page<Country>?
 

@@ -51,6 +51,33 @@ import org.springframework.util.ClassUtils;
 public class TomcatReactiveWebServerFactory extends TomcatWebServerFactory
 		implements ConfigurableTomcatWebServerFactory, ConfigurableReactiveWebServerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TomcatReactiveWebServerFactory
+	 *
+	 * - 继承: TomcatWebServerFactory
+	 *
+	 * - 实现/混入: ConfigurableTomcatWebServerFactory, ConfigurableReactiveWebServerFactory
+	 *
+	 * - 关联类型: ConfigurableTomcatWebServerFactory,
+	 * DisableReferenceClearingContextCustomizer, TomcatEmbeddedContext,
+	 * TomcatEmbeddedWebappClassLoader, TomcatWebServer, TomcatWebServerFactory,
+	 * WebServer, ConfigurableReactiveWebServerFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TomcatReactiveWebServerFactory - 继承: TomcatWebServerFactory - 实现/混入:
+	 * ConfigurableTomcatWebServerFactory, ConfigurableReactiveWebServerFactory - 关联类型:
+	 * ConfigurableTomcatWebServerFactory, DisableReferenceClearingContextCustomizer,
+	 * TomcatEmbeddedContext, TomcatEmbeddedWebappClassLoader, TomcatWebServer,
+	 * TomcatWebServerFactory, WebServer, ConfigurableReactiveWebServerFactory - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@link TomcatReactiveWebServerFactory} instance.
 	 */

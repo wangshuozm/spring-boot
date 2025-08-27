@@ -29,6 +29,26 @@ import org.springframework.cache.CacheManager;
 @FunctionalInterface
 public interface CacheManagerCustomizer<T extends CacheManager> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CacheManagerCustomizer
+	 *
+	 * - 继承: CacheManager>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: CacheManager
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CacheManagerCustomizer - 继承: CacheManager> - 实现/混入: 无 - 关联类型:
+	 * CacheManager - 说明: 该类通过继承/实现与相关类型建立关系， 且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Customize the cache manager.
 	 * @param cacheManager the {@code CacheManager} to customize

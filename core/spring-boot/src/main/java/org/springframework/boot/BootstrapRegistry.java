@@ -48,6 +48,26 @@ import org.springframework.util.Assert;
  */
 public interface BootstrapRegistry {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BootstrapRegistry
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ApplicationContext, ApplicationListener, Environment, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BootstrapRegistry - 继承: 无 - 实现/混入: 无 - 关联类型: ApplicationContext,
+	 * ApplicationListener, Environment, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Register a specific type with the registry. If the specified type has already been
 	 * registered and has not been obtained as a {@link Scope#SINGLETON singleton}, it

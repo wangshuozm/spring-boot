@@ -54,6 +54,30 @@ import org.springframework.web.filter.DelegatingFilterProxy;
 public class DelegatingFilterProxyRegistrationBean extends AbstractFilterRegistrationBean<DelegatingFilterProxy>
 		implements ApplicationContextAware {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DelegatingFilterProxyRegistrationBean
+	 *
+	 * - 继承: AbstractFilterRegistrationBean<DelegatingFilterProxy>
+	 *
+	 * - 实现/混入: ApplicationContextAware
+	 *
+	 * - 关联类型: BeansException, ApplicationContext, ApplicationContextAware, Assert,
+	 * WebApplicationContext, DelegatingFilterProxy
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DelegatingFilterProxyRegistrationBean - 继承:
+	 * AbstractFilterRegistrationBean< DelegatingFilterProxy> - 实现/混入:
+	 * ApplicationContextAware - 关联类型: BeansException, ApplicationContext,
+	 * ApplicationContextAware, Assert, WebApplicationContext, DelegatingFilterProxy - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@SuppressWarnings("NullAway.Init")
 	private ApplicationContext applicationContext;
 

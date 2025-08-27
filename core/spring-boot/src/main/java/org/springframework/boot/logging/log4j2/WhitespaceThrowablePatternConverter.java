@@ -35,6 +35,26 @@ import org.jspecify.annotations.Nullable;
 @ConverterKeys({ "wEx", "wThrowable", "wException" })
 public final class WhitespaceThrowablePatternConverter extends ThrowablePatternConverter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WhitespaceThrowablePatternConverter
+	 *
+	 * - 继承: ThrowablePatternConverter
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WhitespaceThrowablePatternConverter - 继承: ThrowablePatternConverter
+	 * - 实现/混入: 无 - 关联类型: 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private WhitespaceThrowablePatternConverter(Configuration configuration, String @Nullable [] options) {
 		super("WhitespaceThrowable", "throwable", options, configuration);
 	}

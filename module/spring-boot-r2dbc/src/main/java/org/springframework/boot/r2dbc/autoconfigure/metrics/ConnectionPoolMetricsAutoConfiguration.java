@@ -47,6 +47,30 @@ import org.springframework.boot.r2dbc.metrics.ConnectionPoolMetrics;
 @ConditionalOnBean({ ConnectionFactory.class, MeterRegistry.class })
 public final class ConnectionPoolMetricsAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConnectionPoolMetricsAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: MeterRegistry, Tags, Autowired, ConfigurableListableBeanFactory,
+	 * SimpleAutowireCandidateResolver, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionalOnBean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConnectionPoolMetricsAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * MeterRegistry, Tags, Autowired, ConfigurableListableBeanFactory,
+	 * SimpleAutowireCandidateResolver, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionalOnBean - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Autowired
 	void bindConnectionPoolsToRegistry(ConfigurableListableBeanFactory beanFactory, MeterRegistry registry) {
 		SimpleAutowireCandidateResolver.resolveAutowireCandidates(beanFactory, ConnectionFactory.class)

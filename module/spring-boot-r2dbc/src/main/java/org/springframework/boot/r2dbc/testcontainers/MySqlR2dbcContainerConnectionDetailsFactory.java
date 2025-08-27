@@ -36,6 +36,30 @@ import org.springframework.boot.testcontainers.service.connection.ServiceConnect
 class MySqlR2dbcContainerConnectionDetailsFactory
 		extends ContainerConnectionDetailsFactory<MySQLContainer<?>, R2dbcConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MySqlR2dbcContainerConnectionDetailsFactory
+	 *
+	 * - 继承: ContainerConnectionDetailsFactory<MySQLContainer<?>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: R2dbcConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: MySqlR2dbcContainerConnectionDetailsFactory - 继承:
+	 * ContainerConnectionDetailsFactory < MySQLContainer < ? > - 实现 / 混入: 无 - 关联类型:
+	 * R2dbcConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 /
+	 * 方法中组合使用导入类型。
+	 */
+
 	MySqlR2dbcContainerConnectionDetailsFactory() {
 		super(ANY_CONNECTION_NAME, "io.r2dbc.spi.ConnectionFactoryOptions");
 	}

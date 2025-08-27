@@ -33,6 +33,29 @@ import org.springframework.boot.cache.actuate.endpoint.CachesEndpoint.CacheEntry
 @EndpointWebExtension(endpoint = CachesEndpoint.class)
 public class CachesEndpointWebExtension {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CachesEndpointWebExtension
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: DeleteOperation, OptionalParameter, ReadOperation, Selector,
+	 * WebEndpointResponse, EndpointWebExtension, CacheEntryDescriptor
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CachesEndpointWebExtension - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * DeleteOperation, OptionalParameter, ReadOperation, Selector, WebEndpointResponse,
+	 * EndpointWebExtension, CacheEntryDescriptor - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final CachesEndpoint delegate;
 
 	public CachesEndpointWebExtension(CachesEndpoint delegate) {

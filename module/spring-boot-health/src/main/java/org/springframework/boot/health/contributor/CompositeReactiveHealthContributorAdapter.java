@@ -26,6 +26,27 @@ package org.springframework.boot.health.contributor;
 class CompositeReactiveHealthContributorAdapter extends ReactiveHealthContributorsAdapter
 		implements CompositeHealthContributor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CompositeReactiveHealthContributorAdapter
+	 *
+	 * - 继承: ReactiveHealthContributorsAdapter
+	 *
+	 * - 实现/混入: CompositeHealthContributor
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CompositeReactiveHealthContributorAdapter - 继承:
+	 * ReactiveHealthContributorsAdapter - 实现/混入: CompositeHealthContributor - 关联类型: 无 -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	CompositeReactiveHealthContributorAdapter(ReactiveHealthContributors delegate) {
 		super(delegate);
 	}

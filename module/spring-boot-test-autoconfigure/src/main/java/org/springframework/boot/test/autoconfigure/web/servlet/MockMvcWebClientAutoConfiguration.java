@@ -40,6 +40,29 @@ import org.springframework.test.web.servlet.htmlunit.MockMvcWebClientBuilder;
 @ConditionalOnBooleanProperty(name = "spring.test.mockmvc.webclient.enabled", matchIfMissing = true)
 public final class MockMvcWebClientAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MockMvcWebClientAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AutoConfiguration, ConditionalOnBean, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass, ConditionalOnMissingBean, LocalHostWebClient, Bean, Environment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MockMvcWebClientAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * AutoConfiguration, ConditionalOnBean, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass, ConditionalOnMissingBean, LocalHostWebClient, Bean, Environment
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnMissingBean({ WebClient.class, MockMvcWebClientBuilder.class })
 	@ConditionalOnBean(MockMvc.class)

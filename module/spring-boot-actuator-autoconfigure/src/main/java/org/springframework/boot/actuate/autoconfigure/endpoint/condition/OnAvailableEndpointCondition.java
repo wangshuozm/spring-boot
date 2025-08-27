@@ -64,6 +64,30 @@ import org.springframework.util.ConcurrentReferenceHashMap;
  */
 class OnAvailableEndpointCondition extends SpringBootCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OnAvailableEndpointCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: PropertiesEndpointAccessResolver, EndpointExposure,
+	 * IncludeExcludeEndpointFilter, Access, EndpointAccessResolver, EndpointId,
+	 * ExposableEndpoint, Endpoint
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OnAvailableEndpointCondition - 继承: SpringBootCondition - 实现/混入: 无 -
+	 * 关联类型: PropertiesEndpointAccessResolver, EndpointExposure,
+	 * IncludeExcludeEndpointFilter, Access, EndpointAccessResolver, EndpointId,
+	 * ExposableEndpoint, Endpoint - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String JMX_ENABLED_KEY = "spring.jmx.enabled";
 
 	private static final Map<Environment, EndpointAccessResolver> accessResolversCache = new ConcurrentReferenceHashMap<>();

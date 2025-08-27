@@ -33,6 +33,27 @@ import org.springframework.web.bind.annotation.RequestMapping;
 @Deprecated(since = "3.3.3", forRemoval = true)
 public interface ExposableControllerEndpoint extends ExposableEndpoint<Operation>, PathMappedEndpoint {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ExposableControllerEndpoint
+	 *
+	 * - 继承: ExposableEndpoint<Operation>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ExposableEndpoint, Operation, PathMappedEndpoint, RequestMapping
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ExposableControllerEndpoint - 继承: ExposableEndpoint<Operation> -
+	 * 实现/混入: 无 - 关联类型: ExposableEndpoint, Operation, PathMappedEndpoint, RequestMapping -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Return the source controller that contains {@link RequestMapping @RequestMapping}
 	 * methods.

@@ -19,7 +19,14 @@ package org.springframework.boot.docs.web.reactive.webflux
 import org.springframework.data.repository.reactive.ReactiveCrudRepository
 import reactor.core.publisher.Flux
 
-interface CustomerRepository : ReactiveCrudRepository<Customer, Long> {
+interface CustomerRepository : ReactiveCrudRepository<Customer, Long> {    /* 中文注释-类关系
+  - 类名: CustomerRepository
+  - 继承: ReactiveCrudRepository<Customer, Long>
+  - 实现/混入: 无
+  - 关联类型: ReactiveCrudRepository, Flux
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	fun findByUser(user: User?): Flux<Customer?>?
 

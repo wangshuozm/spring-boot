@@ -104,6 +104,29 @@ import org.springframework.web.context.support.GenericWebApplicationContext;
  */
 public class SpringBootContextLoader extends AbstractContextLoader implements AotContextLoader {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringBootContextLoader
+	 *
+	 * - 继承: AbstractContextLoader
+	 *
+	 * - 实现/混入: AotContextLoader
+	 *
+	 * - 关联类型: ExecutableMode, RuntimeHints, BeanUtils, ApplicationContextFactory, Banner,
+	 * ConfigurableBootstrapContext, SpringApplication, AbandonedRunException
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringBootContextLoader - 继承: AbstractContextLoader - 实现/混入:
+	 * AotContextLoader - 关联类型: ExecutableMode, RuntimeHints, BeanUtils,
+	 * ApplicationContextFactory, Banner, ConfigurableBootstrapContext, SpringApplication,
+	 * AbandonedRunException - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Consumer<SpringApplication> ALREADY_CONFIGURED = (springApplication) -> {
 	};
 

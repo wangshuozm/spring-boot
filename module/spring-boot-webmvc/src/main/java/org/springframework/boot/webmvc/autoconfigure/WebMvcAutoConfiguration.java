@@ -158,6 +158,30 @@ import org.springframework.web.util.UrlPathHelper;
 @ImportRuntimeHints(WebResourcesRuntimeHints.class)
 public final class WebMvcAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebMvcAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeanFactory, ListableBeanFactory, NoSuchBeanDefinitionException,
+	 * ObjectProvider, AutoConfiguration, AutoConfigureOrder, EnableAutoConfiguration,
+	 * ConditionalOnBean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebMvcAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型: BeanFactory,
+	 * ListableBeanFactory, NoSuchBeanDefinitionException, ObjectProvider,
+	 * AutoConfiguration, AutoConfigureOrder, EnableAutoConfiguration, ConditionalOnBean -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * The default Spring MVC view prefix.
 	 */

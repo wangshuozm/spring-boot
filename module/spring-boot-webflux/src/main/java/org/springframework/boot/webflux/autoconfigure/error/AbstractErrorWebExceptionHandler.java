@@ -61,6 +61,31 @@ import org.springframework.web.util.HtmlUtils;
  */
 public abstract class AbstractErrorWebExceptionHandler implements ErrorWebExceptionHandler, InitializingBean {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractErrorWebExceptionHandler
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ErrorWebExceptionHandler, InitializingBean
+	 *
+	 * - 关联类型: Mono, InitializingBean, TemplateAvailabilityProviders, Resources,
+	 * ErrorAttributeOptions, ErrorAttributes, ErrorWebExceptionHandler,
+	 * ApplicationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractErrorWebExceptionHandler - 继承: 无 - 实现/混入:
+	 * ErrorWebExceptionHandler, InitializingBean - 关联类型: Mono, InitializingBean,
+	 * TemplateAvailabilityProviders, Resources, ErrorAttributeOptions, ErrorAttributes,
+	 * ErrorWebExceptionHandler, ApplicationContext - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = HttpLogging.forLogName(AbstractErrorWebExceptionHandler.class);
 
 	private final ApplicationContext applicationContext;
@@ -341,6 +366,30 @@ public abstract class AbstractErrorWebExceptionHandler implements ErrorWebExcept
 	}
 
 	private final class ResponseContext implements ServerResponse.Context {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: ResponseContext
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: Context
+		 *
+		 * - 关联类型: Mono, InitializingBean, TemplateAvailabilityProviders, Resources,
+		 * ErrorAttributeOptions, ErrorAttributes, ErrorWebExceptionHandler,
+		 * ApplicationContext
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: ResponseContext - 继承: 无 - 实现/混入: Context - 关联类型: Mono,
+		 * InitializingBean, TemplateAvailabilityProviders, Resources,
+		 * ErrorAttributeOptions, ErrorAttributes, ErrorWebExceptionHandler,
+		 * ApplicationContext - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		@Override
 		public List<HttpMessageWriter<?>> messageWriters() {

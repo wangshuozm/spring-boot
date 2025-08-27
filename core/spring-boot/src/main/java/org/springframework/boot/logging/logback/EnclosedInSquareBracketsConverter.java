@@ -31,6 +31,27 @@ import org.springframework.util.StringUtils;
  */
 public class EnclosedInSquareBracketsConverter extends CompositeConverter<ILoggingEvent> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: EnclosedInSquareBracketsConverter
+	 *
+	 * - 继承: CompositeConverter<ILoggingEvent>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: EnclosedInSquareBracketsConverter - 继承:
+	 * CompositeConverter<ILoggingEvent> - 实现/混入: 无 - 关联类型: StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected String transform(ILoggingEvent event, String in) {
 		in = (!StringUtils.hasLength(in)) ? resolveFromFirstOption(event) : in;

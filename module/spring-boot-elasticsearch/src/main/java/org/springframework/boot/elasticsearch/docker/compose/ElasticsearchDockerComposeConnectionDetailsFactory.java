@@ -38,6 +38,30 @@ import org.springframework.boot.elasticsearch.autoconfigure.ElasticsearchConnect
 class ElasticsearchDockerComposeConnectionDetailsFactory
 		extends DockerComposeConnectionDetailsFactory<ElasticsearchConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ElasticsearchDockerComposeConnectionDetailsFactory
+	 *
+	 * - 继承: DockerComposeConnectionDetailsFactory<ElasticsearchConnectionDetails>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, ElasticsearchConnectionDetails, Protocol
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释- 类关系 - 类名: ElasticsearchDockerComposeConnectionDetailsFactory - 继承:
+	 * DockerComposeConnectionDetailsFactory < ElasticsearchConnectionDetails> - 实现/混入: 无
+	 * - 关联类型: RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, ElasticsearchConnectionDetails, Protocol - 说明:
+	 * 该类通过继承/ 实现与相关类型建立关系 ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String[] ELASTICSEARCH_CONTAINER_NAMES = { "elasticsearch", "bitnami/elasticsearch" };
 
 	private static final int ELASTICSEARCH_PORT = 9200;

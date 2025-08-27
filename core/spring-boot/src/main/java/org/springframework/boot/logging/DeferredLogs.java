@@ -35,6 +35,26 @@ import org.springframework.boot.logging.DeferredLog.Lines;
  */
 public class DeferredLogs implements DeferredLogFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DeferredLogs
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: DeferredLogFactory
+	 *
+	 * - 关联类型: Line, Lines
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DeferredLogs - 继承: 无 - 实现/混入: DeferredLogFactory - 关联类型: Line, Lines
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Lines lines = new Lines();
 
 	private final List<DeferredLog> loggers = new ArrayList<>();

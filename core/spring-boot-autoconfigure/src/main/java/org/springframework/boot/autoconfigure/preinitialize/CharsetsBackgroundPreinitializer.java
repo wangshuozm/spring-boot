@@ -25,6 +25,26 @@ import java.nio.charset.StandardCharsets;
  */
 final class CharsetsBackgroundPreinitializer implements BackgroundPreinitializer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CharsetsBackgroundPreinitializer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BackgroundPreinitializer
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CharsetsBackgroundPreinitializer - 继承: 无 - 实现/混入:
+	 * BackgroundPreinitializer - 关联类型: 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void preinitialize() throws Exception {
 		StandardCharsets.UTF_8.name();

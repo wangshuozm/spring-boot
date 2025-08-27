@@ -41,6 +41,32 @@ import org.springframework.util.StringUtils;
  */
 class BeanCurrentlyInCreationFailureAnalyzer extends AbstractFailureAnalyzer<BeanCurrentlyInCreationException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BeanCurrentlyInCreationFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<BeanCurrentlyInCreationException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeanCreationException, BeanCurrentlyInCreationException, BeanFactory,
+	 * InjectionPoint, UnsatisfiedDependencyException, AbstractAutowireCapableBeanFactory,
+	 * AbstractFailureAnalyzer, FailureAnalysis
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BeanCurrentlyInCreationFailureAnalyzer - 继承: AbstractFailureAnalyzer
+	 * < BeanCurrentlyInCreationException> - 实现/混入: 无 - 关联类型: BeanCreationException,
+	 * BeanCurrentlyInCreationException, BeanFactory, InjectionPoint,
+	 * UnsatisfiedDependencyException, AbstractAutowireCapableBeanFactory,
+	 * AbstractFailureAnalyzer, FailureAnalysis - 说明: 该类通过继承/实现与相关类型建立关系，
+	 * 且在成员/方法中组合使用导入类型。
+	 */
+
 	private final @Nullable AbstractAutowireCapableBeanFactory beanFactory;
 
 	BeanCurrentlyInCreationFailureAnalyzer(BeanFactory beanFactory) {

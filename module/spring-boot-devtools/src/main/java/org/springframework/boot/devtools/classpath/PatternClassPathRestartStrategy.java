@@ -29,6 +29,27 @@ import org.springframework.util.StringUtils;
  */
 public class PatternClassPathRestartStrategy implements ClassPathRestartStrategy {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PatternClassPathRestartStrategy
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ClassPathRestartStrategy
+	 *
+	 * - 关联类型: ChangedFile, AntPathMatcher, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PatternClassPathRestartStrategy - 继承: 无 - 实现/混入:
+	 * ClassPathRestartStrategy - 关联类型: ChangedFile, AntPathMatcher, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final AntPathMatcher matcher = new AntPathMatcher();
 
 	private final String[] excludePatterns;

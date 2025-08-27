@@ -63,6 +63,31 @@ import org.springframework.util.StringUtils;
 @EnableConfigurationProperties(Neo4jProperties.class)
 public final class Neo4jAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Neo4jAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionalOnClass, ConditionalOnMissingBean, EnableConfigurationProperties,
+	 * InvalidConfigurationPropertyValueException, Authentication
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Neo4jAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型: ObjectProvider,
+	 * AutoConfiguration, EnableAutoConfiguration, ConditionalOnClass,
+	 * ConditionalOnMissingBean, EnableConfigurationProperties,
+	 * InvalidConfigurationPropertyValueException, Authentication - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnMissingBean(Neo4jConnectionDetails.class)
 	PropertiesNeo4jConnectionDetails neo4jConnectionDetails(Neo4jProperties properties,

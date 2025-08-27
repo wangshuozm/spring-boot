@@ -44,6 +44,26 @@ import org.springframework.util.Assert;
  */
 public final class ConfigData {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConfigData
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Environment, PropertySource, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConfigData - 继承: 无 - 实现/混入: 无 - 关联类型: Environment, PropertySource,
+	 * Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final List<PropertySource<?>> propertySources;
 
 	private final PropertySourceOptions propertySourceOptions;
@@ -109,6 +129,26 @@ public final class ConfigData {
 	 */
 	@FunctionalInterface
 	public interface PropertySourceOptions {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: PropertySourceOptions
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: Environment, PropertySource, Assert
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: PropertySourceOptions - 继承: 无 - 实现/混入: 无 - 关联类型: Environment,
+		 * PropertySource, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		/**
 		 * {@link PropertySourceOptions} instance that always returns
@@ -266,6 +306,26 @@ public final class ConfigData {
 	 * Option flags that can be applied.
 	 */
 	public enum Option {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: Option
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: Environment, PropertySource, Assert
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: Option - 继承: 无 - 实现/混入: 无 - 关联类型: Environment, PropertySource,
+		 * Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		/**
 		 * Ignore all imports properties from the source.

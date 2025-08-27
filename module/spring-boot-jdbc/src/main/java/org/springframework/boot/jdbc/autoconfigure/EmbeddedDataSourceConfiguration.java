@@ -38,6 +38,31 @@ import org.springframework.util.Assert;
 @EnableConfigurationProperties(DataSourceProperties.class)
 public class EmbeddedDataSourceConfiguration implements BeanClassLoaderAware {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: EmbeddedDataSourceConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BeanClassLoaderAware
+	 *
+	 * - 关联类型: BeanClassLoaderAware, EnableConfigurationProperties,
+	 * EmbeddedDatabaseConnection, Bean, Configuration, EmbeddedDatabase,
+	 * EmbeddedDatabaseBuilder, EmbeddedDatabaseType
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: EmbeddedDataSourceConfiguration - 继承: 无 - 实现/混入:
+	 * BeanClassLoaderAware - 关联类型: BeanClassLoaderAware, EnableConfigurationProperties,
+	 * EmbeddedDatabaseConnection, Bean, Configuration, EmbeddedDatabase,
+	 * EmbeddedDatabaseBuilder, EmbeddedDatabaseType - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@SuppressWarnings("NullAway.Init")
 	private ClassLoader classLoader;
 

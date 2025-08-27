@@ -71,6 +71,30 @@ import org.springframework.util.StringUtils;
  */
 public class ServletContextInitializerBeans extends AbstractCollection<ServletContextInitializer> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ServletContextInitializerBeans
+	 *
+	 * - 继承: AbstractCollection<ServletContextInitializer>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ScopedProxyUtils, ListableBeanFactory, BeanDefinitionRegistry, Ordered,
+	 * AnnotationAwareOrderComparator, Order, Assert, LinkedMultiValueMap
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ServletContextInitializerBeans - 继承: AbstractCollection<
+	 * ServletContextInitializer> - 实现/混入: 无 - 关联类型: ScopedProxyUtils,
+	 * ListableBeanFactory, BeanDefinitionRegistry, Ordered,
+	 * AnnotationAwareOrderComparator, Order, Assert, LinkedMultiValueMap - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String DISPATCHER_SERVLET_NAME = "dispatcherServlet";
 
 	private static final Log logger = LogFactory.getLog(ServletContextInitializerBeans.class);

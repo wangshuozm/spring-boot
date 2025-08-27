@@ -33,6 +33,31 @@ import org.springframework.web.service.registry.HttpServiceGroup;
  */
 class WebClientCustomizerHttpServiceGroupConfigurer implements WebClientHttpServiceGroupConfigurer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebClientCustomizerHttpServiceGroupConfigurer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: WebClientHttpServiceGroupConfigurer
+	 *
+	 * - 关联类型: ObjectProvider, WebClientCustomizer, RestClient,
+	 * RestClientHttpServiceGroupConfigurer, WebClient,
+	 * WebClientHttpServiceGroupConfigurer, HttpServiceGroup
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebClientCustomizerHttpServiceGroupConfigurer - 继承: 无 - 实现/混入:
+	 * WebClientHttpServiceGroupConfigurer - 关联类型: ObjectProvider, WebClientCustomizer,
+	 * RestClient, RestClientHttpServiceGroupConfigurer, WebClient,
+	 * WebClientHttpServiceGroupConfigurer, HttpServiceGroup - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Allow user defined configurers to apply before / after ours.
 	 */

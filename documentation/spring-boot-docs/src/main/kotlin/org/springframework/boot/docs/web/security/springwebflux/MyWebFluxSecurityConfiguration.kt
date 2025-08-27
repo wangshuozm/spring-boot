@@ -24,7 +24,14 @@ import org.springframework.security.config.web.server.ServerHttpSecurity
 import org.springframework.security.web.server.SecurityWebFilterChain
 
 @Configuration(proxyBeanMethods = false)
-class MyWebFluxSecurityConfiguration {
+class MyWebFluxSecurityConfiguration {    /* 中文注释-类关系
+  - 类名: MyWebFluxSecurityConfiguration
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: PathRequest, Bean, Configuration, withDefaults, ServerHttpSecurity, SecurityWebFilterChain
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Bean
 	fun springSecurityFilterChain(http: ServerHttpSecurity): SecurityWebFilterChain {

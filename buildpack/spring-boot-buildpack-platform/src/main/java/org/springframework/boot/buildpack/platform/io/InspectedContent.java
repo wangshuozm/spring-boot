@@ -39,6 +39,26 @@ import org.springframework.util.StreamUtils;
  */
 public class InspectedContent implements Content {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: InspectedContent
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Content
+	 *
+	 * - 关联类型: Assert, FileCopyUtils, StreamUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: InspectedContent - 继承: 无 - 实现/混入: Content - 关联类型: Assert,
+	 * FileCopyUtils, StreamUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	static final int MEMORY_LIMIT = 4 * 1024 + 3;
 
 	private final int size;

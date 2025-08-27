@@ -56,6 +56,29 @@ import org.springframework.web.context.WebApplicationContext;
  */
 class HttpGraphQlTesterContextCustomizer implements ContextCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HttpGraphQlTesterContextCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ContextCustomizer
+	 *
+	 * - 关联类型: AotDetector, BeansException, BeanFactory, BeanFactoryAware,
+	 * BeanFactoryUtils, FactoryBean, ListableBeanFactory, NoSuchBeanDefinitionException
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HttpGraphQlTesterContextCustomizer - 继承: 无 - 实现/混入:
+	 * ContextCustomizer - 关联类型: AotDetector, BeansException, BeanFactory,
+	 * BeanFactoryAware, BeanFactoryUtils, FactoryBean, ListableBeanFactory,
+	 * NoSuchBeanDefinitionException - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void customizeContext(ConfigurableApplicationContext context, MergedContextConfiguration mergedConfig) {
 		if (AotDetector.useGeneratedArtifacts()) {

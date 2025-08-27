@@ -54,6 +54,29 @@ import org.springframework.util.ClassUtils;
 @ConditionalOnBean(MeterRegistry.class)
 public final class JvmMetricsAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JvmMetricsAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: MeterRegistry, MeterBinder, ClassLoaderMetrics, JvmCompilationMetrics,
+	 * JvmGcMetrics, JvmHeapPressureMetrics, JvmInfoMetrics, JvmMemoryMetrics
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JvmMetricsAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * MeterRegistry, MeterBinder, ClassLoaderMetrics, JvmCompilationMetrics,
+	 * JvmGcMetrics, JvmHeapPressureMetrics, JvmInfoMetrics, JvmMemoryMetrics - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String VIRTUAL_THREAD_METRICS_CLASS = "io.micrometer.java21.instrument.binder.jdk.VirtualThreadMetrics";
 
 	@Bean

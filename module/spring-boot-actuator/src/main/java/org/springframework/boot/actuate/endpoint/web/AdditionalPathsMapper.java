@@ -32,6 +32,26 @@ import org.springframework.boot.actuate.endpoint.EndpointId;
 @FunctionalInterface
 public interface AdditionalPathsMapper {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AdditionalPathsMapper
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: EndpointId
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AdditionalPathsMapper - 继承: 无 - 实现/混入: 无 - 关联类型: EndpointId - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Resolve the additional paths for the specified {@code endpointId} and web server
 	 * namespace.

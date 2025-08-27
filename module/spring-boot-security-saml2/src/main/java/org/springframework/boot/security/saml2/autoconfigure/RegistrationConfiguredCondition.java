@@ -38,6 +38,29 @@ import org.springframework.core.type.AnnotatedTypeMetadata;
  */
 class RegistrationConfiguredCondition extends SpringBootCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RegistrationConfiguredCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionMessage, ConditionOutcome, SpringBootCondition, Bindable, Binder,
+	 * Registration, ConditionContext, Environment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RegistrationConfiguredCondition - 继承: SpringBootCondition - 实现/混入: 无
+	 * - 关联类型: ConditionMessage, ConditionOutcome, SpringBootCondition, Bindable, Binder,
+	 * Registration, ConditionContext, Environment - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String PROPERTY = "spring.security.saml2.relyingparty.registration";
 
 	private static final Bindable<Map<String, Registration>> STRING_REGISTRATION_MAP = Bindable.mapOf(String.class,

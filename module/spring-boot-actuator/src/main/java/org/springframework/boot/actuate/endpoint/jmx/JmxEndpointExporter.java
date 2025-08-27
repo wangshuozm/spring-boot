@@ -45,6 +45,29 @@ import org.springframework.util.CollectionUtils;
  */
 public class JmxEndpointExporter implements InitializingBean, DisposableBean, BeanClassLoaderAware {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JmxEndpointExporter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: InitializingBean, DisposableBean, BeanClassLoaderAware
+	 *
+	 * - 关联类型: BeanClassLoaderAware, DisposableBean, InitializingBean, JmxException,
+	 * MBeanExportException, Assert, CollectionUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JmxEndpointExporter - 继承: 无 - 实现/混入: InitializingBean,
+	 * DisposableBean, BeanClassLoaderAware - 关联类型: BeanClassLoaderAware, DisposableBean,
+	 * InitializingBean, JmxException, MBeanExportException, Assert, CollectionUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(JmxEndpointExporter.class);
 
 	@SuppressWarnings("NullAway.Init")

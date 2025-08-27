@@ -38,6 +38,26 @@ import org.springframework.boot.loader.log.DebugLogger;
  */
 class FileDataBlock implements CloseableDataBlock {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FileDataBlock
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: CloseableDataBlock
+	 *
+	 * - 关联类型: DebugLogger
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FileDataBlock - 继承: 无 - 实现/混入: CloseableDataBlock - 关联类型:
+	 * DebugLogger - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final DebugLogger debug = DebugLogger.get(FileDataBlock.class);
 
 	static Tracker tracker = Tracker.NONE;

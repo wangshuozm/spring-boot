@@ -118,6 +118,34 @@ import org.springframework.util.StringUtils;
 public class TomcatServletWebServerFactory extends TomcatWebServerFactory
 		implements ConfigurableTomcatWebServerFactory, ConfigurableServletWebServerFactory, ResourceLoaderAware {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TomcatServletWebServerFactory
+	 *
+	 * - 继承: TomcatWebServerFactory
+	 *
+	 * - 实现/混入: ConfigurableTomcatWebServerFactory, ConfigurableServletWebServerFactory,
+	 * ResourceLoaderAware
+	 *
+	 * - 关联类型: ConfigurableTomcatWebServerFactory,
+	 * DisableReferenceClearingContextCustomizer, TomcatContextCustomizer,
+	 * TomcatEmbeddedContext, TomcatEmbeddedWebappClassLoader, TomcatStarter,
+	 * TomcatWebServer, TomcatWebServerFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TomcatServletWebServerFactory - 继承: TomcatWebServerFactory - 实现/混入:
+	 * ConfigurableTomcatWebServerFactory, ConfigurableServletWebServerFactory,
+	 * ResourceLoaderAware - 关联类型: ConfigurableTomcatWebServerFactory,
+	 * DisableReferenceClearingContextCustomizer, TomcatContextCustomizer,
+	 * TomcatEmbeddedContext, TomcatEmbeddedWebappClassLoader, TomcatStarter,
+	 * TomcatWebServer, TomcatWebServerFactory - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(TomcatServletWebServerFactory.class);
 
 	private static final Charset DEFAULT_CHARSET = StandardCharsets.UTF_8;
@@ -465,6 +493,33 @@ public class TomcatServletWebServerFactory extends TomcatWebServerFactory
 	}
 
 	private final class StaticResourceConfigurer implements LifecycleListener {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: StaticResourceConfigurer
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: LifecycleListener
+		 *
+		 * - 关联类型: ConfigurableTomcatWebServerFactory,
+		 * DisableReferenceClearingContextCustomizer, TomcatContextCustomizer,
+		 * TomcatEmbeddedContext, TomcatEmbeddedWebappClassLoader, TomcatStarter,
+		 * TomcatWebServer, TomcatWebServerFactory
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: StaticResourceConfigurer - 继承: 无 - 实现/混入: LifecycleListener -
+		 * 关联类型: ConfigurableTomcatWebServerFactory,
+		 * DisableReferenceClearingContextCustomizer, TomcatContextCustomizer,
+		 * TomcatEmbeddedContext, TomcatEmbeddedWebappClassLoader, TomcatStarter,
+		 * TomcatWebServer, TomcatWebServerFactory - 说明:
+		 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		private static final String WEB_APP_MOUNT = "/";
 

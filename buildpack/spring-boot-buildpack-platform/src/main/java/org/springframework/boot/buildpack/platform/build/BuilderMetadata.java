@@ -44,6 +44,28 @@ import org.springframework.util.StringUtils;
  */
 class BuilderMetadata extends MappedObject {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BuilderMetadata
+	 *
+	 * - 继承: MappedObject
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonProcessingException, JsonNode, ObjectNode, Image, ImageConfig,
+	 * MappedObject, SharedObjectMapper, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BuilderMetadata - 继承: MappedObject - 实现/混入: 无 - 关联类型:
+	 * JsonProcessingException, JsonNode, ObjectNode, Image, ImageConfig, MappedObject,
+	 * SharedObjectMapper, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String LABEL_NAME = "io.buildpacks.builder.metadata";
 
 	private static final String[] EMPTY_MIRRORS = {};

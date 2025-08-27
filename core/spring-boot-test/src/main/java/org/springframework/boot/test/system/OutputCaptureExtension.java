@@ -92,6 +92,28 @@ import org.junit.jupiter.api.extension.ParameterResolver;
 public class OutputCaptureExtension
 		implements BeforeAllCallback, AfterAllCallback, BeforeEachCallback, AfterEachCallback, ParameterResolver {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OutputCaptureExtension
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BeforeAllCallback, AfterAllCallback, BeforeEachCallback,
+	 * AfterEachCallback, ParameterResolver
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OutputCaptureExtension - 继承: 无 - 实现/混入: BeforeAllCallback,
+	 * AfterAllCallback, BeforeEachCallback, AfterEachCallback, ParameterResolver - 关联类型:
+	 * 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	OutputCaptureExtension() {
 		// Package private to prevent users from directly creating an instance.
 	}

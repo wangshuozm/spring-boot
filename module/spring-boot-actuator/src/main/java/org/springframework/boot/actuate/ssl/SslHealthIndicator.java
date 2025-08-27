@@ -43,6 +43,28 @@ import org.springframework.util.Assert;
  */
 public class SslHealthIndicator extends AbstractHealthIndicator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SslHealthIndicator
+	 *
+	 * - 继承: AbstractHealthIndicator
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractHealthIndicator, Health, HealthIndicator, Status, SslInfo,
+	 * BundleInfo, CertificateChainInfo, CertificateInfo
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SslHealthIndicator - 继承: AbstractHealthIndicator - 实现/混入: 无 - 关联类型:
+	 * AbstractHealthIndicator, Health, HealthIndicator, Status, SslInfo, BundleInfo,
+	 * CertificateChainInfo, CertificateInfo - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final SslInfo sslInfo;
 
 	private final Duration expiryThreshold;

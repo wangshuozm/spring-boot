@@ -37,6 +37,30 @@ import org.springframework.boot.testcontainers.service.connection.ServiceConnect
 class HazelcastContainerConnectionDetailsFactory
 		extends ContainerConnectionDetailsFactory<Container<?>, HazelcastConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HazelcastContainerConnectionDetailsFactory
+	 *
+	 * - 继承: ContainerConnectionDetailsFactory<Container<?>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: HazelcastConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: HazelcastContainerConnectionDetailsFactory - 继承:
+	 * ContainerConnectionDetailsFactory < Container < ? > - 实现 / 混入: 无 - 关联类型:
+	 * HazelcastConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 /
+	 * 方法中组合使用导入类型。
+	 */
+
 	private static final int DEFAULT_PORT = 5701;
 
 	private static final String CLUSTER_NAME_ENV = "HZ_CLUSTERNAME";

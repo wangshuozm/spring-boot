@@ -35,6 +35,26 @@ import org.springframework.util.Assert;
 @FunctionalInterface
 public interface SpanProcessors extends Iterable<SpanProcessor> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpanProcessors
+	 *
+	 * - 继承: Iterable<SpanProcessor>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpanProcessors - 继承: Iterable<SpanProcessor> - 实现/混入: 无 - 关联类型:
+	 * Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Returns the list of {@link SpanProcessor span processors}.
 	 * @return the list of span processors

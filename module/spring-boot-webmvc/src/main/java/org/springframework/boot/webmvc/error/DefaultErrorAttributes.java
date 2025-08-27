@@ -74,6 +74,29 @@ import org.springframework.web.servlet.ModelAndView;
 @Order(Ordered.HIGHEST_PRECEDENCE)
 public class DefaultErrorAttributes implements ErrorAttributes, HandlerExceptionResolver, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DefaultErrorAttributes
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ErrorAttributes, HandlerExceptionResolver, Ordered
+	 *
+	 * - 关联类型: Error, ErrorAttributeOptions, Include, Ordered, Order, HttpStatus,
+	 * ObjectUtils, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DefaultErrorAttributes - 继承: 无 - 实现/混入: ErrorAttributes,
+	 * HandlerExceptionResolver, Ordered - 关联类型: Error, ErrorAttributeOptions, Include,
+	 * Ordered, Order, HttpStatus, ObjectUtils, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String ERROR_INTERNAL_ATTRIBUTE = DefaultErrorAttributes.class.getName() + ".ERROR";
 
 	@Override

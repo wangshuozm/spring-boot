@@ -39,6 +39,27 @@ import org.springframework.util.ClassUtils;
  */
 class NoSuchMethodFailureAnalyzer extends AbstractFailureAnalyzer<NoSuchMethodError> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NoSuchMethodFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<NoSuchMethodError>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractFailureAnalyzer, FailureAnalysis, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NoSuchMethodFailureAnalyzer - 继承: AbstractFailureAnalyzer<
+	 * NoSuchMethodError> - 实现/混入: 无 - 关联类型: AbstractFailureAnalyzer, FailureAnalysis,
+	 * ClassUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected @Nullable FailureAnalysis analyze(Throwable rootFailure, NoSuchMethodError cause) {
 		NoSuchMethodDescriptor callerDescriptor = getCallerMethodDescriptor(cause);

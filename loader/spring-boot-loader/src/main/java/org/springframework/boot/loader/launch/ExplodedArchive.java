@@ -39,6 +39,26 @@ import java.util.jar.Manifest;
  */
 class ExplodedArchive implements Archive {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ExplodedArchive
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Archive
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ExplodedArchive - 继承: 无 - 实现/混入: Archive - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Object NO_MANIFEST = new Object();
 
 	private static final Set<String> SKIPPED_NAMES = Set.of(".", "..");

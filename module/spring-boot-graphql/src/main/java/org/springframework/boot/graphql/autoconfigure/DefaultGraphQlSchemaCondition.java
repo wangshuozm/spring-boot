@@ -51,6 +51,29 @@ import org.springframework.util.Assert;
  */
 class DefaultGraphQlSchemaCondition extends SpringBootCondition implements ConfigurationCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DefaultGraphQlSchemaCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: ConfigurationCondition
+	 *
+	 * - 关联类型: ConfigurableListableBeanFactory, ConditionMessage, ConditionOutcome,
+	 * SpringBootCondition, Binder, Condition, ConditionContext, ConfigurationCondition
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DefaultGraphQlSchemaCondition - 继承: SpringBootCondition - 实现/混入:
+	 * ConfigurationCondition - 关联类型: ConfigurableListableBeanFactory, ConditionMessage,
+	 * ConditionOutcome, SpringBootCondition, Binder, Condition, ConditionContext,
+	 * ConfigurationCondition - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public ConfigurationCondition.ConfigurationPhase getConfigurationPhase() {
 		return ConfigurationCondition.ConfigurationPhase.REGISTER_BEAN;

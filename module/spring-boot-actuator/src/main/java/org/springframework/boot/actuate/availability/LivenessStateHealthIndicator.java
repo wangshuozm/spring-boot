@@ -30,6 +30,28 @@ import org.springframework.boot.health.contributor.Status;
  */
 public class LivenessStateHealthIndicator extends AvailabilityStateHealthIndicator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LivenessStateHealthIndicator
+	 *
+	 * - 继承: AvailabilityStateHealthIndicator
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ApplicationAvailability, AvailabilityState, LivenessState, HealthIndicator,
+	 * Status
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LivenessStateHealthIndicator - 继承: AvailabilityStateHealthIndicator
+	 * - 实现/混入: 无 - 关联类型: ApplicationAvailability, AvailabilityState, LivenessState,
+	 * HealthIndicator, Status - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	public LivenessStateHealthIndicator(ApplicationAvailability availability) {
 		super(availability, LivenessState.class, (statusMappings) -> {
 			statusMappings.add(LivenessState.CORRECT, Status.UP);

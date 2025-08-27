@@ -36,6 +36,28 @@ import org.springframework.util.StringUtils;
  */
 final class BuildpackMetadata extends MappedObject {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BuildpackMetadata
+	 *
+	 * - 继承: MappedObject
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonNode, Image, ImageConfig, MappedObject, SharedObjectMapper, Assert,
+	 * StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BuildpackMetadata - 继承: MappedObject - 实现/混入: 无 - 关联类型: JsonNode,
+	 * Image, ImageConfig, MappedObject, SharedObjectMapper, Assert, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String LABEL_NAME = "io.buildpacks.buildpackage.metadata";
 
 	private final String id;

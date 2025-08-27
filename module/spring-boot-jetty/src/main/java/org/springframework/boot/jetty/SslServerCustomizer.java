@@ -53,6 +53,28 @@ import org.springframework.util.ClassUtils;
  */
 class SslServerCustomizer implements JettyServerCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SslServerCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: JettyServerCustomizer
+	 *
+	 * - 关联类型: SslBundle, SslBundleKey, SslOptions, SslStoreBundle, Http2, ClientAuth,
+	 * Assert, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SslServerCustomizer - 继承: 无 - 实现/混入: JettyServerCustomizer - 关联类型:
+	 * SslBundle, SslBundleKey, SslOptions, SslStoreBundle, Http2, ClientAuth, Assert,
+	 * ClassUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final @Nullable Http2 http2;
 
 	private final InetSocketAddress address;

@@ -42,6 +42,29 @@ import org.springframework.context.ApplicationListener;
  */
 public class TomcatMetricsBinder implements ApplicationListener<ApplicationStartedEvent>, DisposableBean {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TomcatMetricsBinder
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationListener<ApplicationStartedEvent>, DisposableBean
+	 *
+	 * - 关联类型: MeterRegistry, Tag, TomcatMetrics, DisposableBean, ApplicationStartedEvent,
+	 * TomcatWebServer, WebServer, WebServerApplicationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TomcatMetricsBinder - 继承: 无 - 实现/混入:
+	 * ApplicationListener<ApplicationStartedEvent>, DisposableBean - 关联类型: MeterRegistry,
+	 * Tag, TomcatMetrics, DisposableBean, ApplicationStartedEvent, TomcatWebServer,
+	 * WebServer, WebServerApplicationContext - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final MeterRegistry meterRegistry;
 
 	private final Iterable<Tag> tags;

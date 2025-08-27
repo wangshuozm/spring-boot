@@ -46,6 +46,32 @@ import org.springframework.util.CollectionUtils;
  */
 class LogstashStructuredLogFormatter extends JsonWriterStructuredLogFormatter<LogEvent> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LogstashStructuredLogFormatter
+	 *
+	 * - 继承: JsonWriterStructuredLogFormatter<LogEvent>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonWriter, StackTracePrinter, CommonStructuredLogFormat, ContextPairs,
+	 * JsonWriterStructuredLogFormatter, StructuredLogFormatter,
+	 * StructuredLoggingJsonMembersCustomizer, CollectionUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LogstashStructuredLogFormatter - 继承:
+	 * JsonWriterStructuredLogFormatter <LogEvent> - 实现/混入: 无 - 关联类型: JsonWriter,
+	 * StackTracePrinter, CommonStructuredLogFormat, ContextPairs,
+	 * JsonWriterStructuredLogFormatter, StructuredLogFormatter,
+	 * StructuredLoggingJsonMembersCustomizer, CollectionUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	LogstashStructuredLogFormatter(@Nullable StackTracePrinter stackTracePrinter, ContextPairs contextPairs,
 			@Nullable StructuredLoggingJsonMembersCustomizer<?> customizer) {
 		super((members) -> jsonMembers(stackTracePrinter, contextPairs, members), customizer);

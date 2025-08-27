@@ -33,6 +33,26 @@ import org.springframework.boot.loader.Launcher;
  */
 public interface Archive extends Iterable<Archive.Entry>, AutoCloseable {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Archive
+	 *
+	 * - 继承: Entry>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Launcher
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Archive - 继承: Entry> - 实现/混入: 无 - 关联类型: Launcher - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Returns a URL that can be used to load the archive.
 	 * @return the archive URL

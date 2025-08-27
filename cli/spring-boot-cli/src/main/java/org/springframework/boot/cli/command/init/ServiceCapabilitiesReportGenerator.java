@@ -35,6 +35,26 @@ import java.util.TreeSet;
  */
 class ServiceCapabilitiesReportGenerator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ServiceCapabilitiesReportGenerator
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ServiceCapabilitiesReportGenerator - 继承: 无 - 实现/混入: 无 - 关联类型: 无 -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String NEW_LINE = System.lineSeparator();
 
 	private final InitializrService initializrService;

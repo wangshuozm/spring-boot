@@ -25,7 +25,14 @@ import org.springframework.web.bind.annotation.RestController
 
 @RestController
 @RequestMapping("/users")
-class MyRestController(private val userRepository: UserRepository, private val customerRepository: CustomerRepository) {
+class MyRestController(private val userRepository: UserRepository, private val customerRepository: CustomerRepository) {    /* 中文注释-类关系
+  - 类名: MyRestController
+  - 继承: UserRepository, private
+  - 实现/混入: 无
+  - 关联类型: DeleteMapping, GetMapping, PathVariable, RequestMapping, RestController
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@GetMapping("/{userId}")
 	fun getUser(@PathVariable userId: Long): User {

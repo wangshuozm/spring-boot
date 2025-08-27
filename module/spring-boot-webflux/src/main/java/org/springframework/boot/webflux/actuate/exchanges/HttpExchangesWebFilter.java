@@ -40,6 +40,28 @@ import org.springframework.web.server.WebSession;
  */
 public class HttpExchangesWebFilter implements WebFilter, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HttpExchangesWebFilter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: WebFilter, Ordered
+	 *
+	 * - 关联类型: Mono, HttpExchange, HttpExchangeRepository, Include, Ordered,
+	 * ServerWebExchange, WebFilter, WebFilterChain
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HttpExchangesWebFilter - 继承: 无 - 实现/混入: WebFilter, Ordered - 关联类型:
+	 * Mono, HttpExchange, HttpExchangeRepository, Include, Ordered, ServerWebExchange,
+	 * WebFilter, WebFilterChain - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Object NONE = new Object();
 
 	// Not LOWEST_PRECEDENCE, but near the end, so it has a good chance of catching all

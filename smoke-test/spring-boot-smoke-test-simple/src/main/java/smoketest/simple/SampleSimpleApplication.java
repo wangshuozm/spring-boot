@@ -28,6 +28,28 @@ import org.springframework.boot.context.properties.EnableConfigurationProperties
 @EnableConfigurationProperties(SampleConfigurationProperties.class)
 public class SampleSimpleApplication implements CommandLineRunner {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SampleSimpleApplication
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: CommandLineRunner
+	 *
+	 * - 关联类型: Autowired, CommandLineRunner, SpringApplication, SpringBootApplication,
+	 * EnableConfigurationProperties
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SampleSimpleApplication - 继承: 无 - 实现/混入: CommandLineRunner - 关联类型:
+	 * Autowired, CommandLineRunner, SpringApplication, SpringBootApplication,
+	 * EnableConfigurationProperties - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	// Simple example shows how a command line spring application can execute an
 	// injected bean service. Also demonstrates how you can use @Value to inject
 	// command line args ('--test.name=whatever') or application properties

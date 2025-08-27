@@ -30,6 +30,27 @@ import org.springframework.web.servlet.DispatcherServlet;
  */
 public class DispatcherServletMappingDetails {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DispatcherServletMappingDetails
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: HandlerMethodDescription, DispatcherServlet
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DispatcherServletMappingDetails - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * HandlerMethodDescription, DispatcherServlet - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private @Nullable HandlerMethodDescription handlerMethod;
 
 	private @Nullable HandlerFunctionDescription handlerFunction;

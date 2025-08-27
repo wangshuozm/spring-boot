@@ -42,6 +42,32 @@ import org.springframework.core.env.Environment;
 class StructuredLoggingJsonPropertiesBeanFactoryInitializationAotProcessor
 		implements BeanFactoryInitializationAotProcessor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StructuredLoggingJsonPropertiesBeanFactoryInitializationAotProcessor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BeanFactoryInitializationAotProcessor
+	 *
+	 * - 关联类型: GenerationContext, MemberCategory, ReflectionHints, RuntimeHints,
+	 * BeanFactoryInitializationAotContribution, BeanFactoryInitializationAotProcessor,
+	 * BeanFactoryInitializationCode, ConfigurableListableBeanFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StructuredLoggingJsonPropertiesBeanFactoryInitializationAotProcessor
+	 * - 继承: 无 - 实现/混入: BeanFactoryInitializationAotProcessor - 关联类型: GenerationContext,
+	 * MemberCategory, ReflectionHints, RuntimeHints,
+	 * BeanFactoryInitializationAotContribution, BeanFactoryInitializationAotProcessor,
+	 * BeanFactoryInitializationCode, ConfigurableListableBeanFactory - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String ENVIRONMENT_BEAN_NAME = "environment";
 
 	@Override

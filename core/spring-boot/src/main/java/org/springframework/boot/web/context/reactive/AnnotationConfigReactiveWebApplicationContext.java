@@ -43,6 +43,30 @@ import org.springframework.stereotype.Component;
 public class AnnotationConfigReactiveWebApplicationContext extends AnnotationConfigApplicationContext
 		implements ConfigurableReactiveWebApplicationContext {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AnnotationConfigReactiveWebApplicationContext
+	 *
+	 * - 继承: AnnotationConfigApplicationContext
+	 *
+	 * - 实现/混入: ConfigurableReactiveWebApplicationContext
+	 *
+	 * - 关联类型: DefaultListableBeanFactory, AnnotationConfigApplicationContext,
+	 * Configuration, ConfigurableEnvironment, Resource, Component
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AnnotationConfigReactiveWebApplicationContext - 继承:
+	 * AnnotationConfigApplicationContext - 实现/混入:
+	 * ConfigurableReactiveWebApplicationContext - 关联类型: DefaultListableBeanFactory,
+	 * AnnotationConfigApplicationContext, Configuration, ConfigurableEnvironment,
+	 * Resource, Component - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new AnnotationConfigReactiveWebApplicationContext that needs to be
 	 * populated through {@link #register} calls and then manually {@linkplain #refresh

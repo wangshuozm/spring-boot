@@ -37,6 +37,27 @@ import org.springframework.http.CacheControl;
 @ConfigurationProperties("spring.web")
 public class WebProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, PropertyMapper, DurationUnit, CacheControl
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebProperties - 继承: 无 - 实现/混入: 无 - 关联类型: ConfigurationProperties,
+	 * PropertyMapper, DurationUnit, CacheControl - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Locale to use. By default, this locale is overridden by the "Accept-Language"
 	 * header.

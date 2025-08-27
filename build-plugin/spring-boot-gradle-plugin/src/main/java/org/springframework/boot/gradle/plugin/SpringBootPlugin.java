@@ -45,6 +45,27 @@ import org.springframework.boot.gradle.util.VersionExtractor;
  */
 public class SpringBootPlugin implements Plugin<Project> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringBootPlugin
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Plugin<Project>
+	 *
+	 * - 关联类型: SpringBootExtension, BootBuildImage, BootJar, BootWar, VersionExtractor
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringBootPlugin - 继承: 无 - 实现/混入: Plugin<Project> - 关联类型:
+	 * SpringBootExtension, BootBuildImage, BootJar, BootWar, VersionExtractor - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final @Nullable String SPRING_BOOT_VERSION = VersionExtractor
 		.forClass(DependencyManagementPluginAction.class);
 

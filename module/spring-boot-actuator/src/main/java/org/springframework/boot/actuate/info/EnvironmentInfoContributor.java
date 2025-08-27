@@ -32,6 +32,27 @@ import org.springframework.core.env.ConfigurableEnvironment;
  */
 public class EnvironmentInfoContributor implements InfoContributor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: EnvironmentInfoContributor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: InfoContributor
+	 *
+	 * - 关联类型: Bindable, Binder, ConfigurableEnvironment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: EnvironmentInfoContributor - 继承: 无 - 实现/混入: InfoContributor - 关联类型:
+	 * Bindable, Binder, ConfigurableEnvironment - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Bindable<Map<String, Object>> STRING_OBJECT_MAP = Bindable.mapOf(String.class, Object.class);
 
 	private final ConfigurableEnvironment environment;

@@ -22,7 +22,14 @@ import io.micrometer.observation.ObservationRegistry;
 import org.springframework.stereotype.Component
 
 @Component
-class MyCustomObservation(private val observationRegistry: ObservationRegistry) {
+class MyCustomObservation(private val observationRegistry: ObservationRegistry) {    /* 中文注释-类关系
+  - 类名: MyCustomObservation
+  - 继承: ObservationRegistry)
+  - 实现/混入: 无
+  - 关联类型: Observation, ObservationRegistry, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	fun doSomething() {
 		Observation.createNotStarted("doSomething", observationRegistry)

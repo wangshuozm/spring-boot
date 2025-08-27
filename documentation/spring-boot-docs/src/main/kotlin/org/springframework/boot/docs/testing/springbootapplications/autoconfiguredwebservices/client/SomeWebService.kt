@@ -21,7 +21,14 @@ import org.springframework.stereotype.Service
 import org.springframework.ws.client.core.WebServiceTemplate
 
 @Service
-class SomeWebService(builder: WebServiceTemplateBuilder) {
+class SomeWebService(builder: WebServiceTemplateBuilder) {    /* 中文注释-类关系
+  - 类名: SomeWebService
+  - 继承: WebServiceTemplateBuilder)
+  - 实现/混入: 无
+  - 关联类型: WebServiceTemplateBuilder, Service, WebServiceTemplate
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	private val webServiceTemplate: WebServiceTemplate
 

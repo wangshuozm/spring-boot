@@ -33,6 +33,27 @@ import org.springframework.util.ClassUtils;
  */
 class DirtiesUrlFactoriesExtension implements BeforeEachCallback, AfterEachCallback {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DirtiesUrlFactoriesExtension
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BeforeEachCallback, AfterEachCallback
+	 *
+	 * - 关联类型: ReflectionTestUtils, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DirtiesUrlFactoriesExtension - 继承: 无 - 实现/混入: BeforeEachCallback,
+	 * AfterEachCallback - 关联类型: ReflectionTestUtils, ClassUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String TOMCAT_URL_STREAM_HANDLER_FACTORY = "org.apache.catalina.webresources.TomcatURLStreamHandlerFactory";
 
 	@Override

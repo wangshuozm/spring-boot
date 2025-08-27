@@ -54,6 +54,29 @@ import org.springframework.core.io.ResourceLoader;
  */
 public interface ConfigDataLocationResolver<R extends ConfigDataResource> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConfigDataLocationResolver
+	 *
+	 * - 继承: ConfigDataResource>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BootstrapContext, BootstrapRegistry, ConfigurableBootstrapContext, Binder,
+	 * DeferredLogFactory, Ordered, Order, Environment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConfigDataLocationResolver - 继承: ConfigDataResource> - 实现/混入: 无 -
+	 * 关联类型: BootstrapContext, BootstrapRegistry, ConfigurableBootstrapContext, Binder,
+	 * DeferredLogFactory, Ordered, Order, Environment - 说明: 该类通过继承/ 实现与相关类型建立关系 ，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Returns if the specified location address can be resolved by this resolver.
 	 * @param context the location resolver context

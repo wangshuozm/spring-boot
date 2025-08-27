@@ -42,6 +42,29 @@ import org.springframework.util.StringUtils;
  */
 public abstract class InfoPropertiesInfoContributor<T extends InfoProperties> implements InfoContributor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: InfoPropertiesInfoContributor
+	 *
+	 * - 继承: InfoProperties>
+	 *
+	 * - 实现/混入: InfoContributor
+	 *
+	 * - 关联类型: Bindable, Binder, ConfigurationPropertySource,
+	 * ConfigurationPropertySources, InfoProperties, PropertySource, Assert, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: InfoPropertiesInfoContributor - 继承: InfoProperties> - 实现/混入:
+	 * InfoContributor - 关联类型: Bindable, Binder, ConfigurationPropertySource,
+	 * ConfigurationPropertySources, InfoProperties, PropertySource, Assert, StringUtils -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Bindable<Map<String, Object>> STRING_OBJECT_MAP = Bindable.mapOf(String.class, Object.class);
 
 	private final T properties;

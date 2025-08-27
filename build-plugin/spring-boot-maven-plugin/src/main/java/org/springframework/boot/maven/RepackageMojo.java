@@ -62,6 +62,28 @@ import org.springframework.util.StringUtils;
 		requiresDependencyCollection = ResolutionScope.COMPILE_PLUS_RUNTIME)
 public class RepackageMojo extends AbstractPackagerMojo {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RepackageMojo
+	 *
+	 * - 继承: AbstractPackagerMojo
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: DefaultLaunchScript, LaunchScript, LayoutFactory, Libraries,
+	 * LoaderImplementation, Repackager, Contract, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RepackageMojo - 继承: AbstractPackagerMojo - 实现/混入: 无 - 关联类型:
+	 * DefaultLaunchScript, LaunchScript, LayoutFactory, Libraries, LoaderImplementation,
+	 * Repackager, Contract, StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Pattern WHITE_SPACE_PATTERN = Pattern.compile("\\s+");
 
 	/**

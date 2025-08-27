@@ -40,6 +40,28 @@ import org.springframework.util.MultiValueMap;
 @Order(Ordered.HIGHEST_PRECEDENCE + 20)
 class OnResourceCondition extends SpringBootCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OnResourceCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Style, Condition, ConditionContext, Ordered, Order, ResourceLoader,
+	 * AnnotatedTypeMetadata, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OnResourceCondition - 继承: SpringBootCondition - 实现/混入: 无 - 关联类型:
+	 * Style, Condition, ConditionContext, Ordered, Order, ResourceLoader,
+	 * AnnotatedTypeMetadata, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public ConditionOutcome getMatchOutcome(ConditionContext context, AnnotatedTypeMetadata metadata) {
 		MultiValueMap<String, @Nullable Object> attributes = metadata

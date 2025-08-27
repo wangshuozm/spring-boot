@@ -27,6 +27,28 @@ import org.springframework.boot.diagnostics.FailureAnalysis;
  */
 class BundleContentNotWatchableFailureAnalyzer extends AbstractFailureAnalyzer<BundleContentNotWatchableException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BundleContentNotWatchableFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<BundleContentNotWatchableException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractFailureAnalyzer, FailureAnalysis
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BundleContentNotWatchableFailureAnalyzer - 继承:
+	 * AbstractFailureAnalyzer < BundleContentNotWatchableException> - 实现/混入: 无 - 关联类型:
+	 * AbstractFailureAnalyzer, FailureAnalysis - 说明: 该类通过继承/ 实现与相关类型建立关系， 且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected FailureAnalysis analyze(Throwable rootFailure, BundleContentNotWatchableException cause) {
 		return new FailureAnalysis(cause.getMessage(), "Update your application to correct the invalid configuration:\n"

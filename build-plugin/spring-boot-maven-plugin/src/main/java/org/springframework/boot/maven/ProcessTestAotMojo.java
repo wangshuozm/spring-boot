@@ -58,6 +58,26 @@ import org.eclipse.aether.util.filter.DependencyFilterUtils;
 		requiresDependencyResolution = ResolutionScope.TEST, requiresDependencyCollection = ResolutionScope.TEST)
 public class ProcessTestAotMojo extends AbstractAotMojo {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ProcessTestAotMojo
+	 *
+	 * - 继承: AbstractAotMojo
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ProcessTestAotMojo - 继承: AbstractAotMojo - 实现/混入: 无 - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String JUNIT_PLATFORM_GROUP_ID = "org.junit.platform";
 
 	private static final String JUNIT_PLATFORM_COMMONS_ARTIFACT_ID = "junit-platform-commons";

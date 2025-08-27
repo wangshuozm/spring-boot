@@ -26,6 +26,27 @@ import java.util.stream.Stream;
 class PrefixedIterableConfigurationPropertySource extends PrefixedConfigurationPropertySource
 		implements IterableConfigurationPropertySource {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PrefixedIterableConfigurationPropertySource
+	 *
+	 * - 继承: PrefixedConfigurationPropertySource
+	 *
+	 * - 实现/混入: IterableConfigurationPropertySource
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PrefixedIterableConfigurationPropertySource - 继承:
+	 * PrefixedConfigurationPropertySource - 实现/混入: IterableConfigurationPropertySource -
+	 * 关联类型: 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	PrefixedIterableConfigurationPropertySource(IterableConfigurationPropertySource source, String prefix) {
 		super(source, prefix);
 	}

@@ -80,6 +80,30 @@ import org.springframework.util.StringUtils;
 @Import(DatabaseInitializationDependencyConfigurer.class)
 public final class BatchAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BatchAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: EnableBatchProcessing, DefaultBatchConfiguration,
+	 * JdbcDefaultBatchConfiguration, JobParametersConverter, JobOperator,
+	 * ExecutionContextSerializer, ObjectProvider, ExitCodeGenerator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BatchAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * EnableBatchProcessing, DefaultBatchConfiguration, JdbcDefaultBatchConfiguration,
+	 * JobParametersConverter, JobOperator, ExecutionContextSerializer, ObjectProvider,
+	 * ExitCodeGenerator - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnMissingBean
 	@ConditionalOnBooleanProperty(name = "spring.batch.job.enabled", matchIfMissing = true)

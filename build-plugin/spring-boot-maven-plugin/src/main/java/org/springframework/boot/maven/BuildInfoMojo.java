@@ -51,6 +51,27 @@ import org.springframework.boot.loader.tools.BuildPropertiesWriter.ProjectDetail
 @Mojo(name = "build-info", defaultPhase = LifecyclePhase.GENERATE_RESOURCES, threadSafe = true)
 public class BuildInfoMojo extends AbstractMojo {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BuildInfoMojo
+	 *
+	 * - 继承: AbstractMojo
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BuildPropertiesWriter, NullAdditionalPropertyValueException, ProjectDetails
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BuildInfoMojo - 继承: AbstractMojo - 实现/混入: 无 - 关联类型:
+	 * BuildPropertiesWriter, NullAdditionalPropertyValueException, ProjectDetails - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final BuildContext buildContext;
 
 	/**

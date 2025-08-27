@@ -42,6 +42,31 @@ import org.springframework.util.StringUtils;
  */
 class RemoteUrlPropertyExtractor implements ApplicationListener<ApplicationEnvironmentPreparedEvent>, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RemoteUrlPropertyExtractor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationListener<ApplicationEnvironmentPreparedEvent>, Ordered
+	 *
+	 * - 关联类型: ApplicationEnvironmentPreparedEvent, ApplicationListener, Ordered,
+	 * CommandLinePropertySource, ConfigurableEnvironment, MapPropertySource,
+	 * PropertySource, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RemoteUrlPropertyExtractor - 继承: 无 - 实现/混入:
+	 * ApplicationListener<ApplicationEnvironmentPreparedEvent>, Ordered - 关联类型:
+	 * ApplicationEnvironmentPreparedEvent, ApplicationListener, Ordered,
+	 * CommandLinePropertySource, ConfigurableEnvironment, MapPropertySource,
+	 * PropertySource, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String NON_OPTION_ARGS = CommandLinePropertySource.DEFAULT_NON_OPTION_ARGS_PROPERTY_NAME;
 
 	@Override

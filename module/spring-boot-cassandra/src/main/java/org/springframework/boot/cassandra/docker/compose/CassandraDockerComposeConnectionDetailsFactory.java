@@ -32,6 +32,30 @@ import org.springframework.boot.docker.compose.service.connection.DockerComposeC
 class CassandraDockerComposeConnectionDetailsFactory
 		extends DockerComposeConnectionDetailsFactory<CassandraConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CassandraDockerComposeConnectionDetailsFactory
+	 *
+	 * - 继承: DockerComposeConnectionDetailsFactory<CassandraConnectionDetails>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: CassandraConnectionDetails, RunningService,
+	 * DockerComposeConnectionDetailsFactory, DockerComposeConnectionSource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CassandraDockerComposeConnectionDetailsFactory - 继承:
+	 * DockerComposeConnectionDetailsFactory < CassandraConnectionDetails> - 实现/混入: 无 -
+	 * 关联类型: CassandraConnectionDetails, RunningService,
+	 * DockerComposeConnectionDetailsFactory, DockerComposeConnectionSource - 说明: 该类通过继承/
+	 * 实现与相关类型建立关系 ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String[] CASSANDRA_CONTAINER_NAMES = { "cassandra", "bitnami/cassandra" };
 
 	private static final int CASSANDRA_PORT = 9042;

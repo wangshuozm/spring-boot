@@ -48,6 +48,31 @@ import org.springframework.web.servlet.view.freemarker.FreeMarkerViewResolver;
 @AutoConfigureAfter(name = "org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration")
 class FreeMarkerServletWebConfiguration extends AbstractFreeMarkerConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FreeMarkerServletWebConfiguration
+	 *
+	 * - 继承: AbstractFreeMarkerConfiguration
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider, AutoConfigureAfter, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass, ConditionalOnMissingBean, ConditionalOnMissingFilterBean,
+	 * ConditionalOnWebApplication, Type
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FreeMarkerServletWebConfiguration - 继承:
+	 * AbstractFreeMarkerConfiguration - 实现/混入: 无 - 关联类型: ObjectProvider,
+	 * AutoConfigureAfter, ConditionalOnBooleanProperty, ConditionalOnClass,
+	 * ConditionalOnMissingBean, ConditionalOnMissingFilterBean,
+	 * ConditionalOnWebApplication, Type - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	protected FreeMarkerServletWebConfiguration(FreeMarkerProperties properties,
 			ObjectProvider<FreeMarkerVariablesCustomizer> variablesCustomizers) {
 		super(properties, variablesCustomizers);

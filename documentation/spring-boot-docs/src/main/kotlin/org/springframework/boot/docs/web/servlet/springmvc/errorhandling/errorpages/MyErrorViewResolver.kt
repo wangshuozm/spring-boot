@@ -21,7 +21,14 @@ import org.springframework.boot.webmvc.autoconfigure.error.ErrorViewResolver
 import org.springframework.http.HttpStatus
 import org.springframework.web.servlet.ModelAndView
 
-class MyErrorViewResolver : ErrorViewResolver {
+class MyErrorViewResolver : ErrorViewResolver {    /* 中文注释-类关系
+  - 类名: MyErrorViewResolver
+  - 继承: ErrorViewResolver
+  - 实现/混入: 无
+  - 关联类型: ErrorViewResolver, HttpStatus, ModelAndView
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun resolveErrorView(request: HttpServletRequest, status: HttpStatus,
 			model: Map<String, Any>): ModelAndView? {

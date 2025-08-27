@@ -51,6 +51,30 @@ import org.springframework.boot.web.server.Ssl;
  */
 public class SslServerCustomizer implements NettyServerCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SslServerCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: NettyServerCustomizer
+	 *
+	 * - 关联类型: Http11SslContextSpec, Http2SslContextSpec, HttpServer,
+	 * AbstractProtocolSslContextSpec, SslProvider, GenericSslContextSpec, SslContextSpec,
+	 * SslBundle
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SslServerCustomizer - 继承: 无 - 实现/混入: NettyServerCustomizer - 关联类型:
+	 * Http11SslContextSpec, Http2SslContextSpec, HttpServer,
+	 * AbstractProtocolSslContextSpec, SslProvider, GenericSslContextSpec, SslContextSpec,
+	 * SslBundle - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(SslServerCustomizer.class);
 
 	private final @Nullable Http2 http2;

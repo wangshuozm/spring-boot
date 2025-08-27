@@ -38,6 +38,31 @@ import org.springframework.security.oauth2.client.registration.InMemoryClientReg
  */
 class OAuth2ClientConfigurations {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OAuth2ClientConfigurations
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionalOnBean, ConditionalOnMissingBean, EnableConfigurationProperties,
+	 * Bean, Configuration, InMemoryOAuth2AuthorizedClientService,
+	 * OAuth2AuthorizedClientService, ClientRegistration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OAuth2ClientConfigurations - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConditionalOnBean, ConditionalOnMissingBean, EnableConfigurationProperties, Bean,
+	 * Configuration, InMemoryOAuth2AuthorizedClientService,
+	 * OAuth2AuthorizedClientService, ClientRegistration - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Configuration(proxyBeanMethods = false)
 	@ConditionalOnOAuth2ClientRegistrationProperties
 	@EnableConfigurationProperties(OAuth2ClientProperties.class)

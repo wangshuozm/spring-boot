@@ -42,6 +42,27 @@ import org.springframework.util.Assert;
 @SuppressWarnings("serial")
 public class MutuallyExclusiveConfigurationPropertiesException extends RuntimeException {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MutuallyExclusiveConfigurationPropertiesException
+	 *
+	 * - 继承: RuntimeException
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Contract, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MutuallyExclusiveConfigurationPropertiesException - 继承:
+	 * RuntimeException - 实现/混入: 无 - 关联类型: Contract, Assert - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Set<String> configuredNames;
 
 	private final Set<String> mutuallyExclusiveNames;

@@ -23,6 +23,30 @@ import org.springframework.restdocs.webtestclient.WebTestClientRestDocumentation
 @TestConfiguration(proxyBeanMethods = false)
 public class MyRestDocsConfiguration implements RestDocsWebTestClientConfigurationCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyRestDocsConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: RestDocsWebTestClientConfigurationCustomizer
+	 *
+	 * - 关联类型: RestDocsWebTestClientConfigurationCustomizer, TestConfiguration,
+	 * WebTestClientRestDocumentationConfigurer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyRestDocsConfiguration - 继承: 无 - 实现/混入:
+	 * RestDocsWebTestClientConfigurationCustomizer - 关联类型:
+	 * RestDocsWebTestClientConfigurationCustomizer, TestConfiguration,
+	 * WebTestClientRestDocumentationConfigurer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void customize(WebTestClientRestDocumentationConfigurer configurer) {
 		configurer.snippets().withEncoding("UTF-8");

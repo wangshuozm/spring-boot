@@ -54,6 +54,26 @@ import org.springframework.boot.gradle.tasks.aot.ProcessTestAot;
  */
 public class SpringBootAotPlugin implements Plugin<Project> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringBootAotPlugin
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Plugin<Project>
+	 *
+	 * - 关联类型: AbstractAot, ProcessAot, ProcessTestAot
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringBootAotPlugin - 继承: 无 - 实现/混入: Plugin<Project> - 关联类型:
+	 * AbstractAot, ProcessAot, ProcessTestAot - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Name of the main {@code aot} {@link SourceSet source set}.
 	 */

@@ -47,6 +47,30 @@ import org.springframework.jmx.export.MBeanExporter;
 @ConditionalOnBooleanProperty("spring.jmx.enabled")
 class DataSourceJmxConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DataSourceJmxConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider, ConditionalOnBooleanProperty, ConditionalOnClass,
+	 * ConditionalOnMissingBean, ConditionalOnSingleCandidate, DataSourceUnwrapper, Bean,
+	 * Configuration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DataSourceJmxConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ObjectProvider, ConditionalOnBooleanProperty, ConditionalOnClass,
+	 * ConditionalOnMissingBean, ConditionalOnSingleCandidate, DataSourceUnwrapper, Bean,
+	 * Configuration - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(DataSourceJmxConfiguration.class);
 
 	@Configuration(proxyBeanMethods = false)

@@ -92,6 +92,31 @@ import org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMappi
 public abstract class AbstractWebMvcEndpointHandlerMapping extends RequestMappingInfoHandlerMapping
 		implements InitializingBean {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractWebMvcEndpointHandlerMapping
+	 *
+	 * - 继承: RequestMappingInfoHandlerMapping
+	 *
+	 * - 实现/混入: InitializingBean
+	 *
+	 * - 关联类型: Flux, RuntimeHints, RuntimeHintsRegistrar, Reflective,
+	 * ReflectiveRuntimeHintsRegistrar, InitializingBean, InvalidEndpointRequestException,
+	 * InvocationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractWebMvcEndpointHandlerMapping - 继承:
+	 * RequestMappingInfoHandlerMapping - 实现/混入: InitializingBean - 关联类型: Flux,
+	 * RuntimeHints, RuntimeHintsRegistrar, Reflective, ReflectiveRuntimeHintsRegistrar,
+	 * InitializingBean, InvalidEndpointRequestException, InvocationContext - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final EndpointMapping endpointMapping;
 
 	private final Collection<ExposableWebEndpoint> endpoints;

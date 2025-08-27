@@ -62,6 +62,32 @@ import org.springframework.web.util.pattern.PathPattern;
 @ImportRuntimeHints(DispatcherHandlersMappingDescriptionProviderRuntimeHints.class)
 public class DispatcherHandlersMappingDescriptionProvider implements MappingDescriptionProvider {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DispatcherHandlersMappingDescriptionProvider
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: MappingDescriptionProvider
+	 *
+	 * - 关联类型: Mono, BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar,
+	 * HandlerMethodDescription, MappingDescriptionProvider,
+	 * DispatcherHandlersMappingDescriptionProviderRuntimeHints, ApplicationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DispatcherHandlersMappingDescriptionProvider - 继承: 无 - 实现/混入:
+	 * MappingDescriptionProvider - 关联类型: Mono, BindingReflectionHintsRegistrar,
+	 * RuntimeHints, RuntimeHintsRegistrar, HandlerMethodDescription,
+	 * MappingDescriptionProvider,
+	 * DispatcherHandlersMappingDescriptionProviderRuntimeHints, ApplicationContext - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final List<HandlerMappingDescriptionProvider<? extends HandlerMapping>> descriptionProviders = Arrays
 		.asList(new RequestMappingInfoHandlerMappingDescriptionProvider(), new UrlHandlerMappingDescriptionProvider(),
 				new RouterFunctionMappingDescriptionProvider());

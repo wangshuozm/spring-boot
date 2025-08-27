@@ -37,6 +37,29 @@ import org.springframework.orm.jpa.AbstractEntityManagerFactoryBean;
  */
 public class EntityManagerFactoryDependsOnPostProcessor extends AbstractDependsOnBeanFactoryPostProcessor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: EntityManagerFactoryDependsOnPostProcessor
+	 *
+	 * - 继承: AbstractDependsOnBeanFactoryPostProcessor
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeanDefinition, BeanFactoryPostProcessor,
+	 * AbstractDependsOnBeanFactoryPostProcessor, AbstractEntityManagerFactoryBean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: EntityManagerFactoryDependsOnPostProcessor - 继承:
+	 * AbstractDependsOnBeanFactoryPostProcessor - 实现/混入: 无 - 关联类型: BeanDefinition,
+	 * BeanFactoryPostProcessor, AbstractDependsOnBeanFactoryPostProcessor,
+	 * AbstractEntityManagerFactoryBean - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Creates a new {@code EntityManagerFactoryDependsOnPostProcessor} that will set up
 	 * dependencies upon beans with the given names.

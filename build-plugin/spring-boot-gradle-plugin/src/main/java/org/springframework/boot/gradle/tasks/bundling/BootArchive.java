@@ -45,6 +45,26 @@ import org.springframework.boot.loader.tools.LoaderImplementation;
  */
 public interface BootArchive extends Task {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BootArchive
+	 *
+	 * - 继承: Task
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: LoaderImplementation
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BootArchive - 继承: Task - 实现/混入: 无 - 关联类型: LoaderImplementation - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Returns the fully-qualified name of the application's main class.
 	 * @return the fully-qualified name of the application's main class
