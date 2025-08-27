@@ -32,6 +32,26 @@ import org.springframework.boot.loader.tools.MainClassFinder;
  */
 abstract class SpringBootApplicationClassFinder {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringBootApplicationClassFinder
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: MainClassFinder
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringBootApplicationClassFinder - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * MainClassFinder - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String SPRING_BOOT_APPLICATION_CLASS_NAME = "org.springframework.boot.autoconfigure.SpringBootApplication";
 
 	static String findSingleClass(File classesDirectory) throws MojoExecutionException {

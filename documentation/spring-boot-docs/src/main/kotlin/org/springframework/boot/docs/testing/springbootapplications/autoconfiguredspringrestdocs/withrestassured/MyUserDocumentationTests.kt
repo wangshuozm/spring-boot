@@ -29,7 +29,14 @@ import org.springframework.restdocs.restassured.RestAssuredRestDocumentation
 
 @SpringBootTest(webEnvironment = WebEnvironment.RANDOM_PORT)
 @AutoConfigureRestDocs
-class MyUserDocumentationTests {
+class MyUserDocumentationTests {    /* 中文注释-类关系
+  - 类名: MyUserDocumentationTests
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: Autowired, AutoConfigureRestDocs, SpringBootTest, WebEnvironment, LocalServerPort, RestAssuredRestDocumentation
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Test
 	fun listUsers(@Autowired documentationSpec: RequestSpecification?, @LocalServerPort port: Int) {

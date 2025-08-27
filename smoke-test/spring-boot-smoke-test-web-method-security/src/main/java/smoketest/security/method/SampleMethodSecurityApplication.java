@@ -43,6 +43,28 @@ import static org.springframework.security.config.Customizer.withDefaults;
 @EnableMethodSecurity(securedEnabled = true)
 public class SampleMethodSecurityApplication implements WebMvcConfigurer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SampleMethodSecurityApplication
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: WebMvcConfigurer
+	 *
+	 * - 关联类型: SpringBootApplication, SpringApplicationBuilder, EndpointRequest, Bean,
+	 * Configuration, Ordered, Order, Secured
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SampleMethodSecurityApplication - 继承: 无 - 实现/混入: WebMvcConfigurer -
+	 * 关联类型: SpringBootApplication, SpringApplicationBuilder, EndpointRequest, Bean,
+	 * Configuration, Ordered, Order, Secured - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void addViewControllers(ViewControllerRegistry registry) {
 		registry.addViewController("/login").setViewName("login");

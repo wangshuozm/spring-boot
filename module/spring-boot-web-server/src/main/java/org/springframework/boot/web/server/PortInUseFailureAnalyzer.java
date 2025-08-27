@@ -27,6 +27,27 @@ import org.springframework.boot.diagnostics.FailureAnalysis;
  */
 class PortInUseFailureAnalyzer extends AbstractFailureAnalyzer<PortInUseException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PortInUseFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<PortInUseException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractFailureAnalyzer, FailureAnalysis
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PortInUseFailureAnalyzer - 继承: AbstractFailureAnalyzer<
+	 * PortInUseException> - 实现/混入: 无 - 关联类型: AbstractFailureAnalyzer, FailureAnalysis -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected FailureAnalysis analyze(Throwable rootFailure, PortInUseException cause) {
 		return new FailureAnalysis("Web server failed to start. Port " + cause.getPort() + " was already in use.",

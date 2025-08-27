@@ -43,6 +43,33 @@ import org.springframework.core.io.support.PathMatchingResourcePatternResolver;
  */
 class PropertiesMigrationListener implements ApplicationListener<SpringApplicationEvent> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PropertiesMigrationListener
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationListener<SpringApplicationEvent>
+	 *
+	 * - 关联类型: ConfigurationMetadataRepository,
+	 * ConfigurationMetadataRepositoryJsonBuilder, ApplicationFailedEvent,
+	 * ApplicationPreparedEvent, ApplicationReadyEvent, SpringApplicationEvent,
+	 * ApplicationListener, ConfigurableEnvironment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PropertiesMigrationListener - 继承: 无 - 实现/混入: ApplicationListener<
+	 * SpringApplicationEvent> - 关联类型: ConfigurationMetadataRepository,
+	 * ConfigurationMetadataRepositoryJsonBuilder, ApplicationFailedEvent,
+	 * ApplicationPreparedEvent, ApplicationReadyEvent, SpringApplicationEvent,
+	 * ApplicationListener, ConfigurableEnvironment - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(PropertiesMigrationListener.class);
 
 	private @Nullable PropertiesMigrationReport report;

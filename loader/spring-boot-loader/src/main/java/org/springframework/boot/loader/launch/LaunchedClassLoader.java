@@ -35,6 +35,26 @@ import org.springframework.boot.loader.net.protocol.jar.JarUrlClassLoader;
  */
 public class LaunchedClassLoader extends JarUrlClassLoader {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LaunchedClassLoader
+	 *
+	 * - 继承: JarUrlClassLoader
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JarUrlClassLoader
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LaunchedClassLoader - 继承: JarUrlClassLoader - 实现/混入: 无 - 关联类型:
+	 * JarUrlClassLoader - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String JAR_MODE_PACKAGE_PREFIX = "org.springframework.boot.loader.jarmode.";
 
 	private static final String JAR_MODE_RUNNER_CLASS_NAME = JarModeRunner.class.getName();

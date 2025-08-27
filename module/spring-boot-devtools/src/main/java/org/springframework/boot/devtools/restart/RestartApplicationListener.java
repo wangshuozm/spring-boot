@@ -39,6 +39,31 @@ import org.springframework.core.log.LogMessage;
  */
 public class RestartApplicationListener implements ApplicationListener<ApplicationEvent>, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RestartApplicationListener
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationListener<ApplicationEvent>, Ordered
+	 *
+	 * - 关联类型: ApplicationFailedEvent, ApplicationPreparedEvent, ApplicationReadyEvent,
+	 * ApplicationStartingEvent, DevToolsEnablementDeducer, ApplicationEvent,
+	 * ApplicationListener, Ordered
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RestartApplicationListener - 继承: 无 - 实现/混入:
+	 * ApplicationListener<ApplicationEvent>, Ordered - 关联类型: ApplicationFailedEvent,
+	 * ApplicationPreparedEvent, ApplicationReadyEvent, ApplicationStartingEvent,
+	 * DevToolsEnablementDeducer, ApplicationEvent, ApplicationListener, Ordered - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String ENABLED_PROPERTY = "spring.devtools.restart.enabled";
 
 	private static final Log logger = LogFactory.getLog(RestartApplicationListener.class);

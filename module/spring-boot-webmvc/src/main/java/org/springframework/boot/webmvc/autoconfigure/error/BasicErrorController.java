@@ -60,6 +60,29 @@ import org.springframework.web.servlet.ModelAndView;
 @RequestMapping("${server.error.path:${error.path:/error}}")
 public class BasicErrorController extends AbstractErrorController {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BasicErrorController
+	 *
+	 * - 继承: AbstractErrorController
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ErrorProperties, ErrorAttributeOptions, Include, ErrorPageRegistrar,
+	 * ErrorAttributes, HttpStatus, MediaType, ResponseEntity
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BasicErrorController - 继承: AbstractErrorController - 实现/混入: 无 -
+	 * 关联类型: ErrorProperties, ErrorAttributeOptions, Include, ErrorPageRegistrar,
+	 * ErrorAttributes, HttpStatus, MediaType, ResponseEntity - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final ErrorProperties errorProperties;
 
 	/**

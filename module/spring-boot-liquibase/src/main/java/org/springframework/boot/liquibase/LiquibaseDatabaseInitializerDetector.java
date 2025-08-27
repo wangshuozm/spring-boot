@@ -31,6 +31,28 @@ import org.springframework.boot.sql.init.dependency.DatabaseInitializerDetector;
  */
 class LiquibaseDatabaseInitializerDetector extends AbstractBeansOfTypeDatabaseInitializerDetector {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LiquibaseDatabaseInitializerDetector
+	 *
+	 * - 继承: AbstractBeansOfTypeDatabaseInitializerDetector
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractBeansOfTypeDatabaseInitializerDetector, DatabaseInitializerDetector
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LiquibaseDatabaseInitializerDetector - 继承:
+	 * AbstractBeansOfTypeDatabaseInitializerDetector - 实现/混入: 无 - 关联类型:
+	 * AbstractBeansOfTypeDatabaseInitializerDetector, DatabaseInitializerDetector - 说明:
+	 * 该类通过继承/实现与相关类型建立关系， 且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected Set<Class<?>> getDatabaseInitializerBeanTypes() {
 		return Collections.singleton(SpringLiquibase.class);

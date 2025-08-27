@@ -49,6 +49,28 @@ import org.springframework.util.function.ThrowingConsumer;
  */
 class JsonValueWriter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JsonValueWriter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: MemberPath, NameProcessor, ValueProcessor, LambdaSafe, Assert, ObjectUtils,
+	 * StringUtils, ThrowingConsumer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JsonValueWriter - 继承: 无 - 实现/混入: 无 - 关联类型: MemberPath,
+	 * NameProcessor, ValueProcessor, LambdaSafe, Assert, ObjectUtils, StringUtils,
+	 * ThrowingConsumer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final int DEFAULT_MAX_NESTING_DEPTH = 500;
 
 	private final Appendable out;

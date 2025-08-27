@@ -52,6 +52,28 @@ import org.springframework.util.StreamUtils;
  */
 final class ImageBuildpack implements Buildpack {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ImageBuildpack
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Buildpack
+	 *
+	 * - 关联类型: BuildpackLayerDetails, DockerEngineException, Image, ImageReference, Layer,
+	 * LayerId, IOConsumer, TarArchive
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ImageBuildpack - 继承: 无 - 实现/混入: Buildpack - 关联类型:
+	 * BuildpackLayerDetails, DockerEngineException, Image, ImageReference, Layer,
+	 * LayerId, IOConsumer, TarArchive - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String PREFIX = "docker://";
 
 	private final BuildpackCoordinates coordinates;

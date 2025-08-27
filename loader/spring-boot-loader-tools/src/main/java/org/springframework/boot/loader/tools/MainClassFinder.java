@@ -56,6 +56,28 @@ import org.springframework.asm.Type;
  */
 public abstract class MainClassFinder {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MainClassFinder
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AnnotationVisitor, ClassReader, ClassVisitor, MethodVisitor, Opcodes,
+	 * SpringAsmInfo, Type
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MainClassFinder - 继承: 无 - 实现/混入: 无 - 关联类型: AnnotationVisitor,
+	 * ClassReader, ClassVisitor, MethodVisitor, Opcodes, SpringAsmInfo, Type - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String DOT_CLASS = ".class";
 
 	private static final Type STRING_ARRAY_TYPE = Type.getType(String[].class);

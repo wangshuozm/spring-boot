@@ -31,6 +31,27 @@ import org.springframework.boot.context.properties.source.ConfigurationPropertyS
 @FunctionalInterface
 interface AggregateElementBinder {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AggregateElementBinder
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationPropertyName, ConfigurationPropertySource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AggregateElementBinder - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurationPropertyName, ConfigurationPropertySource - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Bind the given name to a target bindable.
 	 * @param name the name to bind

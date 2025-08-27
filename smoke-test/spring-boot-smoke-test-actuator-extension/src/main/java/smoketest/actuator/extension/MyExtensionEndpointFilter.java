@@ -22,6 +22,27 @@ import org.springframework.core.env.Environment;
 
 class MyExtensionEndpointFilter extends IncludeExcludeEndpointFilter<ExposableWebEndpoint> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyExtensionEndpointFilter
+	 *
+	 * - 继承: IncludeExcludeEndpointFilter<ExposableWebEndpoint>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: IncludeExcludeEndpointFilter, ExposableWebEndpoint, Environment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyExtensionEndpointFilter - 继承: IncludeExcludeEndpointFilter
+	 * <ExposableWebEndpoint> - 实现/混入: 无 - 关联类型: IncludeExcludeEndpointFilter,
+	 * ExposableWebEndpoint, Environment - 说明: 该类通过继承/实现与相关类型建立关系，且在成员 /方法中组合使用导入类型。
+	 */
+
 	static final String PROPERTY_PREFIX = "management.endpoints.myextension.exposure";
 
 	MyExtensionEndpointFilter(Environment environment) {

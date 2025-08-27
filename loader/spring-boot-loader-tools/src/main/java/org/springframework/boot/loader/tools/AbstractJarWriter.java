@@ -56,6 +56,26 @@ import org.springframework.util.Assert;
  */
 public abstract class AbstractJarWriter implements LoaderClassesWriter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractJarWriter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: LoaderClassesWriter
+	 *
+	 * - 关联类型: Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractJarWriter - 继承: 无 - 实现/混入: LoaderClassesWriter - 关联类型:
+	 * Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final int BUFFER_SIZE = 32 * 1024;
 
 	private static final int UNIX_FILE_MODE = UnixStat.FILE_FLAG | UnixStat.DEFAULT_FILE_PERM;

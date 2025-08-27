@@ -22,7 +22,14 @@ import org.springframework.beans.factory.aot.BeanFactoryInitializationAotProcess
 import org.springframework.beans.factory.aot.BeanFactoryInitializationCode;
 import org.springframework.beans.factory.config.ConfigurableListableBeanFactory;
 
-class ResourceRegisteringAotProcessor implements BeanFactoryInitializationAotProcessor {
+class ResourceRegisteringAotProcessor implements BeanFactoryInitializationAotProcessor {    /* 中文注释-类关系
+  - 类名: ResourceRegisteringAotProcessor
+  - 继承: 无
+  - 实现/混入: BeanFactoryInitializationAotProcessor
+  - 关联类型: GenerationContext, BeanFactoryInitializationAotContribution, BeanFactoryInitializationAotProcessor, BeanFactoryInitializationCode, ConfigurableListableBeanFactory
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Override
 	public BeanFactoryInitializationAotContribution processAheadOfTime(ConfigurableListableBeanFactory beanFactory) {

@@ -63,6 +63,29 @@ import org.springframework.util.ObjectUtils;
  */
 public class JsonComponentModule extends SimpleModule implements BeanFactoryAware, InitializingBean {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JsonComponentModule
+	 *
+	 * - 继承: SimpleModule
+	 *
+	 * - 实现/混入: BeanFactoryAware, InitializingBean
+	 *
+	 * - 关联类型: JsonDeserializer, JsonSerializer, KeyDeserializer, Module, SimpleModule,
+	 * GenerationContext, MemberCategory, ReflectionHints
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JsonComponentModule - 继承: SimpleModule - 实现/混入: BeanFactoryAware,
+	 * InitializingBean - 关联类型: JsonDeserializer, JsonSerializer, KeyDeserializer, Module,
+	 * SimpleModule, GenerationContext, MemberCategory, ReflectionHints - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@SuppressWarnings("NullAway.Init")
 	private BeanFactory beanFactory;
 

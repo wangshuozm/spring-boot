@@ -36,6 +36,30 @@ import org.springframework.boot.neo4j.autoconfigure.Neo4jConnectionDetails;
  */
 class Neo4jDockerComposeConnectionDetailsFactory extends DockerComposeConnectionDetailsFactory<Neo4jConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Neo4jDockerComposeConnectionDetailsFactory
+	 *
+	 * - 继承: DockerComposeConnectionDetailsFactory<Neo4jConnectionDetails>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, Neo4jConnectionDetails
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Neo4jDockerComposeConnectionDetailsFactory - 继承:
+	 * DockerComposeConnectionDetailsFactory < Neo4jConnectionDetails> - 实现/混入: 无 - 关联类型:
+	 * RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, Neo4jConnectionDetails - 说明: 该类通过继承/ 实现与相关类型建立关系，
+	 * 且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String[] NEO4J_CONTAINER_NAMES = { "neo4j", "bitnami/neo4j" };
 
 	Neo4jDockerComposeConnectionDetailsFactory() {

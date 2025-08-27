@@ -39,6 +39,26 @@ import org.springframework.util.CollectionUtils;
 @FunctionalInterface
 public interface AutoTimer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AutoTimer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Timed, Timer, Builder, CollectionUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AutoTimer - 继承: 无 - 实现/混入: 无 - 关联类型: Timed, Timer, Builder,
+	 * CollectionUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * An {@link AutoTimer} implementation that is enabled but applies no additional
 	 * customizations.

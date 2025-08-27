@@ -36,6 +36,27 @@ import org.springframework.util.Assert;
  */
 public class StandardConfigDataResource extends ConfigDataResource {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StandardConfigDataResource
+	 *
+	 * - 继承: ConfigDataResource
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ClassPathResource, FileSystemResource, FileUrlResource, Resource, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StandardConfigDataResource - 继承: ConfigDataResource - 实现/混入: 无 -
+	 * 关联类型: ClassPathResource, FileSystemResource, FileUrlResource, Resource, Assert -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final StandardConfigDataReference reference;
 
 	private final Resource resource;

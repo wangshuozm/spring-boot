@@ -57,6 +57,32 @@ import org.springframework.util.ConcurrentReferenceHashMap;
 class SpringIterableConfigurationPropertySource extends SpringConfigurationPropertySource
 		implements IterableConfigurationPropertySource, CachingConfigurationPropertySource {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringIterableConfigurationPropertySource
+	 *
+	 * - 继承: SpringConfigurationPropertySource
+	 *
+	 * - 实现/混入: IterableConfigurationPropertySource, CachingConfigurationPropertySource
+	 *
+	 * - 关联类型: Origin, OriginLookup, PropertySourceOrigin, EnumerablePropertySource,
+	 * MapPropertySource, PropertySource, StandardEnvironment,
+	 * SystemEnvironmentPropertySource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringIterableConfigurationPropertySource - 继承:
+	 * SpringConfigurationPropertySource - 实现/混入: IterableConfigurationPropertySource,
+	 * CachingConfigurationPropertySource - 关联类型: Origin, OriginLookup,
+	 * PropertySourceOrigin, EnumerablePropertySource, MapPropertySource, PropertySource,
+	 * StandardEnvironment, SystemEnvironmentPropertySource - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final BiPredicate<ConfigurationPropertyName, ConfigurationPropertyName> ancestorOfCheck;
 
 	private final SoftReferenceConfigurationPropertyCache<Cache> cache;

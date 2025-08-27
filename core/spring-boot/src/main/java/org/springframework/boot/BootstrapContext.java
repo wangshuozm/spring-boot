@@ -35,6 +35,26 @@ import org.springframework.core.env.Environment;
  */
 public interface BootstrapContext {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BootstrapContext
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ApplicationContext, Environment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BootstrapContext - 继承: 无 - 实现/混入: 无 - 关联类型: ApplicationContext,
+	 * Environment - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Return an instance from the context if the type has been registered. The instance
 	 * will be created if it hasn't been accessed previously.

@@ -69,6 +69,30 @@ import org.springframework.util.unit.DataSize;
 public class TomcatWebServerFactoryCustomizer
 		implements WebServerFactoryCustomizer<ConfigurableTomcatWebServerFactory>, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TomcatWebServerFactoryCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: WebServerFactoryCustomizer<ConfigurableTomcatWebServerFactory>, Ordered
+	 *
+	 * - 关联类型: ErrorProperties, IncludeAttribute, CloudPlatform, PropertyMapper,
+	 * ConfigurableTomcatWebServerFactory, Accesslog, Remoteip, UseApr
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TomcatWebServerFactoryCustomizer - 继承: 无 - 实现/混入:
+	 * WebServerFactoryCustomizer<ConfigurableTomcatWebServerFactory>, Ordered - 关联类型:
+	 * ErrorProperties, IncludeAttribute, CloudPlatform, PropertyMapper,
+	 * ConfigurableTomcatWebServerFactory, Accesslog, Remoteip, UseApr - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	static final int ORDER = 0;
 
 	private final Environment environment;

@@ -46,6 +46,32 @@ import org.springframework.util.StringUtils;
 class DockerComposeServiceConnectionsApplicationListener
 		implements ApplicationListener<DockerComposeServicesReadyEvent> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DockerComposeServiceConnectionsApplicationListener
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationListener<DockerComposeServicesReadyEvent>
+	 *
+	 * - 关联类型: BeanDefinitionRegistry, RootBeanDefinition, ContainerImageMetadata,
+	 * ConnectionDetails, ConnectionDetailsFactories, RunningService,
+	 * DockerComposeServicesReadyEvent, ApplicationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DockerComposeServiceConnectionsApplicationListener - 继承: 无 - 实现/混入:
+	 * ApplicationListener< DockerComposeServicesReadyEvent> - 关联类型:
+	 * BeanDefinitionRegistry, RootBeanDefinition, ContainerImageMetadata,
+	 * ConnectionDetails, ConnectionDetailsFactories, RunningService,
+	 * DockerComposeServicesReadyEvent, ApplicationContext - 说明: 该类通过继承/实现与相关类型建立关系，且在成员
+	 * /方法中组合使用导入类型。
+	 */
+
 	private final ConnectionDetailsFactories factories;
 
 	DockerComposeServiceConnectionsApplicationListener() {

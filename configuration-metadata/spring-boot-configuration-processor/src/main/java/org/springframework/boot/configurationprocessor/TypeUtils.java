@@ -50,6 +50,26 @@ import javax.lang.model.util.Types;
  */
 class TypeUtils {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TypeUtils
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TypeUtils - 继承: 无 - 实现/混入: 无 - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Map<TypeKind, Class<?>> PRIMITIVE_WRAPPERS;
 
 	static {

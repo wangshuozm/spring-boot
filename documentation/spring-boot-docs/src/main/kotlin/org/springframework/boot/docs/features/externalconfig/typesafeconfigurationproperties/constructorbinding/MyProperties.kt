@@ -22,7 +22,14 @@ import java.net.InetAddress
 
 @ConfigurationProperties("my.service")
 class MyProperties(val enabled: Boolean, val remoteAddress: InetAddress,
-		val security: Security) {
+		val security: Security) {    /* 中文注释-类关系
+  - 类名: MyProperties
+  - 继承: Boolean, val
+  - 实现/混入: 无
+  - 关联类型: ConfigurationProperties, DefaultValue
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	class Security(val username: String, val password: String,
 			@param:DefaultValue("USER") val roles: List<String>)

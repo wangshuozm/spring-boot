@@ -39,6 +39,26 @@ import org.springframework.boot.loader.net.protocol.Handlers;
  */
 public abstract class Launcher {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Launcher
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Entry, Handlers
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Launcher - 继承: 无 - 实现/混入: 无 - 关联类型: Entry, Handlers - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String JAR_MODE_RUNNER_CLASS_NAME = JarModeRunner.class.getName();
 
 	protected static final String BOOT_CLASSPATH_INDEX_ATTRIBUTE = "Spring-Boot-Classpath-Index";

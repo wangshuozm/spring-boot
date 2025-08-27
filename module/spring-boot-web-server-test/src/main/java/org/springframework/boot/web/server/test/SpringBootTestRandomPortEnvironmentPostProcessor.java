@@ -40,6 +40,31 @@ import org.springframework.util.ClassUtils;
  */
 class SpringBootTestRandomPortEnvironmentPostProcessor implements EnvironmentPostProcessor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringBootTestRandomPortEnvironmentPostProcessor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: EnvironmentPostProcessor
+	 *
+	 * - 关联类型: SpringApplication, EnvironmentPostProcessor, ConversionFailedException,
+	 * ConfigurableEnvironment, MapPropertySource, PropertySource, Contract,
+	 * TestPropertySourceUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringBootTestRandomPortEnvironmentPostProcessor - 继承: 无 - 实现/混入:
+	 * EnvironmentPostProcessor - 关联类型: SpringApplication, EnvironmentPostProcessor,
+	 * ConversionFailedException, ConfigurableEnvironment, MapPropertySource,
+	 * PropertySource, Contract, TestPropertySourceUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String MANAGEMENT_PORT_PROPERTY = "management.server.port";
 
 	private static final String SERVER_PORT_PROPERTY = "server.port";

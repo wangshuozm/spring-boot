@@ -33,6 +33,27 @@ import org.springframework.test.context.ContextCustomizerFactory;
  */
 class WebDriverContextCustomizerFactory implements ContextCustomizerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebDriverContextCustomizerFactory
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ContextCustomizerFactory
+	 *
+	 * - 关联类型: ContextConfigurationAttributes, ContextCustomizer, ContextCustomizerFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebDriverContextCustomizerFactory - 继承: 无 - 实现/混入:
+	 * ContextCustomizerFactory - 关联类型: ContextConfigurationAttributes, ContextCustomizer,
+	 * ContextCustomizerFactory - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public ContextCustomizer createContextCustomizer(Class<?> testClass,
 			List<ContextConfigurationAttributes> configAttributes) {

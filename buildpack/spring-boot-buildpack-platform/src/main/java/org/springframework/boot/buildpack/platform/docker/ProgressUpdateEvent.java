@@ -28,6 +28,26 @@ import org.jspecify.annotations.Nullable;
  */
 public abstract class ProgressUpdateEvent extends UpdateEvent {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ProgressUpdateEvent
+	 *
+	 * - 继承: UpdateEvent
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonCreator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ProgressUpdateEvent - 继承: UpdateEvent - 实现/混入: 无 - 关联类型: JsonCreator
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final @Nullable String status;
 
 	private final @Nullable ProgressDetail progressDetail;

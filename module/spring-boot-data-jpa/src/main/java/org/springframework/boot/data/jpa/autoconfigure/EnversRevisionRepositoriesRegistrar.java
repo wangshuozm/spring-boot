@@ -28,6 +28,29 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
  */
 class EnversRevisionRepositoriesRegistrar extends JpaRepositoriesRegistrar {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: EnversRevisionRepositoriesRegistrar
+	 *
+	 * - 继承: JpaRepositoriesRegistrar
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ImportBeanDefinitionRegistrar, EnversRevisionRepositoryFactoryBean,
+	 * EnableJpaRepositories
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: EnversRevisionRepositoriesRegistrar - 继承: JpaRepositoriesRegistrar -
+	 * 实现/混入: 无 - 关联类型: ImportBeanDefinitionRegistrar,
+	 * EnversRevisionRepositoryFactoryBean, EnableJpaRepositories - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected Class<?> getConfiguration() {
 		return EnableJpaRepositoriesConfiguration.class;

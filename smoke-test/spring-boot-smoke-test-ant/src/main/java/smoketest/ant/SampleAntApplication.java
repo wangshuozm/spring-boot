@@ -21,7 +21,14 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SampleAntApplication implements CommandLineRunner {
+public class SampleAntApplication implements CommandLineRunner {    /* 中文注释-类关系
+  - 类名: SampleAntApplication
+  - 继承: 无
+  - 实现/混入: CommandLineRunner
+  - 关联类型: CommandLineRunner, SpringApplication, SpringBootApplication
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Override
 	public void run(String... args) {

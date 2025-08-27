@@ -24,6 +24,30 @@ import org.springframework.restdocs.templates.TemplateFormats;
 @TestConfiguration(proxyBeanMethods = false)
 public class MyRestDocsConfiguration implements RestDocsRestAssuredConfigurationCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyRestDocsConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: RestDocsRestAssuredConfigurationCustomizer
+	 *
+	 * - 关联类型: RestDocsRestAssuredConfigurationCustomizer, TestConfiguration,
+	 * RestAssuredRestDocumentationConfigurer, TemplateFormats
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyRestDocsConfiguration - 继承: 无 - 实现/混入:
+	 * RestDocsRestAssuredConfigurationCustomizer - 关联类型:
+	 * RestDocsRestAssuredConfigurationCustomizer, TestConfiguration,
+	 * RestAssuredRestDocumentationConfigurer, TemplateFormats - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员 /方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void customize(RestAssuredRestDocumentationConfigurer configurer) {
 		configurer.snippets().withTemplateFormat(TemplateFormats.markdown());

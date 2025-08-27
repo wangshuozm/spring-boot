@@ -38,6 +38,30 @@ import org.springframework.util.ClassUtils;
  */
 public class FreeMarkerTemplateAvailabilityProvider extends PathBasedTemplateAvailabilityProvider {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FreeMarkerTemplateAvailabilityProvider
+	 *
+	 * - 继承: PathBasedTemplateAvailabilityProvider
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RuntimeHints, RuntimeHintsRegistrar, PathBasedTemplateAvailabilityProvider,
+	 * TemplateAvailabilityProvider, BindableRuntimeHintsRegistrar, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FreeMarkerTemplateAvailabilityProvider - 继承:
+	 * PathBasedTemplateAvailabilityProvider - 实现/混入: 无 - 关联类型: RuntimeHints,
+	 * RuntimeHintsRegistrar, PathBasedTemplateAvailabilityProvider,
+	 * TemplateAvailabilityProvider, BindableRuntimeHintsRegistrar, ClassUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String REQUIRED_CLASS_NAME = "freemarker.template.Configuration";
 
 	public FreeMarkerTemplateAvailabilityProvider() {

@@ -34,6 +34,26 @@ import org.apache.maven.shared.artifact.filter.collection.ArtifactsFilter;
  */
 public abstract class DependencyFilter extends AbstractArtifactsFilter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DependencyFilter
+	 *
+	 * - 继承: AbstractArtifactsFilter
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DependencyFilter - 继承: AbstractArtifactsFilter - 实现/混入: 无 - 关联类型: 无
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final List<? extends FilterableDependency> filters;
 
 	/**

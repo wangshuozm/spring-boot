@@ -34,6 +34,27 @@ import org.springframework.web.client.RestTemplate;
 @FunctionalInterface
 public interface RestTemplateRequestCustomizer<T extends ClientHttpRequest> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RestTemplateRequestCustomizer
+	 *
+	 * - 继承: ClientHttpRequest>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ClientHttpRequest, ClientHttpRequestInitializer, RestTemplate
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释- 类关系 - 类名: RestTemplateRequestCustomizer - 继承: ClientHttpRequest> - 实现/混入: 无 -
+	 * 关联类型: ClientHttpRequest, ClientHttpRequestInitializer, RestTemplate - 说明: 该类通过继承/
+	 * 实现与相关类型建立关系 ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Customize the specified {@link ClientHttpRequest}.
 	 * @param request the request to customize

@@ -45,6 +45,31 @@ import org.springframework.util.Assert;
 public class ManagementWebServerFactoryCustomizer<T extends ConfigurableWebServerFactory>
 		implements WebServerFactoryCustomizer<T>, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ManagementWebServerFactoryCustomizer
+	 *
+	 * - 继承: ConfigurableWebServerFactory>
+	 *
+	 * - 实现/混入: WebServerFactoryCustomizer<T>, Ordered
+	 *
+	 * - 关联类型: BeanFactoryUtils, ListableBeanFactory, NoSuchBeanDefinitionException,
+	 * LambdaSafe, ConfigurableWebServerFactory, Ssl, WebServerFactory,
+	 * WebServerFactoryCustomizer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ManagementWebServerFactoryCustomizer - 继承:
+	 * ConfigurableWebServerFactory> - 实现/混入: WebServerFactoryCustomizer<T>, Ordered -
+	 * 关联类型: BeanFactoryUtils, ListableBeanFactory, NoSuchBeanDefinitionException,
+	 * LambdaSafe, ConfigurableWebServerFactory, Ssl, WebServerFactory,
+	 * WebServerFactoryCustomizer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final ListableBeanFactory beanFactory;
 
 	private final Class<? extends WebServerFactoryCustomizer<?>> @Nullable [] customizerClasses;

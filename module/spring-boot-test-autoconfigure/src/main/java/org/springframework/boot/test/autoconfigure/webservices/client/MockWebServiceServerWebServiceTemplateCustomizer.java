@@ -33,6 +33,29 @@ import org.springframework.ws.test.client.MockWebServiceServer;
  */
 class MockWebServiceServerWebServiceTemplateCustomizer implements WebServiceTemplateCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MockWebServiceServerWebServiceTemplateCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: WebServiceTemplateCustomizer
+	 *
+	 * - 关联类型: WebServiceTemplateBuilder, WebServiceTemplateCustomizer, Assert,
+	 * WebServiceTemplate, MockWebServiceServer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MockWebServiceServerWebServiceTemplateCustomizer - 继承: 无 - 实现/混入:
+	 * WebServiceTemplateCustomizer - 关联类型: WebServiceTemplateBuilder,
+	 * WebServiceTemplateCustomizer, Assert, WebServiceTemplate, MockWebServiceServer -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final AtomicBoolean applied = new AtomicBoolean();
 
 	private final TestMockWebServiceServer mockServer;

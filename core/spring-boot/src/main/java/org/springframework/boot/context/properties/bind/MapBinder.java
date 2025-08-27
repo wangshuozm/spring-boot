@@ -42,6 +42,31 @@ import org.springframework.core.ResolvableType;
  */
 class MapBinder extends AggregateBinder<Map<Object, Object>> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MapBinder
+	 *
+	 * - 继承: AggregateBinder<Map<Object
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Context, ConfigurationProperty, ConfigurationPropertyName, Form,
+	 * ConfigurationPropertySource, ConfigurationPropertyState,
+	 * IterableConfigurationPropertySource, CollectionFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MapBinder - 继承: AggregateBinder<Map<Object - 实现/混入: 无 - 关联类型:
+	 * Context, ConfigurationProperty, ConfigurationPropertyName, Form,
+	 * ConfigurationPropertySource, ConfigurationPropertyState,
+	 * IterableConfigurationPropertySource, CollectionFactory - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Bindable<Map<String, String>> STRING_STRING_MAP = Bindable.mapOf(String.class, String.class);
 
 	MapBinder(Context context) {

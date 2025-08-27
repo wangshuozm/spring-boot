@@ -34,6 +34,31 @@ import org.springframework.security.authentication.event.AbstractAuthenticationE
 public abstract class AbstractAuthenticationAuditListener
 		implements ApplicationListener<AbstractAuthenticationEvent>, ApplicationEventPublisherAware {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractAuthenticationAuditListener
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationListener<AbstractAuthenticationEvent>,
+	 * ApplicationEventPublisherAware
+	 *
+	 * - 关联类型: AuditEvent, AuditApplicationEvent, ApplicationEventPublisher,
+	 * ApplicationEventPublisherAware, ApplicationListener, AbstractAuthenticationEvent
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractAuthenticationAuditListener - 继承: 无 - 实现/混入:
+	 * ApplicationListener< AbstractAuthenticationEvent>, ApplicationEventPublisherAware -
+	 * 关联类型: AuditEvent, AuditApplicationEvent, ApplicationEventPublisher,
+	 * ApplicationEventPublisherAware, ApplicationListener, AbstractAuthenticationEvent -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@SuppressWarnings("NullAway.Init")
 	private ApplicationEventPublisher publisher;
 

@@ -39,6 +39,30 @@ import org.springframework.core.env.Environment;
 public class NettyReactiveWebServerFactoryCustomizer
 		implements WebServerFactoryCustomizer<NettyReactiveWebServerFactory>, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NettyReactiveWebServerFactoryCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: WebServerFactoryCustomizer<NettyReactiveWebServerFactory>, Ordered
+	 *
+	 * - 关联类型: CloudPlatform, PropertyMapper, NettyReactiveWebServerFactory,
+	 * WebServerFactoryCustomizer, ServerProperties, Ordered, Environment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NettyReactiveWebServerFactoryCustomizer - 继承: 无 - 实现/混入:
+	 * WebServerFactoryCustomizer<NettyReactiveWebServerFactory>, Ordered - 关联类型:
+	 * CloudPlatform, PropertyMapper, NettyReactiveWebServerFactory,
+	 * WebServerFactoryCustomizer, ServerProperties, Ordered, Environment - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Environment environment;
 
 	private final ServerProperties serverProperties;

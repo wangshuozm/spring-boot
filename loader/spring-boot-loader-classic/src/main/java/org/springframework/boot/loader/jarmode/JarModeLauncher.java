@@ -29,6 +29,26 @@ import org.springframework.util.ClassUtils;
  */
 public final class JarModeLauncher {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JarModeLauncher
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: SpringFactoriesLoader, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JarModeLauncher - 继承: 无 - 实现/混入: 无 - 关联类型: SpringFactoriesLoader,
+	 * ClassUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	static final String DISABLE_SYSTEM_EXIT = JarModeLauncher.class.getName() + ".DISABLE_SYSTEM_EXIT";
 
 	static final String SUPPRESSED_SYSTEM_EXIT_CODE = JarModeLauncher.class.getName() + ".SUPPRESSED_SYSTEM_EXIT_CODE";

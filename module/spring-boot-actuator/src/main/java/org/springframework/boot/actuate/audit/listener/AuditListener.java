@@ -33,6 +33,26 @@ import org.springframework.boot.actuate.audit.AuditEventRepository;
  */
 public class AuditListener extends AbstractAuditListener {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AuditListener
+	 *
+	 * - 继承: AbstractAuditListener
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AuditEvent, AuditEventRepository
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AuditListener - 继承: AbstractAuditListener - 实现/混入: 无 - 关联类型:
+	 * AuditEvent, AuditEventRepository - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(AuditListener.class);
 
 	private final AuditEventRepository auditEventRepository;

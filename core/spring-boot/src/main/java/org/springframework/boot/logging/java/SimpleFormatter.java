@@ -32,6 +32,26 @@ import org.springframework.boot.logging.LoggingSystemProperty;
  */
 public class SimpleFormatter extends Formatter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SimpleFormatter
+	 *
+	 * - 继承: Formatter
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: LoggingSystemProperty
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SimpleFormatter - 继承: Formatter - 实现/混入: 无 - 关联类型:
+	 * LoggingSystemProperty - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String DEFAULT_FORMAT = "[%1$tY-%1$tm-%1$td %1$tH:%1$tM:%1$tS.%1$tL] - %8$s %4$s [%7$s] --- %3$s: %5$s%6$s%n";
 
 	private final String format = getOrUseDefault("LOG_FORMAT", DEFAULT_FORMAT);

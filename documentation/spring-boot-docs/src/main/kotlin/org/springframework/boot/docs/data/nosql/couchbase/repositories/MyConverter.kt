@@ -18,7 +18,14 @@ package org.springframework.boot.docs.data.nosql.couchbase.repositories
 
 import org.springframework.core.convert.converter.Converter
 
-internal class MyConverter : Converter<CouchbaseProperties, Boolean> {
+internal class MyConverter : Converter<CouchbaseProperties, Boolean> {    /* 中文注释-类关系
+  - 类名: MyConverter
+  - 继承: Converter<CouchbaseProperties, Boolean>
+  - 实现/混入: 无
+  - 关联类型: Converter
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun convert(value: CouchbaseProperties): Boolean {
 		return true

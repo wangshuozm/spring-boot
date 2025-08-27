@@ -51,6 +51,30 @@ import org.springframework.graphql.execution.RuntimeWiringConfigurer;
 @ConditionalOnBean(GraphQlSource.class)
 public final class GraphQlReactiveQuerydslAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: GraphQlReactiveQuerydslAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionalOnBean, ConditionalOnClass, GraphQlAutoConfiguration,
+	 * GraphQlSourceBuilderCustomizer, Bean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: GraphQlReactiveQuerydslAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ObjectProvider, AutoConfiguration, EnableAutoConfiguration, ConditionalOnBean,
+	 * ConditionalOnClass, GraphQlAutoConfiguration, GraphQlSourceBuilderCustomizer, Bean
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员 /方法中组合使用导入类型。
+	 */
+
 	@Bean
 	GraphQlSourceBuilderCustomizer reactiveQuerydslRegistrar(
 			ObjectProvider<ReactiveQuerydslPredicateExecutor<?>> reactiveExecutors) {

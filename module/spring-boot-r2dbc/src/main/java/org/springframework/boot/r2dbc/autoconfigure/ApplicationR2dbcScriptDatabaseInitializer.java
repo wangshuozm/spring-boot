@@ -34,6 +34,30 @@ import org.springframework.boot.sql.init.DatabaseInitializationSettings;
 public class ApplicationR2dbcScriptDatabaseInitializer extends R2dbcScriptDatabaseInitializer
 		implements ApplicationScriptDatabaseInitializer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ApplicationR2dbcScriptDatabaseInitializer
+	 *
+	 * - 继承: R2dbcScriptDatabaseInitializer
+	 *
+	 * - 实现/混入: ApplicationScriptDatabaseInitializer
+	 *
+	 * - 关联类型: R2dbcScriptDatabaseInitializer, ApplicationScriptDatabaseInitializer,
+	 * SqlInitializationProperties, DatabaseInitializationSettings
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ApplicationR2dbcScriptDatabaseInitializer - 继承:
+	 * R2dbcScriptDatabaseInitializer - 实现/混入: ApplicationScriptDatabaseInitializer -
+	 * 关联类型: R2dbcScriptDatabaseInitializer, ApplicationScriptDatabaseInitializer,
+	 * SqlInitializationProperties, DatabaseInitializationSettings - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@code ApplicationR2dbcScriptDatabaseInitializer} instance.
 	 * @param connectionFactory the primary SQL connection factory

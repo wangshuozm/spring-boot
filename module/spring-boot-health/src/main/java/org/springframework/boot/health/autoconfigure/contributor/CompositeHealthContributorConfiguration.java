@@ -36,6 +36,27 @@ import org.springframework.boot.health.contributor.HealthIndicator;
 public abstract class CompositeHealthContributorConfiguration<I extends HealthIndicator, B>
 		extends AbstractCompositeHealthContributorConfiguration<HealthContributor, I, B> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CompositeHealthContributorConfiguration
+	 *
+	 * - 继承: HealthIndicator
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: CompositeHealthContributor, HealthContributor, HealthIndicator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: CompositeHealthContributorConfiguration - 继承: HealthIndicator -
+	 * 实现/ 混入: 无 - 关联类型: CompositeHealthContributor, HealthContributor, HealthIndicator -
+	 * 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 / 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Creates a {@code CompositeHealthContributorConfiguration} that will use the given
 	 * {@code indicatorFactory} to create {@link HealthIndicator} instances.

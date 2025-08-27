@@ -40,6 +40,27 @@ import org.springframework.core.io.ResourceLoader;
  */
 class SslPropertiesBundleRegistrar implements SslBundleRegistrar {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SslPropertiesBundleRegistrar
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: SslBundleRegistrar
+	 *
+	 * - 关联类型: SslBundle, SslBundleRegistry, ResourceLoader
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SslPropertiesBundleRegistrar - 继承: 无 - 实现/混入: SslBundleRegistrar -
+	 * 关联类型: SslBundle, SslBundleRegistry, ResourceLoader - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final SslProperties.Bundles properties;
 
 	private final FileWatcher fileWatcher;

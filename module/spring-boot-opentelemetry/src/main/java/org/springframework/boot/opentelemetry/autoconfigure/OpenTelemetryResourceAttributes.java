@@ -44,6 +44,26 @@ import org.springframework.util.StringUtils;
  */
 public class OpenTelemetryResourceAttributes {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OpenTelemetryResourceAttributes
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Environment, Assert, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OpenTelemetryResourceAttributes - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * Environment, Assert, StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Default value for service name if {@code service.name} is not set.
 	 */

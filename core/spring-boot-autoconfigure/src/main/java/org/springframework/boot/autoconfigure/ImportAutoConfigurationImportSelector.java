@@ -53,6 +53,31 @@ import org.springframework.util.ObjectUtils;
  */
 class ImportAutoConfigurationImportSelector extends AutoConfigurationImportSelector implements DeterminableImports {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ImportAutoConfigurationImportSelector
+	 *
+	 * - 继承: AutoConfigurationImportSelector
+	 *
+	 * - 实现/混入: DeterminableImports
+	 *
+	 * - 关联类型: DeterminableImports, ImportCandidates, AnnotatedElementUtils,
+	 * AnnotationAttributes, AnnotationUtils, ClassPathResource, AnnotationMetadata,
+	 * ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ImportAutoConfigurationImportSelector - 继承:
+	 * AutoConfigurationImportSelector - 实现/混入: DeterminableImports - 关联类型:
+	 * DeterminableImports, ImportCandidates, AnnotatedElementUtils, AnnotationAttributes,
+	 * AnnotationUtils, ClassPathResource, AnnotationMetadata, ClassUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String OPTIONAL_PREFIX = "optional:";
 
 	private static final Set<String> ANNOTATION_NAMES;

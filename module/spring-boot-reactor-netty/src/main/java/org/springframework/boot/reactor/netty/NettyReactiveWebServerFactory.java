@@ -51,6 +51,29 @@ import org.springframework.util.StringUtils;
  */
 public class NettyReactiveWebServerFactory extends AbstractReactiveWebServerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NettyReactiveWebServerFactory
+	 *
+	 * - 继承: AbstractReactiveWebServerFactory
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: HttpProtocol, HttpServer, SslBundles, Shutdown, Ssl, WebServer,
+	 * AbstractReactiveWebServerFactory, ReactiveWebServerFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NettyReactiveWebServerFactory - 继承: AbstractReactiveWebServerFactory
+	 * - 实现/混入: 无 - 关联类型: HttpProtocol, HttpServer, SslBundles, Shutdown, Ssl, WebServer,
+	 * AbstractReactiveWebServerFactory, ReactiveWebServerFactory - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private Set<NettyServerCustomizer> serverCustomizers = new LinkedHashSet<>();
 
 	private final List<NettyRouteProvider> routeProviders = new ArrayList<>();

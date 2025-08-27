@@ -35,6 +35,30 @@ import org.springframework.boot.context.properties.PropertyMapper;
 public final class SimpleRabbitListenerContainerFactoryConfigurer
 		extends AbstractRabbitListenerContainerFactoryConfigurer<SimpleRabbitListenerContainerFactory> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SimpleRabbitListenerContainerFactoryConfigurer
+	 *
+	 * - 继承: AbstractRabbitListenerContainerFactoryConfigurer<
+	 * SimpleRabbitListenerContainerFactory>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: SimpleRabbitListenerContainerFactory, ConnectionFactory, PropertyMapper
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: SimpleRabbitListenerContainerFactoryConfigurer - 继承:
+	 * AbstractRabbitListenerContainerFactoryConfigurer <
+	 * SimpleRabbitListenerContainerFactory> - 实现 / 混入: 无 - 关联类型:
+	 * SimpleRabbitListenerContainerFactory, ConnectionFactory, PropertyMapper - 说明:
+	 * 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 / 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Creates a new configurer that will use the given {@code rabbitProperties}.
 	 * @param rabbitProperties properties to use

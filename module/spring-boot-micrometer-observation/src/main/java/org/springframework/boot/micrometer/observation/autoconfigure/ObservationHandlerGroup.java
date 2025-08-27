@@ -35,6 +35,28 @@ import org.springframework.util.Assert;
  */
 public interface ObservationHandlerGroup extends Comparable<ObservationHandlerGroup> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ObservationHandlerGroup
+	 *
+	 * - 继承: Comparable<ObservationHandlerGroup>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObservationHandler, FirstMatchingCompositeObservationHandler,
+	 * ObservationConfig, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ObservationHandlerGroup - 继承: Comparable<ObservationHandlerGroup> -
+	 * 实现/混入: 无 - 关联类型: ObservationHandler, FirstMatchingCompositeObservationHandler,
+	 * ObservationConfig, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Return if the given handler is a member of this group.
 	 * @param handler the handler to check

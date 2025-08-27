@@ -35,6 +35,26 @@ import java.util.jar.Manifest;
  */
 public abstract class ExecutableArchiveLauncher extends Launcher {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ExecutableArchiveLauncher
+	 *
+	 * - 继承: Launcher
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ExecutableArchiveLauncher - 继承: Launcher - 实现/混入: 无 - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String START_CLASS_ATTRIBUTE = "Start-Class";
 
 	private final Archive archive;

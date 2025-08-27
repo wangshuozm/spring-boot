@@ -32,6 +32,28 @@ import org.springframework.boot.micrometer.metrics.autoconfigure.export.properti
 public class NewRelicPropertiesConfigAdapter extends StepRegistryPropertiesConfigAdapter<NewRelicProperties>
 		implements NewRelicConfig {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NewRelicPropertiesConfigAdapter
+	 *
+	 * - 继承: StepRegistryPropertiesConfigAdapter<NewRelicProperties>
+	 *
+	 * - 实现/混入: NewRelicConfig
+	 *
+	 * - 关联类型: ClientProviderType, NewRelicConfig, StepRegistryPropertiesConfigAdapter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NewRelicPropertiesConfigAdapter - 继承:
+	 * StepRegistryPropertiesConfigAdapter<NewRelicProperties> - 实现/混入: NewRelicConfig -
+	 * 关联类型: ClientProviderType, NewRelicConfig, StepRegistryPropertiesConfigAdapter - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	public NewRelicPropertiesConfigAdapter(NewRelicProperties properties) {
 		super(properties);
 	}

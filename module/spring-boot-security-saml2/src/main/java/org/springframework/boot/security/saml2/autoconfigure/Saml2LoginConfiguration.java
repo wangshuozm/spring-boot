@@ -37,6 +37,29 @@ import static org.springframework.security.config.Customizer.withDefaults;
 @ConditionalOnBean(RelyingPartyRegistrationRepository.class)
 class Saml2LoginConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Saml2LoginConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionalOnBean, ConditionalOnDefaultWebSecurity, Bean, Configuration,
+	 * HttpSecurity, RelyingPartyRegistrationRepository, SecurityFilterChain
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Saml2LoginConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConditionalOnBean, ConditionalOnDefaultWebSecurity, Bean, Configuration,
+	 * HttpSecurity, RelyingPartyRegistrationRepository, SecurityFilterChain - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean
 	SecurityFilterChain samlSecurityFilterChain(HttpSecurity http) throws Exception {
 		http.authorizeHttpRequests((requests) -> requests.anyRequest().authenticated());

@@ -52,6 +52,31 @@ import org.springframework.web.servlet.HandlerMapping;
 @ImportRuntimeHints(WebMvcEndpointHandlerMappingRuntimeHints.class)
 public class WebMvcEndpointHandlerMapping extends AbstractWebMvcEndpointHandlerMapping {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebMvcEndpointHandlerMapping
+	 *
+	 * - 继承: AbstractWebMvcEndpointHandlerMapping
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar,
+	 * Reflective, ReflectiveRuntimeHintsRegistrar, OperationResponseBody,
+	 * EndpointLinksResolver, EndpointMapping
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebMvcEndpointHandlerMapping - 继承:
+	 * AbstractWebMvcEndpointHandlerMapping - 实现/混入: 无 - 关联类型:
+	 * BindingReflectionHintsRegistrar, RuntimeHints, RuntimeHintsRegistrar, Reflective,
+	 * ReflectiveRuntimeHintsRegistrar, OperationResponseBody, EndpointLinksResolver,
+	 * EndpointMapping - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final EndpointLinksResolver linksResolver;
 
 	/**

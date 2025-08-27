@@ -38,6 +38,29 @@ import org.springframework.core.env.AbstractEnvironment;
  */
 public class InvalidConfigDataPropertyException extends ConfigDataException {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: InvalidConfigDataPropertyException
+	 *
+	 * - 继承: ConfigDataException
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperty, ConfigurationPropertyName,
+	 * ConfigurationPropertySource, AbstractEnvironment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: InvalidConfigDataPropertyException - 继承: ConfigDataException -
+	 * 实现/混入: 无 - 关联类型: ConfigurationProperty, ConfigurationPropertyName,
+	 * ConfigurationPropertySource, AbstractEnvironment - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Map<ConfigurationPropertyName, ConfigurationPropertyName> ERRORS;
 	static {
 		Map<ConfigurationPropertyName, ConfigurationPropertyName> errors = new LinkedHashMap<>();

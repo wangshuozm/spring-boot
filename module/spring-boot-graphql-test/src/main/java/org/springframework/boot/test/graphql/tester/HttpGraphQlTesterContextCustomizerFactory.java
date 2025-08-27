@@ -36,6 +36,29 @@ import org.springframework.util.ClassUtils;
  */
 class HttpGraphQlTesterContextCustomizerFactory implements ContextCustomizerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HttpGraphQlTesterContextCustomizerFactory
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ContextCustomizerFactory
+	 *
+	 * - 关联类型: SpringBootTest, HttpGraphQlTester, ContextConfigurationAttributes,
+	 * ContextCustomizer, ContextCustomizerFactory, TestContextAnnotationUtils, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HttpGraphQlTesterContextCustomizerFactory - 继承: 无 - 实现/混入:
+	 * ContextCustomizerFactory - 关联类型: SpringBootTest, HttpGraphQlTester,
+	 * ContextConfigurationAttributes, ContextCustomizer, ContextCustomizerFactory,
+	 * TestContextAnnotationUtils, ClassUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String HTTPGRAPHQLTESTER_CLASS = "org.springframework.graphql.test.tester.HttpGraphQlTester";
 
 	private static final String WEBTESTCLIENT_CLASS = "org.springframework.test.web.reactive.server.WebTestClient";

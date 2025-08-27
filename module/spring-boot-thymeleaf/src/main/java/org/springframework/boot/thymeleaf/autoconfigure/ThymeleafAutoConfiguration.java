@@ -77,6 +77,30 @@ import org.springframework.web.servlet.view.AbstractCachingViewResolver;
 		TemplateEngineConfigurations.DefaultTemplateEngineConfiguration.class })
 public final class ThymeleafAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ThymeleafAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AutoConfiguration, EnableAutoConfiguration, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass, ConditionalOnMissingBean, ConditionalOnMissingFilterBean,
+	 * ConditionalOnWebApplication, Type
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ThymeleafAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * AutoConfiguration, EnableAutoConfiguration, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass, ConditionalOnMissingBean, ConditionalOnMissingFilterBean,
+	 * ConditionalOnWebApplication, Type - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Configuration(proxyBeanMethods = false)
 	@ConditionalOnMissingBean(name = "defaultTemplateResolver")
 	static class DefaultTemplateResolverConfiguration {

@@ -21,7 +21,14 @@ import io.micrometer.observation.ObservationPredicate
 import org.springframework.stereotype.Component
 
 @Component
-class MyObservationPredicate : ObservationPredicate {
+class MyObservationPredicate : ObservationPredicate {    /* 中文注释-类关系
+  - 类名: MyObservationPredicate
+  - 继承: ObservationPredicate
+  - 实现/混入: 无
+  - 关联类型: Context, ObservationPredicate, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun test(name: String, context: Context): Boolean {
 		return !name.contains("denied")

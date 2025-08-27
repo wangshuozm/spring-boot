@@ -95,6 +95,32 @@ import org.springframework.web.context.support.WebApplicationContextUtils;
 public class ServletWebServerApplicationContext extends GenericWebApplicationContext
 		implements ConfigurableWebServerApplicationContext {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ServletWebServerApplicationContext
+	 *
+	 * - 继承: GenericWebApplicationContext
+	 *
+	 * - 实现/混入: ConfigurableWebServerApplicationContext
+	 *
+	 * - 关联类型: BeansException, ConfigurableListableBeanFactory, Scope,
+	 * DefaultListableBeanFactory, WebApplicationType, AvailabilityChangeEvent,
+	 * ReadinessState, WebApplicationContextInitializer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ServletWebServerApplicationContext - 继承:
+	 * GenericWebApplicationContext - 实现/混入: ConfigurableWebServerApplicationContext -
+	 * 关联类型: BeansException, ConfigurableListableBeanFactory, Scope,
+	 * DefaultListableBeanFactory, WebApplicationType, AvailabilityChangeEvent,
+	 * ReadinessState, WebApplicationContextInitializer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(ServletWebServerApplicationContext.class);
 
 	/**

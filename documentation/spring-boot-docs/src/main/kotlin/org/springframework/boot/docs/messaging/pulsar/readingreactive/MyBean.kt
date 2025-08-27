@@ -26,7 +26,14 @@ import java.time.Instant
 
 @Suppress("UNUSED_PARAMETER", "UNUSED_VARIABLE")
 @Component
-class MyBean(private val pulsarReaderFactory: ReactivePulsarReaderFactory<String>) {
+class MyBean(private val pulsarReaderFactory: ReactivePulsarReaderFactory<String>) {    /* 中文注释-类关系
+  - 类名: MyBean
+  - 继承: ReactivePulsarReaderFactory<String>)
+  - 实现/混入: 无
+  - 关联类型: ReactiveMessageReaderBuilderCustomizer, ReactivePulsarReaderFactory, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	fun someMethod() {
 		val readerBuilderCustomizer = ReactiveMessageReaderBuilderCustomizer {

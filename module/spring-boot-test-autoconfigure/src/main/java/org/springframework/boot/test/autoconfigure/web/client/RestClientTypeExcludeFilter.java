@@ -34,6 +34,30 @@ import org.springframework.util.ClassUtils;
  */
 public final class RestClientTypeExcludeFilter extends StandardAnnotationCustomizableTypeExcludeFilter<RestClientTest> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RestClientTypeExcludeFilter
+	 *
+	 * - 继承: StandardAnnotationCustomizableTypeExcludeFilter<RestClientTest>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: TypeExcludeFilter, JsonComponent,
+	 * StandardAnnotationCustomizableTypeExcludeFilter, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RestClientTypeExcludeFilter - 继承:
+	 * StandardAnnotationCustomizableTypeExcludeFilter < RestClientTest> - 实现/混入: 无 -
+	 * 关联类型: TypeExcludeFilter, JsonComponent,
+	 * StandardAnnotationCustomizableTypeExcludeFilter, ClassUtils - 说明: 该类通过继承/
+	 * 实现与相关类型建立关系 ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final Class<?>[] NO_COMPONENTS = {};
 
 	private static final String DATABIND_MODULE_CLASS_NAME = "com.fasterxml.jackson.databind.Module";

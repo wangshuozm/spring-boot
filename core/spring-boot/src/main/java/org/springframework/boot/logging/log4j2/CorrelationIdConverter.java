@@ -43,6 +43,27 @@ import org.springframework.util.ObjectUtils;
 @PerformanceSensitive("allocation")
 public final class CorrelationIdConverter extends LogEventPatternConverter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CorrelationIdConverter
+	 *
+	 * - 继承: LogEventPatternConverter
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: CorrelationIdFormatter, ObjectUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CorrelationIdConverter - 继承: LogEventPatternConverter - 实现/混入: 无 -
+	 * 关联类型: CorrelationIdFormatter, ObjectUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final CorrelationIdFormatter formatter;
 
 	private CorrelationIdConverter(CorrelationIdFormatter formatter) {

@@ -44,6 +44,32 @@ import org.springframework.util.StringUtils;
 public class ReactiveWebServerApplicationContext extends GenericReactiveWebApplicationContext
 		implements ConfigurableWebServerApplicationContext {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ReactiveWebServerApplicationContext
+	 *
+	 * - 继承: GenericReactiveWebApplicationContext
+	 *
+	 * - 实现/混入: ConfigurableWebServerApplicationContext
+	 *
+	 * - 关联类型: BeansException, DefaultListableBeanFactory, WebApplicationType,
+	 * AvailabilityChangeEvent, ReadinessState, GenericReactiveWebApplicationContext,
+	 * WebServer, ConfigurableWebServerApplicationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ReactiveWebServerApplicationContext - 继承:
+	 * GenericReactiveWebApplicationContext - 实现/混入:
+	 * ConfigurableWebServerApplicationContext - 关联类型: BeansException,
+	 * DefaultListableBeanFactory, WebApplicationType, AvailabilityChangeEvent,
+	 * ReadinessState, GenericReactiveWebApplicationContext, WebServer,
+	 * ConfigurableWebServerApplicationContext - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private volatile @Nullable WebServerManager serverManager;
 
 	private @Nullable String serverNamespace;

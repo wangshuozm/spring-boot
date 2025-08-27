@@ -32,6 +32,29 @@ import org.springframework.validation.beanvalidation.LocalValidatorFactoryBean;
  */
 final class ConfigurationPropertiesJsr303Validator implements Validator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConfigurationPropertiesJsr303Validator
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Validator
+	 *
+	 * - 关联类型: MessageInterpolatorFactory, ApplicationContext, ClassUtils, Errors,
+	 * Validator, Validated, LocalValidatorFactoryBean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConfigurationPropertiesJsr303Validator - 继承: 无 - 实现/混入: Validator -
+	 * 关联类型: MessageInterpolatorFactory, ApplicationContext, ClassUtils, Errors,
+	 * Validator, Validated, LocalValidatorFactoryBean - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String[] VALIDATOR_CLASSES = { "jakarta.validation.Validator",
 			"jakarta.validation.ValidatorFactory", "jakarta.validation.bootstrap.GenericBootstrap" };
 

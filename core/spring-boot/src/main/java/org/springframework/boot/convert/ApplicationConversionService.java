@@ -71,6 +71,31 @@ import org.springframework.util.StringValueResolver;
  */
 public class ApplicationConversionService extends FormattingConversionService {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ApplicationConversionService
+	 *
+	 * - 继承: FormattingConversionService
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ListableBeanFactory, BeanFactoryAnnotationUtils, BeanDefinition,
+	 * ConfigurableListableBeanFactory, ConfigurableApplicationContext,
+	 * LocaleContextHolder, ResolvableType, ConversionService
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ApplicationConversionService - 继承: FormattingConversionService -
+	 * 实现/混入: 无 - 关联类型: ListableBeanFactory, BeanFactoryAnnotationUtils, BeanDefinition,
+	 * ConfigurableListableBeanFactory, ConfigurableApplicationContext,
+	 * LocaleContextHolder, ResolvableType, ConversionService - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final ResolvableType STRING = ResolvableType.forClass(String.class);
 
 	private static volatile @Nullable ApplicationConversionService sharedInstance;

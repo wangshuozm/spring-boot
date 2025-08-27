@@ -31,6 +31,27 @@ import org.springframework.boot.micrometer.metrics.autoconfigure.export.properti
  */
 class JmxPropertiesConfigAdapter extends PropertiesConfigAdapter<JmxProperties> implements JmxConfig {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JmxPropertiesConfigAdapter
+	 *
+	 * - 继承: PropertiesConfigAdapter<JmxProperties>
+	 *
+	 * - 实现/混入: JmxConfig
+	 *
+	 * - 关联类型: JmxConfig, PropertiesConfigAdapter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JmxPropertiesConfigAdapter - 继承:
+	 * PropertiesConfigAdapter<JmxProperties> - 实现/混入: JmxConfig - 关联类型: JmxConfig,
+	 * PropertiesConfigAdapter - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	JmxPropertiesConfigAdapter(JmxProperties properties) {
 		super(properties);
 	}

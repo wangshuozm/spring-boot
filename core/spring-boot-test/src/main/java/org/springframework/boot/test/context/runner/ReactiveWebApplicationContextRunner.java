@@ -36,6 +36,32 @@ import org.springframework.boot.web.context.reactive.ConfigurableReactiveWebAppl
 public final class ReactiveWebApplicationContextRunner extends
 		AbstractApplicationContextRunner<ReactiveWebApplicationContextRunner, ConfigurableReactiveWebApplicationContext, AssertableReactiveWebApplicationContext> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ReactiveWebApplicationContextRunner
+	 *
+	 * - 继承: AbstractApplicationContextRunner<ReactiveWebApplicationContextRunner
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AssertableReactiveWebApplicationContext,
+	 * AnnotationConfigReactiveWebApplicationContext,
+	 * ConfigurableReactiveWebApplicationContext
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: ReactiveWebApplicationContextRunner - 继承:
+	 * AbstractApplicationContextRunner < ReactiveWebApplicationContextRunner - 实现 / 混入: 无
+	 * - 关联类型: AssertableReactiveWebApplicationContext,
+	 * AnnotationConfigReactiveWebApplicationContext,
+	 * ConfigurableReactiveWebApplicationContext - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 /
+	 * 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@link ReactiveWebApplicationContextRunner} instance using a
 	 * {@link AnnotationConfigReactiveWebApplicationContext} as the underlying source.

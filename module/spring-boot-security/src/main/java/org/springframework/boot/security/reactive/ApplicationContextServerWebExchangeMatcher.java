@@ -41,6 +41,29 @@ import org.springframework.web.server.ServerWebExchange;
  */
 public abstract class ApplicationContextServerWebExchangeMatcher<C> implements ServerWebExchangeMatcher {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ApplicationContextServerWebExchangeMatcher
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ServerWebExchangeMatcher
+	 *
+	 * - 关联类型: Mono, AutowireCapableBeanFactory, ApplicationContext,
+	 * ServerWebExchangeMatcher, Assert, ServerWebExchange
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ApplicationContextServerWebExchangeMatcher - 继承: 无 - 实现/混入:
+	 * ServerWebExchangeMatcher - 关联类型: Mono, AutowireCapableBeanFactory,
+	 * ApplicationContext, ServerWebExchangeMatcher, Assert, ServerWebExchange - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Class<? extends C> contextClass;
 
 	private volatile @Nullable Supplier<C> context;

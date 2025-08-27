@@ -21,6 +21,26 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 
 public class SampleMessage {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SampleMessage
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonCreator, JsonProperty
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SampleMessage - 继承: 无 - 实现/混入: 无 - 关联类型: JsonCreator, JsonProperty -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Integer id;
 
 	private final String message;

@@ -30,6 +30,26 @@ import org.springframework.util.Assert;
  */
 public abstract class AbstractExposableEndpoint<O extends Operation> implements ExposableEndpoint<O> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractExposableEndpoint
+	 *
+	 * - 继承: Operation>
+	 *
+	 * - 实现/混入: ExposableEndpoint<O>
+	 *
+	 * - 关联类型: Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractExposableEndpoint - 继承: Operation> - 实现/混入:
+	 * ExposableEndpoint<O> - 关联类型: Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final EndpointId id;
 
 	private final Access defaultAccess;

@@ -39,6 +39,26 @@ import org.springframework.util.Assert;
  */
 class BufferedStartupStep implements StartupStep {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BufferedStartupStep
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: StartupStep
+	 *
+	 * - 关联类型: StartupStep, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BufferedStartupStep - 继承: 无 - 实现/混入: StartupStep - 关联类型:
+	 * StartupStep, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final String name;
 
 	private final long id;

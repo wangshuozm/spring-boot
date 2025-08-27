@@ -19,7 +19,14 @@ package org.springframework.boot.docs.data.sql.r2dbc.repositories
 import org.springframework.data.repository.Repository
 import reactor.core.publisher.Mono
 
-interface CityRepository : Repository<City, Long> {
+interface CityRepository : Repository<City, Long> {    /* 中文注释-类关系
+  - 类名: CityRepository
+  - 继承: Repository<City, Long>
+  - 实现/混入: 无
+  - 关联类型: Repository, Mono
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	fun findByNameAndStateAllIgnoringCase(name: String, state: String): Mono<City?>
 

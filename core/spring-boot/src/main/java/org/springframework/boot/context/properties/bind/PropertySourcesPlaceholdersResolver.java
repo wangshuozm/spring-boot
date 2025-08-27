@@ -35,6 +35,29 @@ import org.springframework.util.SystemPropertyUtils;
  */
 public class PropertySourcesPlaceholdersResolver implements PlaceholdersResolver {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PropertySourcesPlaceholdersResolver
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: PlaceholdersResolver
+	 *
+	 * - 关联类型: ConfigurableEnvironment, Environment, PropertySource, PropertySources,
+	 * Assert, PropertyPlaceholderHelper, SystemPropertyUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PropertySourcesPlaceholdersResolver - 继承: 无 - 实现/混入:
+	 * PlaceholdersResolver - 关联类型: ConfigurableEnvironment, Environment, PropertySource,
+	 * PropertySources, Assert, PropertyPlaceholderHelper, SystemPropertyUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final @Nullable Iterable<PropertySource<?>> sources;
 
 	private final PropertyPlaceholderHelper helper;

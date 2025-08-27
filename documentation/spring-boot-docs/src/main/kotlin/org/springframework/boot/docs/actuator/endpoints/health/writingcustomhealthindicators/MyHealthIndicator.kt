@@ -21,7 +21,14 @@ import org.springframework.boot.health.contributor.HealthIndicator
 import org.springframework.stereotype.Component
 
 @Component
-class MyHealthIndicator : HealthIndicator {
+class MyHealthIndicator : HealthIndicator {    /* 中文注释-类关系
+  - 类名: MyHealthIndicator
+  - 继承: HealthIndicator
+  - 实现/混入: 无
+  - 关联类型: Health, HealthIndicator, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun health(): Health {
 		val errorCode = check()

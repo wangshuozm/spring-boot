@@ -27,6 +27,27 @@ import org.springframework.data.rest.core.annotation.RepositoryRestResource;
 @RepositoryRestResource(collectionResourceRel = "cities", path = "cities")
 interface CityRepository extends PagingAndSortingRepository<City, Long> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CityRepository
+	 *
+	 * - 继承: PagingAndSortingRepository<City
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Page, Pageable, PagingAndSortingRepository, Param, RepositoryRestResource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CityRepository - 继承: PagingAndSortingRepository<City - 实现/混入: 无 -
+	 * 关联类型: Page, Pageable, PagingAndSortingRepository, Param, RepositoryRestResource -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	Page<City> findByNameContainingAndCountryContainingAllIgnoringCase(@Param("name") String name,
 			@Param("country") String country, Pageable pageable);
 

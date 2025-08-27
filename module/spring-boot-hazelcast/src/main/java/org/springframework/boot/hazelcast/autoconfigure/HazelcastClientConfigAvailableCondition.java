@@ -39,6 +39,29 @@ import org.springframework.util.Assert;
  */
 class HazelcastClientConfigAvailableCondition extends HazelcastConfigResourceCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HazelcastClientConfigAvailableCondition
+	 *
+	 * - 继承: HazelcastConfigResourceCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Builder, ConditionOutcome, ConditionContext, Resource,
+	 * AnnotatedTypeMetadata, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HazelcastClientConfigAvailableCondition - 继承:
+	 * HazelcastConfigResourceCondition - 实现/混入: 无 - 关联类型: Builder, ConditionOutcome,
+	 * ConditionContext, Resource, AnnotatedTypeMetadata, Assert - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	HazelcastClientConfigAvailableCondition() {
 		super(HazelcastClientConfiguration.CONFIG_SYSTEM_PROPERTY, "file:./hazelcast-client.xml",
 				"classpath:/hazelcast-client.xml", "file:./hazelcast-client.yaml", "classpath:/hazelcast-client.yaml",

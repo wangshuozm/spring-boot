@@ -36,6 +36,31 @@ import org.springframework.util.ClassUtils;
  */
 class DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory implements ContextCustomizerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ContextCustomizerFactory
+	 *
+	 * - 关联类型: ConfigurableApplicationContext, ReactorResourceFactory,
+	 * ContextConfigurationAttributes, ContextCustomizer, ContextCustomizerFactory,
+	 * MergedContextConfiguration, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DisableReactorResourceFactoryGlobalResourcesContextCustomizerFactory
+	 * - 继承: 无 - 实现/混入: ContextCustomizerFactory - 关联类型: ConfigurableApplicationContext,
+	 * ReactorResourceFactory, ContextConfigurationAttributes, ContextCustomizer,
+	 * ContextCustomizerFactory, MergedContextConfiguration, ClassUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	String REACTOR_RESOURCE_FACTORY_CLASS = "org.springframework.http.client.ReactorResourceFactory";
 
 	@Override

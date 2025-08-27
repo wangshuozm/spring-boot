@@ -30,6 +30,27 @@ import org.springframework.core.io.ResourceLoader;
  */
 class ClassPathResourceFilePathResolver implements ApplicationResourceLoader.FilePathResolver {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ClassPathResourceFilePathResolver
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: FilePathResolver
+	 *
+	 * - 关联类型: FilePathResolver, ClassPathResource, Resource, ResourceLoader
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ClassPathResourceFilePathResolver - 继承: 无 - 实现/混入: FilePathResolver
+	 * - 关联类型: FilePathResolver, ClassPathResource, Resource, ResourceLoader - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	public @Nullable String resolveFilePath(String location, Resource resource) {
 		return (resource instanceof ClassPathResource && !isClassPathUrl(location)) ? location : null;

@@ -32,6 +32,28 @@ import org.springframework.web.servlet.DispatcherServlet;
 public class DispatcherServletRegistrationBean extends ServletRegistrationBean<DispatcherServlet>
 		implements DispatcherServletPath {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DispatcherServletRegistrationBean
+	 *
+	 * - 继承: ServletRegistrationBean<DispatcherServlet>
+	 *
+	 * - 实现/混入: DispatcherServletPath
+	 *
+	 * - 关联类型: ServletRegistrationBean, Assert, DispatcherServlet
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DispatcherServletRegistrationBean - 继承:
+	 * ServletRegistrationBean<DispatcherServlet> - 实现/混入: DispatcherServletPath - 关联类型:
+	 * ServletRegistrationBean, Assert, DispatcherServlet - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final String path;
 
 	/**

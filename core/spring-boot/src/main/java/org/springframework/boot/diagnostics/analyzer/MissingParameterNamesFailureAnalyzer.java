@@ -37,6 +37,27 @@ import org.springframework.util.StringUtils;
 @Order(Ordered.LOWEST_PRECEDENCE)
 class MissingParameterNamesFailureAnalyzer implements FailureAnalyzer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MissingParameterNamesFailureAnalyzer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: FailureAnalyzer
+	 *
+	 * - 关联类型: FailureAnalysis, FailureAnalyzer, Ordered, Order, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MissingParameterNamesFailureAnalyzer - 继承: 无 - 实现/混入:
+	 * FailureAnalyzer - 关联类型: FailureAnalysis, FailureAnalyzer, Ordered, Order,
+	 * StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String USE_PARAMETERS_MESSAGE = "Ensure that the compiler uses the '-parameters' flag";
 
 	static final String POSSIBILITY = "This may be due to missing parameter name information";

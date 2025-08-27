@@ -57,6 +57,30 @@ import org.springframework.util.StringUtils;
  */
 class GraylogExtendedLogFormatStructuredLogFormatter extends JsonWriterStructuredLogFormatter<ILoggingEvent> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: GraylogExtendedLogFormatStructuredLogFormatter
+	 *
+	 * - 继承: JsonWriterStructuredLogFormatter<ILoggingEvent>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonWriter, Members, PairExtractor, WritableJson, StackTracePrinter,
+	 * CommonStructuredLogFormat, ContextPairs, GraylogExtendedLogFormatProperties
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: GraylogExtendedLogFormatStructuredLogFormatter - 继承:
+	 * JsonWriterStructuredLogFormatter <ILoggingEvent> - 实现/混入: 无 - 关联类型: JsonWriter,
+	 * Members, PairExtractor, WritableJson, StackTracePrinter, CommonStructuredLogFormat,
+	 * ContextPairs, GraylogExtendedLogFormatProperties - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	private static final PairExtractor<KeyValuePair> keyValuePairExtractor = PairExtractor.of((pair) -> pair.key,
 			(pair) -> pair.value);
 

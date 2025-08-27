@@ -47,6 +47,30 @@ import org.springframework.mail.MailSender;
 @Import({ MailSenderJndiConfiguration.class, MailSenderPropertiesConfiguration.class })
 public final class MailSenderAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MailSenderAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AutoConfiguration, EnableAutoConfiguration, AnyNestedCondition,
+	 * ConditionalOnClass, ConditionalOnMissingBean, ConditionalOnProperty,
+	 * EnableConfigurationProperties, MailSenderCondition
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MailSenderAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * AutoConfiguration, EnableAutoConfiguration, AnyNestedCondition, ConditionalOnClass,
+	 * ConditionalOnMissingBean, ConditionalOnProperty, EnableConfigurationProperties,
+	 * MailSenderCondition - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Condition to trigger the creation of a {@link MailSender}. This kicks in if either
 	 * the host or jndi name property is set.

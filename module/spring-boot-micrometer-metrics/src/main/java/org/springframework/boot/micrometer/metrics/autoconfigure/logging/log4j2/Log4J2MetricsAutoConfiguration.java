@@ -48,6 +48,30 @@ import org.springframework.core.type.AnnotatedTypeMetadata;
 @Conditional(Log4JCoreLoggerContextCondition.class)
 public final class Log4J2MetricsAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Log4J2MetricsAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: MeterRegistry, Log4j2Metrics, AutoConfiguration, ConditionOutcome,
+	 * ConditionalOnBean, ConditionalOnClass, ConditionalOnMissingBean,
+	 * SpringBootCondition
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Log4J2MetricsAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * MeterRegistry, Log4j2Metrics, AutoConfiguration, ConditionOutcome,
+	 * ConditionalOnBean, ConditionalOnClass, ConditionalOnMissingBean,
+	 * SpringBootCondition - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnMissingBean
 	Log4j2Metrics log4j2Metrics() {

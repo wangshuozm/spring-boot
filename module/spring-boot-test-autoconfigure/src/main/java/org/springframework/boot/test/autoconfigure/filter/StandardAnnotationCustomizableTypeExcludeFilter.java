@@ -40,6 +40,28 @@ import org.springframework.util.Assert;
 public abstract class StandardAnnotationCustomizableTypeExcludeFilter<A extends Annotation>
 		extends AnnotationCustomizableTypeExcludeFilter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StandardAnnotationCustomizableTypeExcludeFilter
+	 *
+	 * - 继承: Annotation>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Filter, ResolvableType, MergedAnnotation, MergedAnnotations,
+	 * SearchStrategy, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StandardAnnotationCustomizableTypeExcludeFilter - 继承: Annotation> -
+	 * 实现/混入: 无 - 关联类型: Filter, ResolvableType, MergedAnnotation, MergedAnnotations,
+	 * SearchStrategy, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final Filter[] NO_FILTERS = {};
 
 	private static final String[] FILTER_TYPE_ATTRIBUTES;

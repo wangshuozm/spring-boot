@@ -25,6 +25,27 @@ import org.springframework.stereotype.Component;
 @Component
 public class MyReactiveHealthIndicator implements ReactiveHealthIndicator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyReactiveHealthIndicator
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ReactiveHealthIndicator
+	 *
+	 * - 关联类型: Mono, Health, ReactiveHealthIndicator, Component
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyReactiveHealthIndicator - 继承: 无 - 实现/混入: ReactiveHealthIndicator -
+	 * 关联类型: Mono, Health, ReactiveHealthIndicator, Component - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public Mono<Health> health() {
 		// @formatter:off

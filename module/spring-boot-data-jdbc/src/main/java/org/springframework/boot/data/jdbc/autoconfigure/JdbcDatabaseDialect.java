@@ -33,6 +33,29 @@ import org.springframework.data.relational.core.dialect.Dialect;
  */
 public enum JdbcDatabaseDialect {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JdbcDatabaseDialect
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JdbcDb2Dialect, JdbcH2Dialect, JdbcHsqlDbDialect, JdbcMySqlDialect,
+	 * JdbcOracleDialect, JdbcPostgresDialect, JdbcSqlServerDialect, Dialect
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JdbcDatabaseDialect - 继承: 无 - 实现/混入: 无 - 关联类型: JdbcDb2Dialect,
+	 * JdbcH2Dialect, JdbcHsqlDbDialect, JdbcMySqlDialect, JdbcOracleDialect,
+	 * JdbcPostgresDialect, JdbcSqlServerDialect, Dialect - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Provides an instance of {@link JdbcDb2Dialect}.
 	 */

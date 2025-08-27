@@ -37,6 +37,31 @@ import org.springframework.lang.Contract;
  */
 class DefaultApplicationContextFactory implements ApplicationContextFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DefaultApplicationContextFactory
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationContextFactory
+	 *
+	 * - 关联类型: AotDetector, ConfigurableApplicationContext,
+	 * AnnotationConfigApplicationContext, GenericApplicationContext,
+	 * ConfigurableEnvironment, SpringFactoriesLoader, Contract
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DefaultApplicationContextFactory - 继承: 无 - 实现/混入:
+	 * ApplicationContextFactory - 关联类型: AotDetector, ConfigurableApplicationContext,
+	 * AnnotationConfigApplicationContext, GenericApplicationContext,
+	 * ConfigurableEnvironment, SpringFactoriesLoader, Contract - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	// Method reference is not detected with correct nullability
 	@SuppressWarnings("NullAway")
 	@Override

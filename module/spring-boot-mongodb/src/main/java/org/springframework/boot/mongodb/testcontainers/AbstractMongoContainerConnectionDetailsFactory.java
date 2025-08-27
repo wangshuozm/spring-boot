@@ -42,6 +42,29 @@ import org.springframework.boot.testcontainers.service.connection.ServiceConnect
 abstract class AbstractMongoContainerConnectionDetailsFactory<T extends GenericContainer<T>>
 		extends ContainerConnectionDetailsFactory<T, MongoConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractMongoContainerConnectionDetailsFactory
+	 *
+	 * - 继承: GenericContainer<T>>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: MongoConnectionDetails, SslBundle, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractMongoContainerConnectionDetailsFactory - 继承:
+	 * GenericContainer <T>> - 实现/混入: 无 - 关联类型: MongoConnectionDetails, SslBundle,
+	 * ContainerConnectionDetailsFactory, ContainerConnectionSource, ServiceConnection -
+	 * 说明: 该类通过继承/ 实现与相关类型建立关系， 且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private final Function<T, String> connectionStringFunction;
 
 	AbstractMongoContainerConnectionDetailsFactory(Function<T, String> connectionStringFunction) {

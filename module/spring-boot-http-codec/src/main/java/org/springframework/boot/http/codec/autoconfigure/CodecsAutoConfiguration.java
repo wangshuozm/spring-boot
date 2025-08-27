@@ -47,6 +47,30 @@ import org.springframework.web.reactive.function.client.WebClient;
 @ConditionalOnClass({ CodecConfigurer.class, WebClient.class })
 public final class CodecsAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CodecsAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectMapper, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionalOnBean, ConditionalOnClass, EnableConfigurationProperties,
+	 * PropertyMapper, CodecCustomizer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CodecsAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型: ObjectMapper,
+	 * AutoConfiguration, EnableAutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * EnableConfigurationProperties, PropertyMapper, CodecCustomizer - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final MimeType[] EMPTY_MIME_TYPES = {};
 
 	@Configuration(proxyBeanMethods = false)

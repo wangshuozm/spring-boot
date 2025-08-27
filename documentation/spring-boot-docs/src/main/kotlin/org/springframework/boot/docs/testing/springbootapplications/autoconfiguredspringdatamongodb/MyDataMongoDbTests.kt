@@ -21,7 +21,14 @@ import org.springframework.boot.test.autoconfigure.data.mongo.DataMongoTest
 import org.springframework.data.mongodb.core.MongoTemplate
 
 @DataMongoTest
-class MyDataMongoDbTests(@Autowired val mongoTemplate: MongoTemplate) {
+class MyDataMongoDbTests(@Autowired val mongoTemplate: MongoTemplate) {    /* 中文注释-类关系
+  - 类名: MyDataMongoDbTests
+  - 继承: MongoTemplate)
+  - 实现/混入: 无
+  - 关联类型: Autowired, DataMongoTest, MongoTemplate
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	// ...
 

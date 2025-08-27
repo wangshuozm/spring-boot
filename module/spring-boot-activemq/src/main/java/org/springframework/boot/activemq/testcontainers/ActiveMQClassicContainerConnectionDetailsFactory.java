@@ -33,6 +33,30 @@ import org.springframework.boot.testcontainers.service.connection.ServiceConnect
 class ActiveMQClassicContainerConnectionDetailsFactory
 		extends ContainerConnectionDetailsFactory<ActiveMQContainer, ActiveMQConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ActiveMQClassicContainerConnectionDetailsFactory
+	 *
+	 * - 继承: ContainerConnectionDetailsFactory<ActiveMQContainer
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ActiveMQConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: ActiveMQClassicContainerConnectionDetailsFactory - 继承:
+	 * ContainerConnectionDetailsFactory < ActiveMQContainer - 实现 / 混入: 无 - 关联类型:
+	 * ActiveMQConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 /
+	 * 方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected ActiveMQConnectionDetails getContainerConnectionDetails(
 			ContainerConnectionSource<ActiveMQContainer> source) {

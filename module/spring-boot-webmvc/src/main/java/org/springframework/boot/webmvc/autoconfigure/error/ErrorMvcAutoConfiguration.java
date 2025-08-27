@@ -91,6 +91,30 @@ import org.springframework.web.util.HtmlUtils;
 @EnableConfigurationProperties({ ServerProperties.class, WebMvcProperties.class })
 public final class ErrorMvcAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ErrorMvcAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AutoProxyUtils, BeansException, ObjectProvider, BeanFactoryPostProcessor,
+	 * ConfigurableListableBeanFactory, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionMessage
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ErrorMvcAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型: AutoProxyUtils,
+	 * BeansException, ObjectProvider, BeanFactoryPostProcessor,
+	 * ConfigurableListableBeanFactory, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionMessage - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final ServerProperties serverProperties;
 
 	ErrorMvcAutoConfiguration(ServerProperties serverProperties) {

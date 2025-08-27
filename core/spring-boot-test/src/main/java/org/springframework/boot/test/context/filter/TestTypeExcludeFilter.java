@@ -35,6 +35,28 @@ import org.springframework.core.type.classreading.MetadataReaderFactory;
  */
 class TestTypeExcludeFilter extends TypeExcludeFilter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TestTypeExcludeFilter
+	 *
+	 * - 继承: TypeExcludeFilter
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurableListableBeanFactory, TypeExcludeFilter, TestComponent,
+	 * MetadataReader, MetadataReaderFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TestTypeExcludeFilter - 继承: TypeExcludeFilter - 实现/混入: 无 - 关联类型:
+	 * ConfigurableListableBeanFactory, TypeExcludeFilter, TestComponent, MetadataReader,
+	 * MetadataReaderFactory - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String BEAN_NAME = TestTypeExcludeFilter.class.getName();
 
 	private static final String[] CLASS_ANNOTATIONS = { "org.junit.runner.RunWith",

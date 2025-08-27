@@ -36,6 +36,29 @@ import org.springframework.util.StringUtils;
  */
 public class DefaultRepositoryTagsProvider implements RepositoryTagsProvider {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DefaultRepositoryTagsProvider
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: RepositoryTagsProvider
+	 *
+	 * - 关联类型: Tag, Tags, RepositoryMethodInvocation, RepositoryMethodInvocationResult,
+	 * State, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DefaultRepositoryTagsProvider - 继承: 无 - 实现/混入:
+	 * RepositoryTagsProvider - 关联类型: Tag, Tags, RepositoryMethodInvocation,
+	 * RepositoryMethodInvocationResult, State, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Tag EXCEPTION_NONE = Tag.of("exception", "None");
 
 	@Override

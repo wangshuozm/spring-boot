@@ -38,6 +38,27 @@ import org.springframework.util.ReflectionUtils;
  */
 public class GradleBuildExtension implements BeforeEachCallback, AfterEachCallback {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: GradleBuildExtension
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BeforeEachCallback, AfterEachCallback
+	 *
+	 * - 关联类型: Assert, ReflectionUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: GradleBuildExtension - 继承: 无 - 实现/混入: BeforeEachCallback,
+	 * AfterEachCallback - 关联类型: Assert, ReflectionUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Pattern GRADLE_VERSION_PATTERN = Pattern.compile("\\[Gradle .+]");
 
 	private final Dsl dsl = Dsl.GROOVY;

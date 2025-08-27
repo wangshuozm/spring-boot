@@ -59,6 +59,26 @@ import org.springframework.boot.loader.tools.LoaderImplementation;
  */
 class BootArchiveSupport {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BootArchiveSupport
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: LoaderImplementation
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BootArchiveSupport - 继承: 无 - 实现/混入: 无 - 关联类型: LoaderImplementation -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final byte[] ZIP_FILE_HEADER = new byte[] { 'P', 'K', 3, 4 };
 
 	private static final String UNSPECIFIED_VERSION = "unspecified";

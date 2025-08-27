@@ -54,6 +54,26 @@ import org.springframework.boot.loader.tools.RunProcess;
 		requiresDependencyResolution = ResolutionScope.TEST)
 public class StartMojo extends AbstractRunMojo {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StartMojo
+	 *
+	 * - 继承: AbstractRunMojo
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RunProcess
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StartMojo - 继承: AbstractRunMojo - 实现/混入: 无 - 关联类型: RunProcess - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String ENABLE_MBEAN_PROPERTY = "--spring.application.admin.enabled=true";
 
 	private static final String JMX_NAME_PROPERTY_PREFIX = "--spring.application.admin.jmx-name=";

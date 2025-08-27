@@ -52,6 +52,29 @@ import org.springframework.util.ClassUtils;
 @Order(Ordered.LOWEST_PRECEDENCE)
 public class DevToolsPropertyDefaultsPostProcessor implements EnvironmentPostProcessor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DevToolsPropertyDefaultsPostProcessor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: EnvironmentPostProcessor
+	 *
+	 * - 关联类型: SpringApplication, DevToolsLogFactory, Restarter,
+	 * DevToolsEnablementDeducer, EnvironmentPostProcessor, NativeDetector, Ordered, Order
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DevToolsPropertyDefaultsPostProcessor - 继承: 无 - 实现/混入:
+	 * EnvironmentPostProcessor - 关联类型: SpringApplication, DevToolsLogFactory, Restarter,
+	 * DevToolsEnablementDeducer, EnvironmentPostProcessor, NativeDetector, Ordered, Order
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = DevToolsLogFactory.getLog(DevToolsPropertyDefaultsPostProcessor.class);
 
 	private static final String ENABLED = "spring.devtools.add-properties";

@@ -46,6 +46,30 @@ import org.springframework.util.MultiValueMap;
  */
 public abstract class AbstractNestedCondition extends SpringBootCondition implements ConfigurationCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractNestedCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: ConfigurationCondition
+	 *
+	 * - 关联类型: BeanUtils, Condition, ConditionContext, Conditional,
+	 * ConfigurationCondition, AnnotatedTypeMetadata, AnnotationMetadata,
+	 * MetadataReaderFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractNestedCondition - 继承: SpringBootCondition - 实现/混入:
+	 * ConfigurationCondition - 关联类型: BeanUtils, Condition, ConditionContext, Conditional,
+	 * ConfigurationCondition, AnnotatedTypeMetadata, AnnotationMetadata,
+	 * MetadataReaderFactory - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final ConfigurationPhase configurationPhase;
 
 	AbstractNestedCondition(ConfigurationPhase configurationPhase) {

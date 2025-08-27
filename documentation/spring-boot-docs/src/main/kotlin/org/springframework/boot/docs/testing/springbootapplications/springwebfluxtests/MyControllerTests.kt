@@ -26,7 +26,14 @@ import org.springframework.test.web.reactive.server.WebTestClient
 import org.springframework.test.web.reactive.server.expectBody
 
 @WebFluxTest(UserVehicleController::class)
-class MyControllerTests(@Autowired val webClient: WebTestClient) {
+class MyControllerTests(@Autowired val webClient: WebTestClient) {    /* 中文注释-类关系
+  - 类名: MyControllerTests
+  - 继承: WebTestClient)
+  - 实现/混入: 无
+  - 关联类型: Autowired, WebFluxTest, MediaType, MockitoBean, WebTestClient, expectBody
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@MockitoBean
 	lateinit var userVehicleService: UserVehicleService

@@ -38,6 +38,30 @@ import org.springframework.web.reactive.function.client.WebClient;
  */
 public abstract class AbstractWebClientProperties extends AbstractClientHttpConnectorProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractWebClientProperties
+	 *
+	 * - 继承: AbstractClientHttpConnectorProperties
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: NestedConfigurationProperty, ApiversionProperties,
+	 * AbstractClientHttpConnectorProperties, WebClient
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractWebClientProperties - 继承:
+	 * AbstractClientHttpConnectorProperties - 实现/混入: 无 - 关联类型:
+	 * NestedConfigurationProperty, ApiversionProperties,
+	 * AbstractClientHttpConnectorProperties, WebClient - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Base url to set in the underlying HTTP client group. By default, set to
 	 * {@code null}.

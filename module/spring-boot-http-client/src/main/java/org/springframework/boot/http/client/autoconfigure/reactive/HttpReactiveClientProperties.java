@@ -30,4 +30,25 @@ import org.springframework.boot.http.client.reactive.ClientHttpConnectorSettings
 @ConfigurationProperties("spring.http.reactiveclient")
 public class HttpReactiveClientProperties extends AbstractClientHttpConnectorProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HttpReactiveClientProperties
+	 *
+	 * - 继承: AbstractClientHttpConnectorProperties
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, ClientHttpConnectorSettings
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HttpReactiveClientProperties - 继承:
+	 * AbstractClientHttpConnectorProperties - 实现/混入: 无 - 关联类型: ConfigurationProperties,
+	 * ClientHttpConnectorSettings - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 }

@@ -36,6 +36,29 @@ import org.springframework.boot.health.contributor.ReactiveHealthIndicator;
 public abstract class CompositeReactiveHealthContributorConfiguration<I extends ReactiveHealthIndicator, B>
 		extends AbstractCompositeHealthContributorConfiguration<ReactiveHealthContributor, I, B> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CompositeReactiveHealthContributorConfiguration
+	 *
+	 * - 继承: ReactiveHealthIndicator
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: CompositeReactiveHealthContributor, ReactiveHealthContributor,
+	 * ReactiveHealthIndicator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: CompositeReactiveHealthContributorConfiguration - 继承:
+	 * ReactiveHealthIndicator - 实现 / 混入: 无 - 关联类型: CompositeReactiveHealthContributor,
+	 * ReactiveHealthContributor, ReactiveHealthIndicator - 说明: 该类通过继承 / 实现与相关类型建立关系 ，
+	 * 且在成员 / 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Creates a {@code CompositeReactiveHealthContributorConfiguration} that will use the
 	 * given {@code indicatorFactory} to create {@link ReactiveHealthIndicator} instances.

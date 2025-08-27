@@ -22,7 +22,14 @@ import org.springframework.stereotype.Component
 import java.util.Collections
 
 @Component
-class MyInfoContributor : InfoContributor {
+class MyInfoContributor : InfoContributor {    /* 中文注释-类关系
+  - 类名: MyInfoContributor
+  - 继承: InfoContributor
+  - 实现/混入: 无
+  - 关联类型: Info, InfoContributor, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun contribute(builder: Info.Builder) {
 		builder.withDetail("example", Collections.singletonMap("key", "value"))

@@ -20,7 +20,14 @@ import org.springframework.ldap.core.LdapTemplate
 import org.springframework.stereotype.Component
 
 @Component
-class MyBean(private val template: LdapTemplate) {
+class MyBean(private val template: LdapTemplate) {    /* 中文注释-类关系
+  - 类名: MyBean
+  - 继承: LdapTemplate)
+  - 实现/混入: 无
+  - 关联类型: LdapTemplate, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	// @fold:on // ...
 	fun someMethod(): List<User> {

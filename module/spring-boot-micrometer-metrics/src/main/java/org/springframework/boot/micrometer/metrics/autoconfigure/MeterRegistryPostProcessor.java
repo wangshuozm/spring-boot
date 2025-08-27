@@ -42,6 +42,29 @@ import org.springframework.context.ApplicationContext;
  */
 class MeterRegistryPostProcessor implements BeanPostProcessor, SmartInitializingSingleton {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MeterRegistryPostProcessor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BeanPostProcessor, SmartInitializingSingleton
+	 *
+	 * - 关联类型: MeterRegistry, Metrics, MeterBinder, CompositeMeterRegistry, MeterFilter,
+	 * BeansException, ObjectProvider, SmartInitializingSingleton
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MeterRegistryPostProcessor - 继承: 无 - 实现/混入: BeanPostProcessor,
+	 * SmartInitializingSingleton - 关联类型: MeterRegistry, Metrics, MeterBinder,
+	 * CompositeMeterRegistry, MeterFilter, BeansException, ObjectProvider,
+	 * SmartInitializingSingleton - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final CompositeMeterRegistries compositeMeterRegistries;
 
 	private final ObjectProvider<MetricsProperties> properties;

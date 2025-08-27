@@ -41,6 +41,30 @@ import org.springframework.util.Assert;
 @EnableConfigurationProperties(SessionProperties.class)
 class SessionRepositoryFilterConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SessionRepositoryFilterConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ListableBeanFactory, ConditionalOnBean, EnableConfigurationProperties,
+	 * DelegatingFilterProxyRegistrationBean, Bean, Configuration,
+	 * SessionRepositoryFilter, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SessionRepositoryFilterConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ListableBeanFactory, ConditionalOnBean, EnableConfigurationProperties,
+	 * DelegatingFilterProxyRegistrationBean, Bean, Configuration,
+	 * SessionRepositoryFilter, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean
 	DelegatingFilterProxyRegistrationBean sessionRepositoryFilterRegistration(SessionProperties sessionProperties,
 			ListableBeanFactory beanFactory) {

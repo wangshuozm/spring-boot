@@ -43,6 +43,30 @@ import org.springframework.util.ClassUtils;
 public final class HttpComponentsClientHttpConnectorBuilder
 		extends AbstractClientHttpConnectorBuilder<HttpComponentsClientHttpConnector> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HttpComponentsClientHttpConnectorBuilder
+	 *
+	 * - 继承: AbstractClientHttpConnectorBuilder<HttpComponentsClientHttpConnector>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: HttpComponentsHttpAsyncClientBuilder, SslBundle,
+	 * HttpComponentsClientHttpConnector, Assert, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释- 类关系 - 类名: HttpComponentsClientHttpConnectorBuilder - 继承:
+	 * AbstractClientHttpConnectorBuilder < HttpComponentsClientHttpConnector> - 实现/混入: 无
+	 * - 关联类型: HttpComponentsHttpAsyncClientBuilder, SslBundle,
+	 * HttpComponentsClientHttpConnector, Assert, ClassUtils - 说明: 该类通过继承/ 实现与相关类型建立关系
+	 * ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private final HttpComponentsHttpAsyncClientBuilder httpClientBuilder;
 
 	HttpComponentsClientHttpConnectorBuilder() {

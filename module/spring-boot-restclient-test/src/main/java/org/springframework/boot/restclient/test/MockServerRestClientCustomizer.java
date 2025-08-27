@@ -64,6 +64,30 @@ import org.springframework.web.client.RestClient.Builder;
  */
 public class MockServerRestClientCustomizer implements RestClientCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MockServerRestClientCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: RestClientCustomizer
+	 *
+	 * - 关联类型: BeanUtils, RestClientCustomizer, BufferingClientHttpRequestFactory,
+	 * MockRestServiceServer, MockRestServiceServerBuilder, RequestExpectationManager,
+	 * SimpleRequestExpectationManager, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MockServerRestClientCustomizer - 继承: 无 - 实现/混入: RestClientCustomizer
+	 * - 关联类型: BeanUtils, RestClientCustomizer, BufferingClientHttpRequestFactory,
+	 * MockRestServiceServer, MockRestServiceServerBuilder, RequestExpectationManager,
+	 * SimpleRequestExpectationManager, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Map<RestClient.Builder, RequestExpectationManager> expectationManagers = new ConcurrentHashMap<>();
 
 	private final Map<RestClient.Builder, MockRestServiceServer> servers = new ConcurrentHashMap<>();

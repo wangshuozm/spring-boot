@@ -31,6 +31,28 @@ import org.springframework.core.annotation.MergedAnnotations;
  */
 class TestcontainerFieldBeanDefinition extends RootBeanDefinition implements TestcontainerBeanDefinition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TestcontainerFieldBeanDefinition
+	 *
+	 * - 继承: RootBeanDefinition
+	 *
+	 * - 实现/混入: TestcontainerBeanDefinition
+	 *
+	 * - 关联类型: RootBeanDefinition, TestcontainerBeanDefinition, MergedAnnotations
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TestcontainerFieldBeanDefinition - 继承: RootBeanDefinition - 实现/混入:
+	 * TestcontainerBeanDefinition - 关联类型: RootBeanDefinition,
+	 * TestcontainerBeanDefinition, MergedAnnotations - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Container<?> container;
 
 	private final MergedAnnotations annotations;

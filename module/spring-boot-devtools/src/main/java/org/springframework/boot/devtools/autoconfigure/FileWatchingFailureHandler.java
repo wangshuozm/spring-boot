@@ -34,6 +34,29 @@ import org.springframework.boot.devtools.restart.Restarter;
  */
 class FileWatchingFailureHandler implements FailureHandler {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FileWatchingFailureHandler
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: FailureHandler
+	 *
+	 * - 关联类型: ClassPathDirectories, ChangedFiles, FileChangeListener, FileSystemWatcher,
+	 * FileSystemWatcherFactory, FailureHandler, Restarter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FileWatchingFailureHandler - 继承: 无 - 实现/混入: FailureHandler - 关联类型:
+	 * ClassPathDirectories, ChangedFiles, FileChangeListener, FileSystemWatcher,
+	 * FileSystemWatcherFactory, FailureHandler, Restarter - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final FileSystemWatcherFactory fileSystemWatcherFactory;
 
 	FileWatchingFailureHandler(FileSystemWatcherFactory fileSystemWatcherFactory) {

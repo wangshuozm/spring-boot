@@ -36,6 +36,28 @@ import org.springframework.boot.diagnostics.FailureAnalysis;
  */
 public class BeanNotOfRequiredTypeFailureAnalyzer extends AbstractFailureAnalyzer<BeanNotOfRequiredTypeException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BeanNotOfRequiredTypeFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<BeanNotOfRequiredTypeException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeanNotOfRequiredTypeException, AbstractFailureAnalyzer, FailureAnalysis
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BeanNotOfRequiredTypeFailureAnalyzer - 继承: AbstractFailureAnalyzer <
+	 * BeanNotOfRequiredTypeException> - 实现/混入: 无 - 关联类型: BeanNotOfRequiredTypeException,
+	 * AbstractFailureAnalyzer, FailureAnalysis - 说明: 该类通过继承/实现与相关类型建立关系，
+	 * 且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String ACTION = "Consider injecting the bean as one of its "
 			+ "interfaces or forcing the use of CGLib-based "
 			+ "proxies by setting proxyTargetClass=true on @EnableAsync and/or @EnableCaching.";

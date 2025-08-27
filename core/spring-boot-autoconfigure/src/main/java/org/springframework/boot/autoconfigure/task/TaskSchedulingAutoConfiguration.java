@@ -43,6 +43,30 @@ import org.springframework.scheduling.config.TaskManagementConfigUtils;
 		TaskSchedulingConfigurations.TaskSchedulerConfiguration.class })
 public final class TaskSchedulingAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TaskSchedulingAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: LazyInitializationExcludeFilter, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * EnableConfigurationProperties, Bean, Import
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TaskSchedulingAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * LazyInitializationExcludeFilter, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionalOnBean, ConditionalOnClass, EnableConfigurationProperties, Bean, Import
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnBean(name = TaskManagementConfigUtils.SCHEDULED_ANNOTATION_PROCESSOR_BEAN_NAME)
 	static LazyInitializationExcludeFilter scheduledBeanLazyInitializationExcludeFilter() {

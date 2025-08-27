@@ -47,6 +47,29 @@ import org.springframework.web.servlet.mvc.ParameterizableViewController;
  */
 final class WelcomePageHandlerMapping extends AbstractUrlHandlerMapping {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WelcomePageHandlerMapping
+	 *
+	 * - 继承: AbstractUrlHandlerMapping
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: TemplateAvailabilityProviders, ApplicationContext, Resource, LogMessage,
+	 * HttpHeaders, InvalidMediaTypeException, MediaType, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WelcomePageHandlerMapping - 继承: AbstractUrlHandlerMapping - 实现/混入: 无
+	 * - 关联类型: TemplateAvailabilityProviders, ApplicationContext, Resource, LogMessage,
+	 * HttpHeaders, InvalidMediaTypeException, MediaType, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(WelcomePageHandlerMapping.class);
 
 	private static final List<MediaType> MEDIA_TYPES_ALL = Collections.singletonList(MediaType.ALL);

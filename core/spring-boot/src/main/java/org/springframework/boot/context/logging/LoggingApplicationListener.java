@@ -95,6 +95,31 @@ import org.springframework.util.StringUtils;
  */
 public class LoggingApplicationListener implements GenericApplicationListener {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LoggingApplicationListener
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: GenericApplicationListener
+	 *
+	 * - 关联类型: ConfigurableListableBeanFactory, SpringApplication,
+	 * ApplicationEnvironmentPreparedEvent, ApplicationFailedEvent,
+	 * ApplicationPreparedEvent, ApplicationStartingEvent, Bindable, Binder
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LoggingApplicationListener - 继承: 无 - 实现/混入:
+	 * GenericApplicationListener - 关联类型: ConfigurableListableBeanFactory,
+	 * SpringApplication, ApplicationEnvironmentPreparedEvent, ApplicationFailedEvent,
+	 * ApplicationPreparedEvent, ApplicationStartingEvent, Bindable, Binder - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final ConfigurationPropertyName LOGGING_LEVEL = ConfigurationPropertyName.of("logging.level");
 
 	private static final ConfigurationPropertyName LOGGING_GROUP = ConfigurationPropertyName.of("logging.group");

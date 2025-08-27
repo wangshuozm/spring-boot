@@ -25,6 +25,26 @@ package org.springframework.boot.devtools.filewatch;
 @FunctionalInterface
 public interface FileSystemWatcherFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FileSystemWatcherFactory
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FileSystemWatcherFactory - 继承: 无 - 实现/混入: 无 - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@link FileSystemWatcher}.
 	 * @return a new {@link FileSystemWatcher}

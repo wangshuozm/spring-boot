@@ -27,6 +27,26 @@ import static org.assertj.core.api.Assertions.assertThat;
 @SpringBootTest(args = "--app.test=one")
 class MyApplicationArgumentTests {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyApplicationArgumentTests
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Autowired, ApplicationArguments, SpringBootTest
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyApplicationArgumentTests - 继承: 无 - 实现/混入: 无 - 关联类型: Autowired,
+	 * ApplicationArguments, SpringBootTest - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Test
 	void applicationArgumentsPopulated(@Autowired ApplicationArguments args) {
 		assertThat(args.getOptionNames()).containsOnly("app.test");

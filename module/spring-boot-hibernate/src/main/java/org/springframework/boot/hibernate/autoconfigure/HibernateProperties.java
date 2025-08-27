@@ -46,6 +46,28 @@ import org.springframework.util.StringUtils;
 @ConfigurationProperties("spring.jpa.hibernate")
 public class HibernateProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HibernateProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, SpringImplicitNamingStrategy, JpaProperties,
+	 * Assert, ClassUtils, ObjectUtils, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HibernateProperties - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurationProperties, SpringImplicitNamingStrategy, JpaProperties, Assert,
+	 * ClassUtils, ObjectUtils, StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String DISABLED_SCANNER_CLASS = "org.hibernate.boot.archive.scan.internal.DisabledScanner";
 
 	private final Naming naming = new Naming();

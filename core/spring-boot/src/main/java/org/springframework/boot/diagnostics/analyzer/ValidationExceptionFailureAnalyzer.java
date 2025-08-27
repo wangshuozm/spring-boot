@@ -32,6 +32,27 @@ import org.springframework.boot.diagnostics.FailureAnalyzer;
  */
 class ValidationExceptionFailureAnalyzer extends AbstractFailureAnalyzer<ValidationException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ValidationExceptionFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<ValidationException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractFailureAnalyzer, FailureAnalysis, FailureAnalyzer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ValidationExceptionFailureAnalyzer - 继承: AbstractFailureAnalyzer<
+	 * ValidationException> - 实现/混入: 无 - 关联类型: AbstractFailureAnalyzer, FailureAnalysis,
+	 * FailureAnalyzer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String JAVAX_MISSING_IMPLEMENTATION_MESSAGE = "Unable to create a "
 			+ "Configuration, because no Bean Validation provider could be found";
 

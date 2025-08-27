@@ -35,6 +35,29 @@ import org.springframework.core.io.Resource;
  */
 public class StandardConfigDataLoader implements ConfigDataLoader<StandardConfigDataResource> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StandardConfigDataLoader
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ConfigDataLoader<StandardConfigDataResource>
+	 *
+	 * - 关联类型: Option, PropertySourceOptions, Origin, OriginTrackedResource,
+	 * PropertySource, Resource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StandardConfigDataLoader - 继承: 无 - 实现/混入: ConfigDataLoader<
+	 * StandardConfigDataResource> - 关联类型: Option, PropertySourceOptions, Origin,
+	 * OriginTrackedResource, PropertySource, Resource - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	private static final PropertySourceOptions PROFILE_SPECIFIC = PropertySourceOptions.always(Option.PROFILE_SPECIFIC);
 
 	private static final PropertySourceOptions NON_PROFILE_SPECIFIC = PropertySourceOptions.ALWAYS_NONE;

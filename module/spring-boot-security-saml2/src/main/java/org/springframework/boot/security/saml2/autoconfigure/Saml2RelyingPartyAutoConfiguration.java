@@ -41,4 +41,29 @@ import org.springframework.security.saml2.provider.service.registration.RelyingP
 @EnableConfigurationProperties(Saml2RelyingPartyProperties.class)
 public final class Saml2RelyingPartyAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Saml2RelyingPartyAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AutoConfiguration, EnableAutoConfiguration, ConditionalOnClass,
+	 * ConditionalOnWebApplication, Type, EnableConfigurationProperties,
+	 * ManagementWebSecurityAutoConfiguration, SecurityAutoConfiguration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Saml2RelyingPartyAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * AutoConfiguration, EnableAutoConfiguration, ConditionalOnClass,
+	 * ConditionalOnWebApplication, Type, EnableConfigurationProperties,
+	 * ManagementWebSecurityAutoConfiguration, SecurityAutoConfiguration - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 }

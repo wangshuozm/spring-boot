@@ -24,6 +24,26 @@ import org.springframework.scheduling.quartz.QuartzJobBean;
 
 public class SampleJob extends QuartzJobBean {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SampleJob
+	 *
+	 * - 继承: QuartzJobBean
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: QuartzJobBean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SampleJob - 继承: QuartzJobBean - 实现/混入: 无 - 关联类型: QuartzJobBean - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private @Nullable String name;
 
 	// Invoked if a Job data map entry with that name

@@ -19,7 +19,14 @@ package org.springframework.boot.docs.appendix.configurationmetadata.annotationp
 import org.springframework.boot.context.properties.ConfigurationPropertiesScan
 
 @ConfigurationPropertiesScan
-class Host {
+class Host {    /* 中文注释-类关系
+  - 类名: Host
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: ConfigurationPropertiesScan
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	/**
 	 * IP address to listen to.

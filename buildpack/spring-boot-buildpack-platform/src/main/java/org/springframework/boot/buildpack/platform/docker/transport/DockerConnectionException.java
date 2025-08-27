@@ -29,6 +29,26 @@ import org.springframework.util.StringUtils;
  */
 public class DockerConnectionException extends RuntimeException {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DockerConnectionException
+	 *
+	 * - 继承: RuntimeException
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Assert, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DockerConnectionException - 继承: RuntimeException - 实现/混入: 无 - 关联类型:
+	 * Assert, StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String JNA_EXCEPTION_CLASS_NAME = "com.sun.jna.LastErrorException";
 
 	public DockerConnectionException(String host, Exception cause) {

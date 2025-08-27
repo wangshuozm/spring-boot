@@ -20,7 +20,14 @@ import jakarta.jms.Message
 import jakarta.jms.Session
 import org.springframework.jms.support.converter.MessageConverter
 
-internal class MyMessageConverter : MessageConverter {
+internal class MyMessageConverter : MessageConverter {    /* 中文注释-类关系
+  - 类名: MyMessageConverter
+  - 继承: MessageConverter
+  - 实现/混入: 无
+  - 关联类型: MessageConverter
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun toMessage(`object`: Any, session: Session): Message {
 		return session.createObjectMessage()

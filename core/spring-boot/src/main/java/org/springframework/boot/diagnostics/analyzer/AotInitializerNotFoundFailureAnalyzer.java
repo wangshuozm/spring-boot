@@ -28,6 +28,28 @@ import org.springframework.boot.diagnostics.FailureAnalysis;
  */
 class AotInitializerNotFoundFailureAnalyzer extends AbstractFailureAnalyzer<AotInitializerNotFoundException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AotInitializerNotFoundFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<AotInitializerNotFoundException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AotInitializerNotFoundException, AbstractFailureAnalyzer, FailureAnalysis
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AotInitializerNotFoundFailureAnalyzer - 继承: AbstractFailureAnalyzer
+	 * < AotInitializerNotFoundException> - 实现/混入: 无 - 关联类型:
+	 * AotInitializerNotFoundException, AbstractFailureAnalyzer, FailureAnalysis - 说明:
+	 * 该类通过继承/实现与相关类型建立关系， 且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected FailureAnalysis analyze(Throwable rootFailure, AotInitializerNotFoundException cause) {
 		return new FailureAnalysis(cause.getMessage(), "Consider the following:\n"

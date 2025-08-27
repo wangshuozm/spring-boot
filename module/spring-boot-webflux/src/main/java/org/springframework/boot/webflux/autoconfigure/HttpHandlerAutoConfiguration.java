@@ -52,6 +52,30 @@ import org.springframework.web.server.adapter.WebHttpHandlerBuilder;
 @AutoConfigureOrder(Ordered.HIGHEST_PRECEDENCE + 10)
 public final class HttpHandlerAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HttpHandlerAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider, AutoConfiguration, AutoConfigureOrder,
+	 * EnableAutoConfiguration, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnWebApplication, Type
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HttpHandlerAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ObjectProvider, AutoConfiguration, AutoConfigureOrder, EnableAutoConfiguration,
+	 * ConditionalOnClass, ConditionalOnMissingBean, ConditionalOnWebApplication, Type -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Configuration(proxyBeanMethods = false)
 	static class AnnotationConfig {
 

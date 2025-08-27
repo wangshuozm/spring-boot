@@ -27,6 +27,28 @@ import org.springframework.boot.test.autoconfigure.filter.StandardAnnotationCust
  */
 public final class JdbcTypeExcludeFilter extends StandardAnnotationCustomizableTypeExcludeFilter<JdbcTest> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JdbcTypeExcludeFilter
+	 *
+	 * - 继承: StandardAnnotationCustomizableTypeExcludeFilter<JdbcTest>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: TypeExcludeFilter, StandardAnnotationCustomizableTypeExcludeFilter
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JdbcTypeExcludeFilter - 继承:
+	 * StandardAnnotationCustomizableTypeExcludeFilter <JdbcTest> - 实现/混入: 无 - 关联类型:
+	 * TypeExcludeFilter, StandardAnnotationCustomizableTypeExcludeFilter - 说明:
+	 * 该类通过继承/实现与相关类型建立关系， 且在成员/方法中组合使用导入类型。
+	 */
+
 	JdbcTypeExcludeFilter(Class<?> testClass) {
 		super(testClass);
 	}

@@ -39,6 +39,30 @@ import org.springframework.web.context.support.StandardServletEnvironment;
  */
 final class EnvironmentConverter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: EnvironmentConverter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurableEnvironment, Environment, MutablePropertySources,
+	 * PropertySource, StandardEnvironment, ClassUtils, ReflectionUtils,
+	 * StandardServletEnvironment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: EnvironmentConverter - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurableEnvironment, Environment, MutablePropertySources, PropertySource,
+	 * StandardEnvironment, ClassUtils, ReflectionUtils, StandardServletEnvironment - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String CONFIGURABLE_WEB_ENVIRONMENT_CLASS = "org.springframework.web.context.ConfigurableWebEnvironment";
 
 	private static final Set<String> SERVLET_ENVIRONMENT_SOURCE_NAMES;

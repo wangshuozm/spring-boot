@@ -34,6 +34,28 @@ import org.springframework.boot.micrometer.metrics.autoconfigure.export.properti
 @ConfigurationProperties("management.influx.metrics.export")
 public class InfluxProperties extends StepRegistryProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: InfluxProperties
+	 *
+	 * - 继承: StepRegistryProperties
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: InfluxApiVersion, InfluxConsistency, ConfigurationProperties,
+	 * StepRegistryProperties
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: InfluxProperties - 继承: StepRegistryProperties - 实现/混入: 无 - 关联类型:
+	 * InfluxApiVersion, InfluxConsistency, ConfigurationProperties,
+	 * StepRegistryProperties - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Database to send metrics to. InfluxDB v1 only.
 	 */

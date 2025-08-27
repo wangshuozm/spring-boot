@@ -36,6 +36,27 @@ import org.springframework.core.env.StandardEnvironment;
  */
 public class UnboundElementsSourceFilter implements Function<ConfigurationPropertySource, Boolean> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: UnboundElementsSourceFilter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Function<ConfigurationPropertySource, Boolean>
+	 *
+	 * - 关联类型: PropertySource, StandardEnvironment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: UnboundElementsSourceFilter - 继承: 无 - 实现/混入: Function<
+	 * ConfigurationPropertySource, Boolean> - 关联类型: PropertySource, StandardEnvironment -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final Set<String> BENIGN_PROPERTY_SOURCE_NAMES = Collections
 		.unmodifiableSet(new HashSet<>(Arrays.asList(StandardEnvironment.SYSTEM_ENVIRONMENT_PROPERTY_SOURCE_NAME,
 				StandardEnvironment.SYSTEM_PROPERTIES_PROPERTY_SOURCE_NAME)));

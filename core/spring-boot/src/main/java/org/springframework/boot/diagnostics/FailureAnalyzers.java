@@ -46,6 +46,29 @@ import org.springframework.core.log.LogMessage;
  */
 final class FailureAnalyzers implements SpringBootExceptionReporter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FailureAnalyzers
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: SpringBootExceptionReporter
+	 *
+	 * - 关联类型: BeanFactory, SpringBootExceptionReporter, ConfigurableApplicationContext,
+	 * Environment, SpringFactoriesLoader, ArgumentResolver, FailureHandler, LogMessage
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FailureAnalyzers - 继承: 无 - 实现/混入: SpringBootExceptionReporter -
+	 * 关联类型: BeanFactory, SpringBootExceptionReporter, ConfigurableApplicationContext,
+	 * Environment, SpringFactoriesLoader, ArgumentResolver, FailureHandler, LogMessage -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(FailureAnalyzers.class);
 
 	private final SpringFactoriesLoader springFactoriesLoader;

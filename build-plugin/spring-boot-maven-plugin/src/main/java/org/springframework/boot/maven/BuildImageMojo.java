@@ -64,6 +64,28 @@ import org.springframework.util.StringUtils;
  */
 public abstract class BuildImageMojo extends AbstractPackagerMojo {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BuildImageMojo
+	 *
+	 * - 继承: AbstractPackagerMojo
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractBuildLog, BuildLog, BuildRequest, Builder,
+	 * BuilderDockerConfiguration, Creator, PullPolicy, TotalProgressEvent
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BuildImageMojo - 继承: AbstractPackagerMojo - 实现/混入: 无 - 关联类型:
+	 * AbstractBuildLog, BuildLog, BuildRequest, Builder, BuilderDockerConfiguration,
+	 * Creator, PullPolicy, TotalProgressEvent - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	static {
 		System.setProperty("org.slf4j.simpleLogger.log.org.apache.http.wire", "ERROR");
 	}

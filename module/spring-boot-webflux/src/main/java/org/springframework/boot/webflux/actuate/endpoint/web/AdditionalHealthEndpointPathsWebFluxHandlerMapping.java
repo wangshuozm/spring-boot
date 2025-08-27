@@ -44,6 +44,31 @@ import org.springframework.web.reactive.result.method.RequestMappingInfo;
  */
 public class AdditionalHealthEndpointPathsWebFluxHandlerMapping extends AbstractWebFluxEndpointHandlerMapping {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AdditionalHealthEndpointPathsWebFluxHandlerMapping
+	 *
+	 * - 继承: AbstractWebFluxEndpointHandlerMapping
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Mono, EndpointMapping, EndpointMediaTypes, ExposableWebEndpoint,
+	 * WebOperation, WebOperationRequestPredicate, AdditionalHealthEndpointPath,
+	 * HealthEndpointGroup
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AdditionalHealthEndpointPathsWebFluxHandlerMapping - 继承:
+	 * AbstractWebFluxEndpointHandlerMapping - 实现/混入: 无 - 关联类型: Mono, EndpointMapping,
+	 * EndpointMediaTypes, ExposableWebEndpoint, WebOperation,
+	 * WebOperationRequestPredicate, AdditionalHealthEndpointPath, HealthEndpointGroup -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final EndpointMapping endpointMapping;
 
 	private final @Nullable ExposableWebEndpoint healthEndpoint;

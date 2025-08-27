@@ -76,6 +76,28 @@ import org.springframework.boot.loader.util.SystemPropertyUtils;
  */
 public class PropertiesLauncher extends Launcher {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PropertiesLauncher
+	 *
+	 * - 继承: Launcher
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Archive, Entry, EntryFilter, ExplodedArchive, JarFileArchive,
+	 * SystemPropertyUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PropertiesLauncher - 继承: Launcher - 实现/混入: 无 - 关联类型: Archive, Entry,
+	 * EntryFilter, ExplodedArchive, JarFileArchive, SystemPropertyUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Class<?>[] PARENT_ONLY_PARAMS = new Class<?>[] { ClassLoader.class };
 
 	private static final Class<?>[] URLS_AND_PARENT_PARAMS = new Class<?>[] { URL[].class, ClassLoader.class };

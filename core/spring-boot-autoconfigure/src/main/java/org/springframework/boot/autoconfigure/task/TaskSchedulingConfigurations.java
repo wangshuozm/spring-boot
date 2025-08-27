@@ -47,6 +47,32 @@ import org.springframework.scheduling.config.TaskManagementConfigUtils;
  */
 class TaskSchedulingConfigurations {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TaskSchedulingConfigurations
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider, ConditionalOnBean, ConditionalOnMissingBean,
+	 * ConditionalOnThreading, SimpleAsyncTaskSchedulerBuilder,
+	 * SimpleAsyncTaskSchedulerCustomizer, ThreadPoolTaskSchedulerBuilder,
+	 * ThreadPoolTaskSchedulerCustomizer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TaskSchedulingConfigurations - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ObjectProvider, ConditionalOnBean, ConditionalOnMissingBean,
+	 * ConditionalOnThreading, SimpleAsyncTaskSchedulerBuilder,
+	 * SimpleAsyncTaskSchedulerCustomizer, ThreadPoolTaskSchedulerBuilder,
+	 * ThreadPoolTaskSchedulerCustomizer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static @Nullable TaskDecorator getTaskDecorator(ObjectProvider<TaskDecorator> taskDecorator) {
 		List<TaskDecorator> taskDecorators = taskDecorator.orderedStream().toList();
 		if (taskDecorators.size() == 1) {

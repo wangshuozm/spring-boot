@@ -22,7 +22,14 @@ import org.springframework.stereotype.Component
 import java.time.Duration
 
 @Component
-class MyNettyWebServerFactoryCustomizer : WebServerFactoryCustomizer<NettyReactiveWebServerFactory> {
+class MyNettyWebServerFactoryCustomizer : WebServerFactoryCustomizer<NettyReactiveWebServerFactory> {    /* 中文注释-类关系
+  - 类名: MyNettyWebServerFactoryCustomizer
+  - 继承: WebServerFactoryCustomizer<NettyReactiveWebServerFactory>
+  - 实现/混入: 无
+  - 关联类型: WebServerFactoryCustomizer, NettyReactiveWebServerFactory, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun customize(factory: NettyReactiveWebServerFactory) {
 		factory.addServerCustomizers({ server -> server.idleTimeout(Duration.ofSeconds(20)) })

@@ -69,6 +69,28 @@ import org.springframework.util.ReflectionUtils;
  */
 public abstract class AbstractJsonMarshalTester<T> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractJsonMarshalTester
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectFactory, ResolvableType, ByteArrayResource, ClassPathResource,
+	 * FileSystemResource, InputStreamResource, Resource, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractJsonMarshalTester - 继承: 无 - 实现/混入: 无 - 关联类型: ObjectFactory,
+	 * ResolvableType, ByteArrayResource, ClassPathResource, FileSystemResource,
+	 * InputStreamResource, Resource, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private @Nullable Class<?> resourceLoadClass;
 
 	private @Nullable ResolvableType type;

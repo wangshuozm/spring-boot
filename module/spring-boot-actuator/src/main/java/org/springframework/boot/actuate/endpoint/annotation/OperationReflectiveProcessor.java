@@ -36,6 +36,29 @@ import org.springframework.core.io.Resource;
  */
 class OperationReflectiveProcessor extends SimpleReflectiveProcessor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OperationReflectiveProcessor
+	 *
+	 * - 继承: SimpleReflectiveProcessor
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BindingReflectionHintsRegistrar, ReflectionHints, ReflectiveProcessor,
+	 * SimpleReflectiveProcessor, WebEndpointResponse, ResolvableType, Resource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OperationReflectiveProcessor - 继承: SimpleReflectiveProcessor -
+	 * 实现/混入: 无 - 关联类型: BindingReflectionHintsRegistrar, ReflectionHints,
+	 * ReflectiveProcessor, SimpleReflectiveProcessor, WebEndpointResponse,
+	 * ResolvableType, Resource - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final BindingReflectionHintsRegistrar bindingRegistrar = new BindingReflectionHintsRegistrar();
 
 	@Override

@@ -36,6 +36,30 @@ import org.springframework.boot.actuate.endpoint.web.WebServerNamespace;
  */
 class DiscoveredWebEndpoint extends AbstractDiscoveredEndpoint<WebOperation> implements ExposableWebEndpoint {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DiscoveredWebEndpoint
+	 *
+	 * - 继承: AbstractDiscoveredEndpoint<WebOperation>
+	 *
+	 * - 实现/混入: ExposableWebEndpoint
+	 *
+	 * - 关联类型: Access, EndpointId, AbstractDiscoveredEndpoint, EndpointDiscoverer,
+	 * AdditionalPathsMapper, ExposableWebEndpoint, WebOperation, WebServerNamespace
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DiscoveredWebEndpoint - 继承: AbstractDiscoveredEndpoint<WebOperation>
+	 * - 实现/混入: ExposableWebEndpoint - 关联类型: Access, EndpointId,
+	 * AbstractDiscoveredEndpoint, EndpointDiscoverer, AdditionalPathsMapper,
+	 * ExposableWebEndpoint, WebOperation, WebServerNamespace - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final String rootPath;
 
 	private Collection<AdditionalPathsMapper> additionalPathsMappers;

@@ -36,6 +36,30 @@ import org.springframework.util.StringUtils;
 class JettyAccessLogCustomizer extends AccessLogCustomizer<ConfigurableJettyWebServerFactory>
 		implements WebServerFactoryCustomizer<ConfigurableJettyWebServerFactory> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JettyAccessLogCustomizer
+	 *
+	 * - 继承: AccessLogCustomizer<ConfigurableJettyWebServerFactory>
+	 *
+	 * - 实现/混入: WebServerFactoryCustomizer<ConfigurableJettyWebServerFactory>
+	 *
+	 * - 关联类型: AccessLogCustomizer, ConfigurableJettyWebServerFactory,
+	 * WebServerFactoryCustomizer, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JettyAccessLogCustomizer - 继承: AccessLogCustomizer <
+	 * ConfigurableJettyWebServerFactory> - 实现/混入: WebServerFactoryCustomizer <
+	 * ConfigurableJettyWebServerFactory> - 关联类型: AccessLogCustomizer,
+	 * ConfigurableJettyWebServerFactory, WebServerFactoryCustomizer, StringUtils - 说明:
+	 * 该类通过继承/ 实现与相关类型建立关系， 且在成员/ 方法中组合使用导入类型。
+	 */
+
 	JettyAccessLogCustomizer(JettyManagementServerProperties properties) {
 		super(properties.getAccesslog().getPrefix());
 	}

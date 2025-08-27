@@ -91,6 +91,28 @@ import org.springframework.util.StringUtils;
  */
 public final class DataSourceBuilder<T extends DataSource> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DataSourceBuilder
+	 *
+	 * - 继承: DataSource>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeanUtils, ResolvableType, SimpleDriverDataSource, Contract, Assert,
+	 * ClassUtils, ReflectionUtils, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DataSourceBuilder - 继承: DataSource> - 实现/混入: 无 - 关联类型: BeanUtils,
+	 * ResolvableType, SimpleDriverDataSource, Contract, Assert, ClassUtils,
+	 * ReflectionUtils, StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员 /方法中组合使用导入类型。
+	 */
+
 	private final @Nullable ClassLoader classLoader;
 
 	private final Map<DataSourceProperty, @Nullable String> values = new HashMap<>();
@@ -271,6 +293,28 @@ public final class DataSourceBuilder<T extends DataSource> {
 	 */
 	private enum DataSourceProperty {
 
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: DataSourceProperty
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: BeanUtils, ResolvableType, SimpleDriverDataSource, Contract, Assert,
+		 * ClassUtils, ReflectionUtils, StringUtils
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: DataSourceProperty - 继承: 无 - 实现/混入: 无 - 关联类型: BeanUtils,
+		 * ResolvableType, SimpleDriverDataSource, Contract, Assert, ClassUtils,
+		 * ReflectionUtils, StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
+
 		URL(false, "url", "URL"),
 
 		DRIVER_CLASS_NAME(true, "driverClassName"),
@@ -319,6 +363,29 @@ public final class DataSourceBuilder<T extends DataSource> {
 	}
 
 	private interface DataSourceProperties<T extends DataSource> {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: DataSourceProperties
+		 *
+		 * - 继承: DataSource>
+		 *
+		 * - 实现/混入: 无
+		 *
+		 * - 关联类型: BeanUtils, ResolvableType, SimpleDriverDataSource, Contract, Assert,
+		 * ClassUtils, ReflectionUtils, StringUtils
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: DataSourceProperties - 继承: DataSource> - 实现/混入: 无 - 关联类型:
+		 * BeanUtils, ResolvableType, SimpleDriverDataSource, Contract, Assert,
+		 * ClassUtils, ReflectionUtils, StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，
+		 * 且在成员/方法中组合使用导入类型。
+		 */
 
 		Class<? extends T> getDataSourceInstanceType();
 
@@ -616,6 +683,40 @@ public final class DataSourceBuilder<T extends DataSource> {
 
 	@FunctionalInterface
 	private interface Setter<T, V> {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 *
+		 *
+		 * - 类名: Setter
+		 *
+		 *
+		 *
+		 * - 继承: 无
+		 *
+		 *
+		 *
+		 * - 实现/混入: 无
+		 *
+		 *
+		 *
+		 * - 关联类型: BeanUtils, ResolvableType, SimpleDriverDataSource, Contract, Assert,
+		 * ClassUtils, ReflectionUtils, StringUtils
+		 *
+		 *
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 *
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: Setter - 继承: 无 - 实现/混入: 无 - 关联类型: BeanUtils, ResolvableType,
+		 * SimpleDriverDataSource, Contract, Assert, ClassUtils, ReflectionUtils,
+		 * StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		void set(T instance, V value) throws SQLException;
 

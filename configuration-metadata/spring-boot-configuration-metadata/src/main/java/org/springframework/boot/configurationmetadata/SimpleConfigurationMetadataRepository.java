@@ -31,6 +31,27 @@ import java.util.Map;
 @SuppressWarnings("serial")
 public class SimpleConfigurationMetadataRepository implements ConfigurationMetadataRepository, Serializable {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SimpleConfigurationMetadataRepository
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ConfigurationMetadataRepository, Serializable
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SimpleConfigurationMetadataRepository - 继承: 无 - 实现/混入:
+	 * ConfigurationMetadataRepository, Serializable - 关联类型: 无 - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Map<String, ConfigurationMetadataGroup> allGroups = new HashMap<>();
 
 	@Override

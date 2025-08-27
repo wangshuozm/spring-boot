@@ -32,6 +32,27 @@ import org.springframework.restdocs.restassured.RestAssuredRestDocumentationConf
 @FunctionalInterface
 public interface RestDocsRestAssuredConfigurationCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RestDocsRestAssuredConfigurationCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RestAssuredRestDocumentationConfigurer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RestDocsRestAssuredConfigurationCustomizer - 继承: 无 - 实现/混入: 无 -
+	 * 关联类型: RestAssuredRestDocumentationConfigurer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员
+	 * /方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Customize the given {@code configurer}.
 	 * @param configurer the configurer

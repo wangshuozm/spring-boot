@@ -58,6 +58,33 @@ import org.springframework.core.type.classreading.MetadataReaderFactory;
 class SharedMetadataReaderFactoryContextInitializer implements
 		ApplicationContextInitializer<ConfigurableApplicationContext>, Ordered, BeanRegistrationExcludeFilter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SharedMetadataReaderFactoryContextInitializer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationContextInitializer<ConfigurableApplicationContext>, Ordered,
+	 * BeanRegistrationExcludeFilter
+	 *
+	 * - 关联类型: AotDetector, BeansException, MutablePropertyValues, FactoryBean,
+	 * NoSuchBeanDefinitionException, BeanRegistrationExcludeFilter, BeanDefinition,
+	 * BeanFactoryPostProcessor
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SharedMetadataReaderFactoryContextInitializer - 继承: 无 - 实现/混入:
+	 * ApplicationContextInitializer< ConfigurableApplicationContext>, Ordered,
+	 * BeanRegistrationExcludeFilter - 关联类型: AotDetector, BeansException,
+	 * MutablePropertyValues, FactoryBean, NoSuchBeanDefinitionException,
+	 * BeanRegistrationExcludeFilter, BeanDefinition, BeanFactoryPostProcessor - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	public static final String BEAN_NAME = "org.springframework.boot.autoconfigure."
 			+ "internalCachingMetadataReaderFactory";
 

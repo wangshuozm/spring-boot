@@ -60,6 +60,29 @@ import org.springframework.util.StringUtils;
 public class StandardConfigDataLocationResolver
 		implements ConfigDataLocationResolver<StandardConfigDataResource>, Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StandardConfigDataLocationResolver
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ConfigDataLocationResolver<StandardConfigDataResource>, Ordered
+	 *
+	 * - 关联类型: ResourceType, Binder, PropertySourceLoader, DeferredLogFactory, Ordered,
+	 * Environment, ClassPathResource, Resource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StandardConfigDataLocationResolver - 继承: 无 - 实现/混入:
+	 * ConfigDataLocationResolver<StandardConfigDataResource>, Ordered - 关联类型:
+	 * ResourceType, Binder, PropertySourceLoader, DeferredLogFactory, Ordered,
+	 * Environment, ClassPathResource, Resource - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String PREFIX = "resource:";
 
 	static final String CONFIG_NAME_PROPERTY = "spring.config.name";

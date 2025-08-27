@@ -51,6 +51,26 @@ import org.springframework.boot.loader.tools.LoaderImplementation;
 @DisableCachingByDefault(because = "Not worth caching")
 public abstract class BootWar extends War implements BootArchive {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BootWar
+	 *
+	 * - 继承: War
+	 *
+	 * - 实现/混入: BootArchive
+	 *
+	 * - 关联类型: LoaderImplementation
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BootWar - 继承: War - 实现/混入: BootArchive - 关联类型: LoaderImplementation
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String LAUNCHER = "org.springframework.boot.loader.launch.WarLauncher";
 
 	private static final String CLASSES_DIRECTORY = "WEB-INF/classes/";

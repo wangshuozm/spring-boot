@@ -28,6 +28,27 @@ import org.springframework.web.util.pattern.PatternParseException;
  */
 class PatternParseFailureAnalyzer extends AbstractFailureAnalyzer<PatternParseException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PatternParseFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<PatternParseException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractFailureAnalyzer, FailureAnalysis, PatternParseException
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PatternParseFailureAnalyzer - 继承: AbstractFailureAnalyzer<
+	 * PatternParseException> - 实现/混入: 无 - 关联类型: AbstractFailureAnalyzer, FailureAnalysis,
+	 * PatternParseException - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected FailureAnalysis analyze(Throwable rootFailure, PatternParseException cause) {
 		return new FailureAnalysis("Invalid mapping pattern detected:\n" + cause.toDetailedString(),

@@ -28,6 +28,26 @@ import org.springframework.context.ApplicationEvent;
 @SuppressWarnings("serial")
 public class JobExecutionEvent extends ApplicationEvent {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JobExecutionEvent
+	 *
+	 * - 继承: ApplicationEvent
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JobExecution, ApplicationEvent
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JobExecutionEvent - 继承: ApplicationEvent - 实现/混入: 无 - 关联类型:
+	 * JobExecution, ApplicationEvent - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final JobExecution execution;
 
 	/**

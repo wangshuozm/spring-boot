@@ -69,6 +69,28 @@ import org.springframework.util.Assert;
 @Endpoint(id = "quartz")
 public class QuartzEndpoint {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: QuartzEndpoint
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: OperationResponseBody, SanitizableData, Sanitizer, SanitizingFunction,
+	 * Endpoint, ReadOperation, Contract, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: QuartzEndpoint - 继承: 无 - 实现/混入: 无 - 关联类型: OperationResponseBody,
+	 * SanitizableData, Sanitizer, SanitizingFunction, Endpoint, ReadOperation, Contract,
+	 * Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Comparator<Trigger> TRIGGER_COMPARATOR = Comparator
 		.comparing(Trigger::getNextFireTime, Comparator.nullsLast(Comparator.naturalOrder()))
 		.thenComparing(Comparator.comparingInt(Trigger::getPriority).reversed());

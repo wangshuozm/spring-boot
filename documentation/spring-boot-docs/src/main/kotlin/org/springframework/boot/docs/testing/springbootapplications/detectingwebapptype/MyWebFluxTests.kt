@@ -19,7 +19,14 @@ package org.springframework.boot.docs.testing.springbootapplications.detectingwe
 import org.springframework.boot.test.context.SpringBootTest
 
 @SpringBootTest(properties = ["spring.main.web-application-type=reactive"])
-class MyWebFluxTests {
+class MyWebFluxTests {    /* 中文注释-类关系
+  - 类名: MyWebFluxTests
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: SpringBootTest
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	// ...
 

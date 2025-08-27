@@ -48,6 +48,26 @@ import org.springframework.util.StringUtils;
  */
 class IndexedJarStructure implements JarStructure {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: IndexedJarStructure
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: JarStructure
+	 *
+	 * - 关联类型: Type, Assert, StreamUtils, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: IndexedJarStructure - 继承: 无 - 实现/混入: JarStructure - 关联类型: Type,
+	 * Assert, StreamUtils, StringUtils - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final List<String> MANIFEST_DENY_LIST = List.of("Start-Class", "Spring-Boot-Classes",
 			"Spring-Boot-Lib", "Spring-Boot-Classpath-Index", "Spring-Boot-Layers-Index");
 

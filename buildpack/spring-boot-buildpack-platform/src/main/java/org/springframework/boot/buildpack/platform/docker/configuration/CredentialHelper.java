@@ -38,6 +38,26 @@ import org.springframework.boot.buildpack.platform.json.SharedObjectMapper;
  */
 class CredentialHelper {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CredentialHelper
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: SharedObjectMapper
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CredentialHelper - 继承: 无 - 实现/混入: 无 - 关联类型: SharedObjectMapper - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String USR_LOCAL_BIN = "/usr/local/bin/";
 
 	private static final Set<String> CREDENTIAL_NOT_FOUND_MESSAGES = Set.of("credentials not found in native keychain",

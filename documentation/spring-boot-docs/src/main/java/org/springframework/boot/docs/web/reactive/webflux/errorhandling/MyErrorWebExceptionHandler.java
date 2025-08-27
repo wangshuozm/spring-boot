@@ -35,6 +35,29 @@ import org.springframework.web.reactive.function.server.ServerResponse.BodyBuild
 @Component
 public class MyErrorWebExceptionHandler extends AbstractErrorWebExceptionHandler {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyErrorWebExceptionHandler
+	 *
+	 * - 继承: AbstractErrorWebExceptionHandler
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Mono, WebProperties, AbstractErrorWebExceptionHandler, ErrorAttributes,
+	 * ApplicationContext, HttpStatus, MediaType, ServerCodecConfigurer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyErrorWebExceptionHandler - 继承: AbstractErrorWebExceptionHandler -
+	 * 实现/混入: 无 - 关联类型: Mono, WebProperties, AbstractErrorWebExceptionHandler,
+	 * ErrorAttributes, ApplicationContext, HttpStatus, MediaType, ServerCodecConfigurer -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	public MyErrorWebExceptionHandler(ErrorAttributes errorAttributes, WebProperties webProperties,
 			ApplicationContext applicationContext, ServerCodecConfigurer serverCodecConfigurer) {
 		super(errorAttributes, webProperties.getResources(), applicationContext);

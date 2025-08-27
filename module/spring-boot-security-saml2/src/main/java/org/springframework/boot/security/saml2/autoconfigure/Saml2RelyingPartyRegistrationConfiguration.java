@@ -66,6 +66,29 @@ import org.springframework.util.StringUtils;
 @ConditionalOnMissingBean(RelyingPartyRegistrationRepository.class)
 class Saml2RelyingPartyRegistrationConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Saml2RelyingPartyRegistrationConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionalOnMissingBean, PropertyMapper, AssertingParty, Verification,
+	 * Decryption, Registration, Signing, PemContent
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Saml2RelyingPartyRegistrationConfiguration - 继承: 无 - 实现/混入: 无 -
+	 * 关联类型: ConditionalOnMissingBean, PropertyMapper, AssertingParty, Verification,
+	 * Decryption, Registration, Signing, PemContent - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	@Bean
 	RelyingPartyRegistrationRepository relyingPartyRegistrationRepository(Saml2RelyingPartyProperties properties) {
 		List<RelyingPartyRegistration> registrations = properties.getRegistration()

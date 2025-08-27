@@ -30,6 +30,26 @@ import org.springframework.data.repository.Repository;
 
 interface HotelRepository extends Repository<Hotel, Long> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HotelRepository
+	 *
+	 * - 继承: Repository<Hotel
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Page, Pageable, Query, Repository
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HotelRepository - 继承: Repository<Hotel - 实现/混入: 无 - 关联类型: Page,
+	 * Pageable, Query, Repository - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	Hotel findByCityAndName(City city, String name);
 
 	@Query("select h.city as city, h.name as name, avg(cast(r.rating as Integer)) as averageRating "

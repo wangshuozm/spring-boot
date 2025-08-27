@@ -21,7 +21,14 @@ import org.springframework.core.env.Environment
 import org.springframework.stereotype.Component
 
 @Component
-class MyBean : EnvironmentAware {
+class MyBean : EnvironmentAware {    /* 中文注释-类关系
+  - 类名: MyBean
+  - 继承: EnvironmentAware
+  - 实现/混入: 无
+  - 关联类型: EnvironmentAware, Environment, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	private var instanceId: String? = null
 

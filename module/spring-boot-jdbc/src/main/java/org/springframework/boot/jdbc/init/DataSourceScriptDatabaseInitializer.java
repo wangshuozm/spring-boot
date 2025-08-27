@@ -38,6 +38,31 @@ import org.springframework.jdbc.datasource.init.ResourceDatabasePopulator;
  */
 public class DataSourceScriptDatabaseInitializer extends AbstractScriptDatabaseInitializer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DataSourceScriptDatabaseInitializer
+	 *
+	 * - 继承: AbstractScriptDatabaseInitializer
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: InitializingBean, EmbeddedDatabaseConnection,
+	 * AbstractScriptDatabaseInitializer, DatabaseInitializationSettings, Resource,
+	 * DatabasePopulatorUtils, ResourceDatabasePopulator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DataSourceScriptDatabaseInitializer - 继承:
+	 * AbstractScriptDatabaseInitializer - 实现/混入: 无 - 关联类型: InitializingBean,
+	 * EmbeddedDatabaseConnection, AbstractScriptDatabaseInitializer,
+	 * DatabaseInitializationSettings, Resource, DatabasePopulatorUtils,
+	 * ResourceDatabasePopulator - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(DataSourceScriptDatabaseInitializer.class);
 
 	private final DataSource dataSource;

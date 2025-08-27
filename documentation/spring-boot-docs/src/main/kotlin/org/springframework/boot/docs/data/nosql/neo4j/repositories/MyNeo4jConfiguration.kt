@@ -23,7 +23,14 @@ import org.springframework.data.neo4j.core.ReactiveDatabaseSelectionProvider
 import org.springframework.data.neo4j.core.transaction.ReactiveNeo4jTransactionManager
 
 @Configuration(proxyBeanMethods = false)
-class MyNeo4jConfiguration {
+class MyNeo4jConfiguration {    /* 中文注释-类关系
+  - 类名: MyNeo4jConfiguration
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: Bean, Configuration, ReactiveDatabaseSelectionProvider, ReactiveNeo4jTransactionManager
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Bean
 	fun reactiveTransactionManager(driver: Driver,

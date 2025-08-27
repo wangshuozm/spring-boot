@@ -50,6 +50,31 @@ import org.springframework.util.Assert;
 @Plugin(name = "StructuredLogLayout", category = Node.CATEGORY, elementType = Layout.ELEMENT_TYPE)
 final class StructuredLogLayout extends AbstractStringLayout {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StructuredLogLayout
+	 *
+	 * - 继承: AbstractStringLayout
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: StackTracePrinter, CommonStructuredLogFormat, ContextPairs,
+	 * StructuredLogFormatter, StructuredLogFormatterFactory, CommonFormatters,
+	 * StructuredLoggingJsonMembersCustomizer, Instantiator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StructuredLogLayout - 继承: AbstractStringLayout - 实现/混入: 无 - 关联类型:
+	 * StackTracePrinter, CommonStructuredLogFormat, ContextPairs, StructuredLogFormatter,
+	 * StructuredLogFormatterFactory, CommonFormatters,
+	 * StructuredLoggingJsonMembersCustomizer, Instantiator - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final StructuredLogFormatter<LogEvent> formatter;
 
 	private StructuredLogLayout(Charset charset, StructuredLogFormatter<LogEvent> formatter) {

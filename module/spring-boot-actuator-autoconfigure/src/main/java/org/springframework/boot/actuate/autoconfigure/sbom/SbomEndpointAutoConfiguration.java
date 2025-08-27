@@ -40,6 +40,31 @@ import org.springframework.core.io.ResourceLoader;
 @EnableConfigurationProperties(SbomProperties.class)
 public final class SbomEndpointAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SbomEndpointAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionalOnAvailableEndpoint, EndpointExposure, SbomEndpoint,
+	 * SbomEndpointWebExtension, SbomProperties, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SbomEndpointAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConditionalOnAvailableEndpoint, EndpointExposure, SbomEndpoint,
+	 * SbomEndpointWebExtension, SbomProperties, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	private final SbomProperties properties;
 
 	SbomEndpointAutoConfiguration(SbomProperties properties) {

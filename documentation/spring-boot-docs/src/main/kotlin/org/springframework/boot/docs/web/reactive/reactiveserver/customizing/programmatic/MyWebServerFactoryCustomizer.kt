@@ -21,7 +21,14 @@ import org.springframework.boot.web.server.reactive.ConfigurableReactiveWebServe
 import org.springframework.stereotype.Component
 
 @Component
-class MyWebServerFactoryCustomizer : WebServerFactoryCustomizer<ConfigurableReactiveWebServerFactory> {
+class MyWebServerFactoryCustomizer : WebServerFactoryCustomizer<ConfigurableReactiveWebServerFactory> {    /* 中文注释-类关系
+  - 类名: MyWebServerFactoryCustomizer
+  - 继承: WebServerFactoryCustomizer<ConfigurableReactiveWebServerFactory>
+  - 实现/混入: 无
+  - 关联类型: WebServerFactoryCustomizer, ConfigurableReactiveWebServerFactory, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun customize(server: ConfigurableReactiveWebServerFactory) {
 		server.setPort(9000)

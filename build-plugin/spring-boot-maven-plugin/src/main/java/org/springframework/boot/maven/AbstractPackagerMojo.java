@@ -61,6 +61,28 @@ import org.springframework.boot.loader.tools.layer.CustomLayers;
  */
 public abstract class AbstractPackagerMojo extends AbstractDependencyFilterMojo {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractPackagerMojo
+	 *
+	 * - 继承: AbstractDependencyFilterMojo
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Layout, LayoutFactory, Expanded, Jar, None, War, Libraries,
+	 * LoaderImplementation
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractPackagerMojo - 继承: AbstractDependencyFilterMojo - 实现/混入: 无 -
+	 * 关联类型: Layout, LayoutFactory, Expanded, Jar, None, War, Libraries,
+	 * LoaderImplementation - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final org.springframework.boot.loader.tools.Layers IMPLICIT_LAYERS = org.springframework.boot.loader.tools.Layers.IMPLICIT;
 
 	/**

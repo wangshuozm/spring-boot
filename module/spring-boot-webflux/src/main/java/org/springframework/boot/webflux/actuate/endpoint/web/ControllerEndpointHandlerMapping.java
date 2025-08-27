@@ -55,6 +55,30 @@ import org.springframework.web.util.pattern.PathPattern;
 @SuppressWarnings("removal")
 public class ControllerEndpointHandlerMapping extends RequestMappingHandlerMapping {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ControllerEndpointHandlerMapping
+	 *
+	 * - 继承: RequestMappingHandlerMapping
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Access, EndpointAccessResolver, EndpointMapping,
+	 * ExposableControllerEndpoint, Assert, CollectionUtils, RequestMethod,
+	 * CorsConfiguration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ControllerEndpointHandlerMapping - 继承: RequestMappingHandlerMapping
+	 * - 实现/混入: 无 - 关联类型: Access, EndpointAccessResolver, EndpointMapping,
+	 * ExposableControllerEndpoint, Assert, CollectionUtils, RequestMethod,
+	 * CorsConfiguration - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Set<RequestMethod> READ_ONLY_ACCESS_REQUEST_METHODS = EnumSet.of(RequestMethod.GET,
 			RequestMethod.HEAD);
 

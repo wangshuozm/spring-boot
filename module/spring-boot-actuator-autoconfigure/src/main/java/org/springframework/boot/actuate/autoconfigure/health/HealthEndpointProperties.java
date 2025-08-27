@@ -37,6 +37,27 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 @ConfigurationProperties("management.endpoint.health")
 public class HealthEndpointProperties extends HealthProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HealthEndpointProperties
+	 *
+	 * - 继承: HealthProperties
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Show, HealthEndpoint, ConfigurationProperties
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HealthEndpointProperties - 继承: HealthProperties - 实现/混入: 无 - 关联类型:
+	 * Show, HealthEndpoint, ConfigurationProperties - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * When to show full health details.
 	 */

@@ -40,6 +40,28 @@ import org.springframework.web.servlet.view.AbstractTemplateViewResolver;
 @ConfigurationProperties("spring.freemarker")
 public class FreeMarkerProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FreeMarkerProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, Ordered, Assert, MimeType,
+	 * AbstractTemplateViewResolver
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FreeMarkerProperties - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurationProperties, Ordered, Assert, MimeType, AbstractTemplateViewResolver -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	public static final String DEFAULT_TEMPLATE_LOADER_PATH = "classpath:/templates/";
 
 	public static final String DEFAULT_PREFIX = "";

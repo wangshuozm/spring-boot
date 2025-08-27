@@ -31,6 +31,26 @@ import org.junit.platform.commons.support.AnnotationSupport;
  */
 class EnabledOnLocaleCondition implements ExecutionCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: EnabledOnLocaleCondition
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ExecutionCondition
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: EnabledOnLocaleCondition - 继承: 无 - 实现/混入: ExecutionCondition - 关联类型:
+	 * 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public ConditionEvaluationResult evaluateExecutionCondition(ExtensionContext context) {
 		return AnnotationSupport.findAnnotation(context.getElement(), EnabledOnLocale.class)

@@ -28,6 +28,26 @@ import java.util.Map;
  */
 class OperationResponseBodyMap<K, V> extends LinkedHashMap<K, V> implements OperationResponseBody {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OperationResponseBodyMap
+	 *
+	 * - 继承: LinkedHashMap<K
+	 *
+	 * - 实现/混入: OperationResponseBody
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OperationResponseBodyMap - 继承: LinkedHashMap<K - 实现/混入:
+	 * OperationResponseBody - 关联类型: 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	OperationResponseBodyMap(Map<? extends K, ? extends V> map) {
 		super(map);
 	}

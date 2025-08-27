@@ -39,6 +39,27 @@ import org.springframework.util.unit.DataSize;
 @ConfigurationProperties("spring.thymeleaf")
 public class ThymeleafProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ThymeleafProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, MediaType, MimeType, DataSize
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ThymeleafProperties - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurationProperties, MediaType, MimeType, DataSize - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Charset DEFAULT_ENCODING = StandardCharsets.UTF_8;
 
 	public static final String DEFAULT_PREFIX = "classpath:/templates/";

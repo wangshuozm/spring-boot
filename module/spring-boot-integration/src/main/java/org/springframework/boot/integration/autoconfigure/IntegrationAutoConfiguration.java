@@ -96,6 +96,30 @@ import org.springframework.util.StringUtils;
 @EnableConfigurationProperties({ IntegrationProperties.class, JmxProperties.class })
 public final class IntegrationAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: IntegrationAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider, AutoConfiguration, AnyNestedCondition, ConditionalOnBean,
+	 * ConditionalOnBooleanProperty, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnProperty
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: IntegrationAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ObjectProvider, AutoConfiguration, AnyNestedCondition, ConditionalOnBean,
+	 * ConditionalOnBooleanProperty, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnProperty - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Bean(name = IntegrationContextUtils.INTEGRATION_GLOBAL_PROPERTIES_BEAN_NAME)
 	@ConditionalOnMissingBean(name = IntegrationContextUtils.INTEGRATION_GLOBAL_PROPERTIES_BEAN_NAME)
 	static org.springframework.integration.context.IntegrationProperties integrationGlobalProperties(

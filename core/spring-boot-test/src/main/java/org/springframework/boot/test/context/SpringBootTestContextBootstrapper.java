@@ -82,6 +82,31 @@ import org.springframework.util.StringUtils;
  */
 public class SpringBootTestContextBootstrapper extends DefaultTestContextBootstrapper {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringBootTestContextBootstrapper
+	 *
+	 * - 继承: DefaultTestContextBootstrapper
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: SpringBootConfiguration, WebApplicationType, Bindable, Binder,
+	 * ConfigurationPropertySource, MapConfigurationPropertySource, WebEnvironment,
+	 * AnnotationUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringBootTestContextBootstrapper - 继承:
+	 * DefaultTestContextBootstrapper - 实现/混入: 无 - 关联类型: SpringBootConfiguration,
+	 * WebApplicationType, Bindable, Binder, ConfigurationPropertySource,
+	 * MapConfigurationPropertySource, WebEnvironment, AnnotationUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String[] WEB_ENVIRONMENT_CLASSES = { "jakarta.servlet.Servlet",
 			"org.springframework.web.context.ConfigurableWebApplicationContext" };
 

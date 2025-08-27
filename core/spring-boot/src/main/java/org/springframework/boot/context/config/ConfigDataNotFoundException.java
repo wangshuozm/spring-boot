@@ -28,6 +28,26 @@ import org.springframework.boot.origin.OriginProvider;
  */
 public abstract class ConfigDataNotFoundException extends ConfigDataException implements OriginProvider {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConfigDataNotFoundException
+	 *
+	 * - 继承: ConfigDataException
+	 *
+	 * - 实现/混入: OriginProvider
+	 *
+	 * - 关联类型: OriginProvider
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConfigDataNotFoundException - 继承: ConfigDataException - 实现/混入:
+	 * OriginProvider - 关联类型: OriginProvider - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@link ConfigDataNotFoundException} instance.
 	 * @param message the exception message

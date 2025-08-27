@@ -36,6 +36,29 @@ import org.springframework.util.Assert;
  */
 class OnMetricsExportEnabledCondition extends SpringBootCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OnMetricsExportEnabledCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionMessage, ConditionOutcome, SpringBootCondition, Condition,
+	 * ConditionContext, AnnotationAttributes, Environment, AnnotatedTypeMetadata
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OnMetricsExportEnabledCondition - 继承: SpringBootCondition - 实现/混入: 无
+	 * - 关联类型: ConditionMessage, ConditionOutcome, SpringBootCondition, Condition,
+	 * ConditionContext, AnnotationAttributes, Environment, AnnotatedTypeMetadata - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String PROPERTY_TEMPLATE = "management.%s.metrics.export.enabled";
 
 	private static final String DEFAULT_PROPERTY_NAME = "management.defaults.metrics.export.enabled";

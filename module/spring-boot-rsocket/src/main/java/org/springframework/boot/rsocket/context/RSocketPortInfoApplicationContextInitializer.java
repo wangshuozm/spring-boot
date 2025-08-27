@@ -47,6 +47,31 @@ import org.springframework.core.env.PropertySource;
 public class RSocketPortInfoApplicationContextInitializer
 		implements ApplicationContextInitializer<ConfigurableApplicationContext> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RSocketPortInfoApplicationContextInitializer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationContextInitializer<ConfigurableApplicationContext>
+	 *
+	 * - 关联类型: Value, RSocketServer, ApplicationContext, ApplicationContextInitializer,
+	 * ApplicationListener, ConfigurableApplicationContext, ConfigurableEnvironment,
+	 * Environment
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RSocketPortInfoApplicationContextInitializer - 继承: 无 - 实现/混入:
+	 * ApplicationContextInitializer < ConfigurableApplicationContext> - 关联类型: Value,
+	 * RSocketServer, ApplicationContext, ApplicationContextInitializer,
+	 * ApplicationListener, ConfigurableApplicationContext, ConfigurableEnvironment,
+	 * Environment - 说明: 该类通过继承/ 实现与相关类型建立关系， 且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void initialize(ConfigurableApplicationContext applicationContext) {
 		applicationContext.addApplicationListener(new Listener(applicationContext));

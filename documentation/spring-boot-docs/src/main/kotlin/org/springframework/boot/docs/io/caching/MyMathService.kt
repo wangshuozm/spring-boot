@@ -21,7 +21,14 @@ import org.springframework.stereotype.Component
 
 @Suppress("UNUSED_PARAMETER")
 @Component
-class MyMathService {
+class MyMathService {    /* 中文注释-类关系
+  - 类名: MyMathService
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: Cacheable, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Cacheable("piDecimals")
 	fun computePiDecimal(precision: Int): Int {

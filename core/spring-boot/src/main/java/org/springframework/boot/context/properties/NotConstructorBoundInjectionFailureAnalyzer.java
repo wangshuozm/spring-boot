@@ -42,6 +42,32 @@ import org.springframework.lang.Contract;
 class NotConstructorBoundInjectionFailureAnalyzer
 		extends AbstractInjectionFailureAnalyzer<NoSuchBeanDefinitionException> implements Ordered {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NotConstructorBoundInjectionFailureAnalyzer
+	 *
+	 * - 继承: AbstractInjectionFailureAnalyzer<NoSuchBeanDefinitionException>
+	 *
+	 * - 实现/混入: Ordered
+	 *
+	 * - 关联类型: InjectionPoint, NoSuchBeanDefinitionException,
+	 * UnsatisfiedDependencyException, BindMethod, ConstructorBinding, FailureAnalysis,
+	 * AbstractInjectionFailureAnalyzer, Ordered
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NotConstructorBoundInjectionFailureAnalyzer - 继承:
+	 * AbstractInjectionFailureAnalyzer<NoSuchBeanDefinitionException> - 实现/混入: Ordered -
+	 * 关联类型: InjectionPoint, NoSuchBeanDefinitionException,
+	 * UnsatisfiedDependencyException, BindMethod, ConstructorBinding, FailureAnalysis,
+	 * AbstractInjectionFailureAnalyzer, Ordered - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public int getOrder() {
 		return 0;

@@ -56,6 +56,30 @@ import org.springframework.util.Assert;
 @RegisterReflectionForBinding({ GroupLoggerLevelsDescriptor.class, SingleLoggerLevelsDescriptor.class })
 public class LoggersEndpoint {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LoggersEndpoint
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RegisterReflectionForBinding, OperationResponseBody, Endpoint,
+	 * OptionalParameter, ReadOperation, Selector, WriteOperation,
+	 * GroupLoggerLevelsDescriptor
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LoggersEndpoint - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * RegisterReflectionForBinding, OperationResponseBody, Endpoint, OptionalParameter,
+	 * ReadOperation, Selector, WriteOperation, GroupLoggerLevelsDescriptor - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final LoggingSystem loggingSystem;
 
 	private final LoggerGroups loggerGroups;

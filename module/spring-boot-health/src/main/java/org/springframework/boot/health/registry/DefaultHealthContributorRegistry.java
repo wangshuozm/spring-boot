@@ -35,6 +35,27 @@ import org.springframework.boot.health.contributor.HealthContributors.Entry;
 public class DefaultHealthContributorRegistry extends AbstractRegistry<HealthContributor, Entry>
 		implements HealthContributorRegistry {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DefaultHealthContributorRegistry
+	 *
+	 * - 继承: AbstractRegistry<HealthContributor
+	 *
+	 * - 实现/混入: HealthContributorRegistry
+	 *
+	 * - 关联类型: HealthContributor, Entry
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DefaultHealthContributorRegistry - 继承:
+	 * AbstractRegistry<HealthContributor - 实现/混入: HealthContributorRegistry - 关联类型:
+	 * HealthContributor, Entry - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new empty {@link DefaultHealthContributorRegistry} instance.
 	 */

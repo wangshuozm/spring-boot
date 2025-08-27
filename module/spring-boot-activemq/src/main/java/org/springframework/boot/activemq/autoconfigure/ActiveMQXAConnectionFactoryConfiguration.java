@@ -44,6 +44,30 @@ import org.springframework.context.annotation.Primary;
 @ConditionalOnMissingBean(ConnectionFactory.class)
 class ActiveMQXAConnectionFactoryConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ActiveMQXAConnectionFactoryConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider, ConditionalOnBean, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass, ConditionalOnMissingBean, XAConnectionFactoryWrapper, Bean,
+	 * Configuration
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ActiveMQXAConnectionFactoryConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ObjectProvider, ConditionalOnBean, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass, ConditionalOnMissingBean, XAConnectionFactoryWrapper, Bean,
+	 * Configuration - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Primary
 	@Bean(name = { "jmsConnectionFactory", "xaJmsConnectionFactory" })
 	ConnectionFactory jmsConnectionFactory(ActiveMQProperties properties,

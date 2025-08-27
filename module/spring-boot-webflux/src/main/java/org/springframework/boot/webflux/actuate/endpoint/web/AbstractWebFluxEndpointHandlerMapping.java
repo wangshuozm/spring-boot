@@ -93,6 +93,29 @@ import org.springframework.web.util.pattern.PathPattern;
 @ImportRuntimeHints(AbstractWebFluxEndpointHandlerMappingRuntimeHints.class)
 public abstract class AbstractWebFluxEndpointHandlerMapping extends RequestMappingInfoHandlerMapping {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractWebFluxEndpointHandlerMapping
+	 *
+	 * - 继承: RequestMappingInfoHandlerMapping
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Flux, Mono, Schedulers, RuntimeHints, RuntimeHintsRegistrar, Reflective,
+	 * ReflectiveRuntimeHintsRegistrar, InvalidEndpointRequestException
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractWebFluxEndpointHandlerMapping - 继承:
+	 * RequestMappingInfoHandlerMapping - 实现/混入: 无 - 关联类型: Flux, Mono, Schedulers,
+	 * RuntimeHints, RuntimeHintsRegistrar, Reflective, ReflectiveRuntimeHintsRegistrar,
+	 * InvalidEndpointRequestException - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final EndpointMapping endpointMapping;
 
 	private final Collection<ExposableWebEndpoint> endpoints;

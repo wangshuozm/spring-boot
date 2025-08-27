@@ -62,6 +62,30 @@ import org.springframework.util.StringUtils;
  */
 public class TomcatWebServer implements WebServer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TomcatWebServer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: WebServer
+	 *
+	 * - 关联类型: TomcatReactiveWebServerFactory, TomcatServletWebServerFactory,
+	 * GracefulShutdownCallback, GracefulShutdownResult, PortInUseException, Shutdown,
+	 * WebServer, WebServerException
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TomcatWebServer - 继承: 无 - 实现/混入: WebServer - 关联类型:
+	 * TomcatReactiveWebServerFactory, TomcatServletWebServerFactory,
+	 * GracefulShutdownCallback, GracefulShutdownResult, PortInUseException, Shutdown,
+	 * WebServer, WebServerException - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Log logger = LogFactory.getLog(TomcatWebServer.class);
 
 	private static final AtomicInteger containerCounter = new AtomicInteger(-1);

@@ -34,6 +34,26 @@ import org.springframework.util.Assert;
  */
 public interface RabbitConnectionDetails extends ConnectionDetails {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RabbitConnectionDetails
+	 *
+	 * - 继承: ConnectionDetails
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConnectionDetails, SslBundle, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RabbitConnectionDetails - 继承: ConnectionDetails - 实现/混入: 无 - 关联类型:
+	 * ConnectionDetails, SslBundle, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Login user to authenticate to the broker.
 	 * @return the login user to authenticate to the broker or {@code null}

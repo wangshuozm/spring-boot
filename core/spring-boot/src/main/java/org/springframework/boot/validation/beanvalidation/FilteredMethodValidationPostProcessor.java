@@ -36,6 +36,29 @@ import org.springframework.validation.beanvalidation.MethodValidationPostProcess
  */
 public class FilteredMethodValidationPostProcessor extends MethodValidationPostProcessor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FilteredMethodValidationPostProcessor
+	 *
+	 * - 继承: MethodValidationPostProcessor
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ClassFilter, MethodMatcher, ComposablePointcut, DefaultPointcutAdvisor,
+	 * Assert, MethodValidationPostProcessor
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FilteredMethodValidationPostProcessor - 继承:
+	 * MethodValidationPostProcessor - 实现/混入: 无 - 关联类型: ClassFilter, MethodMatcher,
+	 * ComposablePointcut, DefaultPointcutAdvisor, Assert, MethodValidationPostProcessor -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Collection<MethodValidationExcludeFilter> excludeFilters;
 
 	/**

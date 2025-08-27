@@ -29,7 +29,14 @@ import javax.sql.DataSource
 
 @Suppress("UNUSED_PARAMETER")
 @Configuration(proxyBeanMethods = false)
-class MyAdditionalEntityManagerFactoryConfiguration {
+class MyAdditionalEntityManagerFactoryConfiguration {    /* 中文注释-类关系
+  - 类名: MyAdditionalEntityManagerFactoryConfiguration
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: Qualifier, ConfigurationProperties, EntityManagerFactoryBuilder, JpaProperties, Bean, Configuration, JpaVendorAdapter, LocalContainerEntityManagerFactoryBean
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Qualifier("second")
 	@Bean(defaultCandidate = false)

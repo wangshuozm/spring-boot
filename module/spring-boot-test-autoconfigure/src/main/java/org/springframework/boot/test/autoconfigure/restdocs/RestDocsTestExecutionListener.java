@@ -35,6 +35,29 @@ import org.springframework.util.ClassUtils;
  */
 public class RestDocsTestExecutionListener extends AbstractTestExecutionListener {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RestDocsTestExecutionListener
+	 *
+	 * - 继承: AbstractTestExecutionListener
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: NoSuchBeanDefinitionException, Ordered, ManualRestDocumentation,
+	 * TestContext, TestExecutionListener, AbstractTestExecutionListener, ClassUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RestDocsTestExecutionListener - 继承: AbstractTestExecutionListener -
+	 * 实现/混入: 无 - 关联类型: NoSuchBeanDefinitionException, Ordered, ManualRestDocumentation,
+	 * TestContext, TestExecutionListener, AbstractTestExecutionListener, ClassUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final boolean REST_DOCS_PRESENT = ClassUtils.isPresent(
 			"org.springframework.restdocs.ManualRestDocumentation",
 			RestDocsTestExecutionListener.class.getClassLoader());

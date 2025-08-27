@@ -51,6 +51,29 @@ import org.springframework.util.Assert;
 @ConditionalOnClass(StreamRabbitListenerContainerFactory.class)
 class RabbitStreamConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RabbitStreamConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ContainerCustomizer, MessageConverter, ObjectProvider, StreamContainer,
+	 * ConditionalOnClass, ConditionalOnMissingBean, ConditionalOnProperty, PropertyMapper
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RabbitStreamConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ContainerCustomizer, MessageConverter, ObjectProvider, StreamContainer,
+	 * ConditionalOnClass, ConditionalOnMissingBean, ConditionalOnProperty, PropertyMapper
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean(name = "rabbitListenerContainerFactory")
 	@ConditionalOnMissingBean(name = "rabbitListenerContainerFactory")
 	@ConditionalOnProperty(name = "spring.rabbitmq.listener.type", havingValue = "stream")

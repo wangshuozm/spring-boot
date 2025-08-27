@@ -47,6 +47,32 @@ import org.springframework.data.redis.connection.RedisConnectionFactory;
 public final class RedisHealthContributorAutoConfiguration
 		extends CompositeHealthContributorConfiguration<RedisHealthIndicator, RedisConnectionFactory> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RedisHealthContributorAutoConfiguration
+	 *
+	 * - 继承: CompositeHealthContributorConfiguration<RedisHealthIndicator
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurableListableBeanFactory, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * ConditionalOnMissingBean, RedisAutoConfiguration, RedisHealthIndicator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: RedisHealthContributorAutoConfiguration - 继承:
+	 * CompositeHealthContributorConfiguration < RedisHealthIndicator - 实现 / 混入: 无 - 关联类型:
+	 * ConfigurableListableBeanFactory, AutoConfiguration, EnableAutoConfiguration,
+	 * ConditionalOnBean, ConditionalOnClass, ConditionalOnMissingBean,
+	 * RedisAutoConfiguration, RedisHealthIndicator - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 /
+	 * 方法中组合使用导入类型。
+	 */
+
 	RedisHealthContributorAutoConfiguration() {
 		super(RedisHealthIndicator::new);
 	}

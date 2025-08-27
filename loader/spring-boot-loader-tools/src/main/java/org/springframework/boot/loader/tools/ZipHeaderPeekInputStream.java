@@ -31,6 +31,26 @@ import org.jspecify.annotations.Nullable;
  */
 class ZipHeaderPeekInputStream extends FilterInputStream {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ZipHeaderPeekInputStream
+	 *
+	 * - 继承: FilterInputStream
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ZipHeaderPeekInputStream - 继承: FilterInputStream - 实现/混入: 无 - 关联类型:
+	 * 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final byte[] ZIP_HEADER = new byte[] { 0x50, 0x4b, 0x03, 0x04 };
 
 	private final byte[] header;

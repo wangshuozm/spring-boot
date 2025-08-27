@@ -44,6 +44,26 @@ import org.springframework.boot.loader.tools.BuildPropertiesWriter.ProjectDetail
 @DisableCachingByDefault(because = "Not worth caching")
 public abstract class BuildInfo extends DefaultTask {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: BuildInfo
+	 *
+	 * - 继承: DefaultTask
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BuildPropertiesWriter, ProjectDetails
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: BuildInfo - 继承: DefaultTask - 实现/混入: 无 - 关联类型:
+	 * BuildPropertiesWriter, ProjectDetails - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final BuildInfoProperties properties;
 
 	public BuildInfo() {

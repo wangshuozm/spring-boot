@@ -37,6 +37,28 @@ import org.springframework.util.unit.DataUnit;
  */
 final class StringToDataSizeConverter implements GenericConverter {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: StringToDataSizeConverter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: GenericConverter
+	 *
+	 * - 关联类型: TypeDescriptor, Converter, GenericConverter, ObjectUtils, DataSize,
+	 * DataUnit
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: StringToDataSizeConverter - 继承: 无 - 实现/混入: GenericConverter - 关联类型:
+	 * TypeDescriptor, Converter, GenericConverter, ObjectUtils, DataSize, DataUnit - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public Set<ConvertiblePair> getConvertibleTypes() {
 		return Collections.singleton(new ConvertiblePair(String.class, DataSize.class));

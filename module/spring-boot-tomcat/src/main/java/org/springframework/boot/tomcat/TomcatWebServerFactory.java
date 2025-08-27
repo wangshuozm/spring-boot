@@ -59,6 +59,29 @@ import org.springframework.util.StringUtils;
 public class TomcatWebServerFactory extends AbstractConfigurableWebServerFactory
 		implements ConfigurableTomcatWebServerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TomcatWebServerFactory
+	 *
+	 * - 继承: AbstractConfigurableWebServerFactory
+	 *
+	 * - 实现/混入: ConfigurableTomcatWebServerFactory
+	 *
+	 * - 关联类型: SslBundles, LambdaSafe, AbstractConfigurableWebServerFactory, Ssl,
+	 * NativeDetector, Assert, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TomcatWebServerFactory - 继承: AbstractConfigurableWebServerFactory -
+	 * 实现/混入: ConfigurableTomcatWebServerFactory - 关联类型: SslBundles, LambdaSafe,
+	 * AbstractConfigurableWebServerFactory, Ssl, NativeDetector, Assert, StringUtils -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Charset DEFAULT_CHARSET = StandardCharsets.UTF_8;
 
 	/**

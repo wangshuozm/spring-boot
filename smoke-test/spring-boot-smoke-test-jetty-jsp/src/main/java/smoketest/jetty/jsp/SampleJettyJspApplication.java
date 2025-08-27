@@ -24,6 +24,29 @@ import org.springframework.boot.web.servlet.support.SpringBootServletInitializer
 @SpringBootApplication
 public class SampleJettyJspApplication extends SpringBootServletInitializer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SampleJettyJspApplication
+	 *
+	 * - 继承: SpringBootServletInitializer
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: SpringApplication, SpringBootApplication, SpringApplicationBuilder,
+	 * SpringBootServletInitializer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SampleJettyJspApplication - 继承: SpringBootServletInitializer -
+	 * 实现/混入: 无 - 关联类型: SpringApplication, SpringBootApplication,
+	 * SpringApplicationBuilder, SpringBootServletInitializer - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
 		return application.sources(SampleJettyJspApplication.class);

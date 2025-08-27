@@ -29,6 +29,26 @@ import io.micrometer.observation.ObservationRegistry;
 @FunctionalInterface
 public interface ObservationRegistryCustomizer<T extends ObservationRegistry> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ObservationRegistryCustomizer
+	 *
+	 * - 继承: ObservationRegistry>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObservationRegistry
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释- 类关系 - 类名: ObservationRegistryCustomizer - 继承: ObservationRegistry> - 实现/混入: 无
+	 * - 关联类型: ObservationRegistry - 说明: 该类通过继承/ 实现与相关类型建立关系 ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Customize the given {@code registry}.
 	 * @param registry the registry to customize

@@ -38,6 +38,27 @@ import org.springframework.util.Assert;
 @ConfigurationProperties("spring.cache")
 public class CacheProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CacheProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: CacheType, ConfigurationProperties, Resource, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CacheProperties - 继承: 无 - 实现/混入: 无 - 关联类型: CacheType,
+	 * ConfigurationProperties, Resource, Assert - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Cache type. By default, auto-detected according to the environment.
 	 */

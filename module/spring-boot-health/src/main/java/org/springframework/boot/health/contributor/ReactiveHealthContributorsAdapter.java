@@ -30,6 +30,26 @@ import org.springframework.lang.Contract;
  */
 class ReactiveHealthContributorsAdapter implements HealthContributors {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ReactiveHealthContributorsAdapter
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: HealthContributors
+	 *
+	 * - 关联类型: Contract
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ReactiveHealthContributorsAdapter - 继承: 无 - 实现/混入:
+	 * HealthContributors - 关联类型: Contract - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final ReactiveHealthContributors delegate;
 
 	ReactiveHealthContributorsAdapter(ReactiveHealthContributors delegate) {

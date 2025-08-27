@@ -38,6 +38,30 @@ import org.springframework.boot.testcontainers.service.connection.ServiceConnect
 class Neo4jContainerConnectionDetailsFactory
 		extends ContainerConnectionDetailsFactory<Neo4jContainer<?>, Neo4jConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Neo4jContainerConnectionDetailsFactory
+	 *
+	 * - 继承: ContainerConnectionDetailsFactory<Neo4jContainer<?>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Neo4jConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: Neo4jContainerConnectionDetailsFactory - 继承:
+	 * ContainerConnectionDetailsFactory < Neo4jContainer < ? > - 实现 / 混入: 无 - 关联类型:
+	 * Neo4jConnectionDetails, ContainerConnectionDetailsFactory,
+	 * ContainerConnectionSource, ServiceConnection - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 /
+	 * 方法中组合使用导入类型。
+	 */
+
 	Neo4jContainerConnectionDetailsFactory() {
 		super(ANY_CONNECTION_NAME, "org.neo4j.driver.AuthToken");
 	}

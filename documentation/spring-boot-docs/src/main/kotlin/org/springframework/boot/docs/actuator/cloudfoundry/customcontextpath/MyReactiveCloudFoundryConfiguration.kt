@@ -29,7 +29,14 @@ import reactor.core.publisher.Mono
 
 @Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties(WebFluxProperties::class)
-class MyReactiveCloudFoundryConfiguration {
+class MyReactiveCloudFoundryConfiguration {    /* 中文注释-类关系
+  - 类名: MyReactiveCloudFoundryConfiguration
+  - 继承: 无
+  - 实现/混入: 无
+  - 关联类型: EnableConfigurationProperties, WebFluxProperties, ApplicationContext, Bean, Configuration, ContextPathCompositeHandler, HttpHandler, ServerHttpRequest
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Bean
 	fun httpHandler(applicationContext: ApplicationContext, properties: WebFluxProperties): HttpHandler {

@@ -29,6 +29,27 @@ import org.springframework.web.bind.annotation.ResponseStatus;
 @Controller
 public class WelcomeController {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WelcomeController
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Value, HttpStatus, Controller, GetMapping, RequestMapping, ResponseStatus
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WelcomeController - 继承: 无 - 实现/混入: 无 - 关联类型: Value, HttpStatus,
+	 * Controller, GetMapping, RequestMapping, ResponseStatus - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Value("${application.message:Hello World}")
 	private String message = "Hello World";
 

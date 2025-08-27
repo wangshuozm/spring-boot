@@ -50,6 +50,30 @@ import org.springframework.context.annotation.Bean;
 @ConditionalOnAvailableEndpoint(endpoint = HealthEndpoint.class, exposure = EndpointExposure.WEB)
 public final class WebFluxHealthEndpointExtensionAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebFluxHealthEndpointExtensionAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionalOnAvailableEndpoint, EndpointExposure, EndpointMapping,
+	 * ExposableWebEndpoint, WebEndpointsSupplier, WebServerNamespace, HealthEndpoint,
+	 * HealthEndpointGroups
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebFluxHealthEndpointExtensionAutoConfiguration - 继承: 无 - 实现/混入: 无 -
+	 * 关联类型: ConditionalOnAvailableEndpoint, EndpointExposure, EndpointMapping,
+	 * ExposableWebEndpoint, WebEndpointsSupplier, WebServerNamespace, HealthEndpoint,
+	 * HealthEndpointGroups - 说明: 该类通过继承/ 实现与相关类型建立关系， 且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Bean
 	AdditionalHealthEndpointPathsWebFluxHandlerMapping healthEndpointWebFluxHandlerMapping(
 			WebEndpointsSupplier webEndpointsSupplier, HealthEndpointGroups groups) {

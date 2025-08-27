@@ -36,6 +36,30 @@ import org.springframework.data.couchbase.SimpleCouchbaseClientFactory;
 @ConditionalOnProperty("spring.data.couchbase.bucket-name")
 class CouchbaseClientFactoryConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CouchbaseClientFactoryConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionalOnMissingBean, ConditionalOnProperty,
+	 * ConditionalOnSingleCandidate, Bean, Configuration, CouchbaseClientFactory,
+	 * SimpleCouchbaseClientFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CouchbaseClientFactoryConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConditionalOnMissingBean, ConditionalOnProperty, ConditionalOnSingleCandidate,
+	 * Bean, Configuration, CouchbaseClientFactory, SimpleCouchbaseClientFactory - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnMissingBean
 	CouchbaseClientFactory couchbaseClientFactory(Cluster cluster, CouchbaseDataProperties properties) {

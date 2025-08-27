@@ -25,6 +25,27 @@ import org.springframework.data.rest.core.annotation.RepositoryRestResource;
 @RepositoryRestResource(collectionResourceRel = "hotels", path = "hotels")
 interface HotelRepository extends PagingAndSortingRepository<Hotel, Long> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HotelRepository
+	 *
+	 * - 继承: PagingAndSortingRepository<Hotel
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: PagingAndSortingRepository, RepositoryRestResource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HotelRepository - 继承: PagingAndSortingRepository<Hotel - 实现/混入: 无 -
+	 * 关联类型: PagingAndSortingRepository, RepositoryRestResource - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	Hotel findByCityAndName(City city, String name);
 
 }

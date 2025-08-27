@@ -35,6 +35,28 @@ import org.springframework.util.Assert;
  */
 public class SpringTransactionProvider implements TransactionProvider {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringTransactionProvider
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: TransactionProvider
+	 *
+	 * - 关联类型: PlatformTransactionManager, TransactionDefinition, TransactionStatus,
+	 * DefaultTransactionDefinition, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringTransactionProvider - 继承: 无 - 实现/混入: TransactionProvider -
+	 * 关联类型: PlatformTransactionManager, TransactionDefinition, TransactionStatus,
+	 * DefaultTransactionDefinition, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	// Based on the jOOQ-spring-example from https://github.com/jOOQ/jOOQ
 
 	private final PlatformTransactionManager transactionManager;

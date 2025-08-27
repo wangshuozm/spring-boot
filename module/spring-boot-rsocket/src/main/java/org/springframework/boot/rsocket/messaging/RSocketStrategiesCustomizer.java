@@ -28,6 +28,26 @@ import org.springframework.messaging.rsocket.RSocketStrategies;
 @FunctionalInterface
 public interface RSocketStrategiesCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RSocketStrategiesCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RSocketStrategies
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RSocketStrategiesCustomizer - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * RSocketStrategies - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Callback to customize a {@link RSocketStrategies#builder()} instance.
 	 * @param strategies rSocket codec strategies to customize

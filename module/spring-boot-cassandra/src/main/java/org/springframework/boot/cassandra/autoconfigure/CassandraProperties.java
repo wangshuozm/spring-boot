@@ -38,6 +38,26 @@ import org.springframework.core.io.Resource;
 @ConfigurationProperties("spring.cassandra")
 public class CassandraProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CassandraProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, Resource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CassandraProperties - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurationProperties, Resource - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Location of the configuration file to use.
 	 */

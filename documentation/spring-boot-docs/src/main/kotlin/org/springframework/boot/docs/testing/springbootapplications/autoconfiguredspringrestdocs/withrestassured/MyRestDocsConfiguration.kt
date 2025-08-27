@@ -22,7 +22,14 @@ import org.springframework.restdocs.restassured.RestAssuredRestDocumentationConf
 import org.springframework.restdocs.templates.TemplateFormats
 
 @TestConfiguration(proxyBeanMethods = false)
-class MyRestDocsConfiguration : RestDocsRestAssuredConfigurationCustomizer {
+class MyRestDocsConfiguration : RestDocsRestAssuredConfigurationCustomizer {    /* 中文注释-类关系
+  - 类名: MyRestDocsConfiguration
+  - 继承: RestDocsRestAssuredConfigurationCustomizer
+  - 实现/混入: 无
+  - 关联类型: RestDocsRestAssuredConfigurationCustomizer, TestConfiguration, RestAssuredRestDocumentationConfigurer, TemplateFormats
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun customize(configurer: RestAssuredRestDocumentationConfigurer) {
 		configurer.snippets().withTemplateFormat(TemplateFormats.markdown())

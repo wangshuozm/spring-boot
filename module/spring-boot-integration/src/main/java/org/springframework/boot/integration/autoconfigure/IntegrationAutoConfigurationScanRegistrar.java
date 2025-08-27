@@ -38,6 +38,31 @@ import org.springframework.integration.config.IntegrationComponentScanRegistrar;
  */
 class IntegrationAutoConfigurationScanRegistrar extends IntegrationComponentScanRegistrar implements BeanFactoryAware {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: IntegrationAutoConfigurationScanRegistrar
+	 *
+	 * - 继承: IntegrationComponentScanRegistrar
+	 *
+	 * - 实现/混入: BeanFactoryAware
+	 *
+	 * - 关联类型: BeansException, BeanFactory, BeanFactoryAware, BeanDefinitionRegistry,
+	 * AutoConfigurationPackages, AnnotationAttributes, AnnotationMetadata,
+	 * IntegrationComponentScan
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: IntegrationAutoConfigurationScanRegistrar - 继承:
+	 * IntegrationComponentScanRegistrar - 实现/混入: BeanFactoryAware - 关联类型: BeansException,
+	 * BeanFactory, BeanFactoryAware, BeanDefinitionRegistry, AutoConfigurationPackages,
+	 * AnnotationAttributes, AnnotationMetadata, IntegrationComponentScan - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@SuppressWarnings("NullAway.Init")
 	private BeanFactory beanFactory;
 

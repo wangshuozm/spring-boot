@@ -26,7 +26,14 @@ import org.springframework.test.annotation.DirtiesContext
 
 @SpringBootTest(properties = ["spring.jmx.enabled=true"])
 @DirtiesContext
-class MyJmxTests(@Autowired val mBeanServer: MBeanServer) {
+class MyJmxTests(@Autowired val mBeanServer: MBeanServer) {    /* 中文注释-类关系
+  - 类名: MyJmxTests
+  - 继承: MBeanServer)
+  - 实现/混入: 无
+  - 关联类型: Autowired, SpringBootTest, DirtiesContext
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Test
 	fun exampleTest() {

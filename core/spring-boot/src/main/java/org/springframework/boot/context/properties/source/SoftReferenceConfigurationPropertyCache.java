@@ -34,6 +34,26 @@ import org.jspecify.annotations.Nullable;
  */
 class SoftReferenceConfigurationPropertyCache<T> implements ConfigurationPropertyCaching {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SoftReferenceConfigurationPropertyCache
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ConfigurationPropertyCaching
+	 *
+	 * - 关联类型: 无
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SoftReferenceConfigurationPropertyCache - 继承: 无 - 实现/混入:
+	 * ConfigurationPropertyCaching - 关联类型: 无 - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final Duration UNLIMITED = Duration.ZERO;
 
 	static final CacheOverride NO_OP_OVERRIDE = () -> {

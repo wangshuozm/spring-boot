@@ -39,6 +39,29 @@ import org.springframework.boot.web.server.ConfigurableWebServerFactory;
  */
 public interface ConfigurableTomcatWebServerFactory extends ConfigurableWebServerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConfigurableTomcatWebServerFactory
+	 *
+	 * - 继承: ConfigurableWebServerFactory
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: TomcatReactiveWebServerFactory, TomcatServletWebServerFactory,
+	 * ConfigurableWebServerFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConfigurableTomcatWebServerFactory - 继承:
+	 * ConfigurableWebServerFactory - 实现/混入: 无 - 关联类型: TomcatReactiveWebServerFactory,
+	 * TomcatServletWebServerFactory, ConfigurableWebServerFactory - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Set the Tomcat base directory. If not specified a temporary directory will be used.
 	 * @param baseDirectory the tomcat base directory

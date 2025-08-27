@@ -23,7 +23,14 @@ import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest
 import org.springframework.boot.test.autoconfigure.orm.jpa.TestEntityManager
 
 @DataJpaTest
-class MyRepositoryTests(@Autowired val entityManager: TestEntityManager, @Autowired val repository: UserRepository) {
+class MyRepositoryTests(@Autowired val entityManager: TestEntityManager, @Autowired val repository: UserRepository) {    /* 中文注释-类关系
+  - 类名: MyRepositoryTests
+  - 继承: TestEntityManager, @Autowired
+  - 实现/混入: 无
+  - 关联类型: Autowired, DataJpaTest, TestEntityManager
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	@Test
 	fun testExample() {

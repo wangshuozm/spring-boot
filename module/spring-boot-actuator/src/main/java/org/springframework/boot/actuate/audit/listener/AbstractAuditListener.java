@@ -27,6 +27,27 @@ import org.springframework.context.ApplicationListener;
  */
 public abstract class AbstractAuditListener implements ApplicationListener<AuditApplicationEvent> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: AbstractAuditListener
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ApplicationListener<AuditApplicationEvent>
+	 *
+	 * - 关联类型: AuditEvent, ApplicationListener
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: AbstractAuditListener - 继承: 无 - 实现/混入: ApplicationListener<
+	 * AuditApplicationEvent> - 关联类型: AuditEvent, ApplicationListener - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void onApplicationEvent(AuditApplicationEvent event) {
 		onAuditEvent(event.getAuditEvent());

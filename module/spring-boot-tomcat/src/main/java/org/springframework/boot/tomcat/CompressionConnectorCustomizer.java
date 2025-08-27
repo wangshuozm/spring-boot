@@ -33,6 +33,27 @@ import org.springframework.util.StringUtils;
  */
 public class CompressionConnectorCustomizer implements TomcatConnectorCustomizer {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CompressionConnectorCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: TomcatConnectorCustomizer
+	 *
+	 * - 关联类型: Compression, StringUtils
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CompressionConnectorCustomizer - 继承: 无 - 实现/混入:
+	 * TomcatConnectorCustomizer - 关联类型: Compression, StringUtils - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final @Nullable Compression compression;
 
 	public CompressionConnectorCustomizer(@Nullable Compression compression) {

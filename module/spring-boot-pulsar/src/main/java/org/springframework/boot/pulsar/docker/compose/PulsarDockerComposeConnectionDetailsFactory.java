@@ -31,6 +31,30 @@ import org.springframework.boot.pulsar.autoconfigure.PulsarConnectionDetails;
 class PulsarDockerComposeConnectionDetailsFactory
 		extends DockerComposeConnectionDetailsFactory<PulsarConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PulsarDockerComposeConnectionDetailsFactory
+	 *
+	 * - 继承: DockerComposeConnectionDetailsFactory<PulsarConnectionDetails>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConnectionPorts, RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, PulsarConnectionDetails
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PulsarDockerComposeConnectionDetailsFactory - 继承:
+	 * DockerComposeConnectionDetailsFactory < PulsarConnectionDetails> - 实现/混入: 无 - 关联类型:
+	 * ConnectionPorts, RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, PulsarConnectionDetails - 说明: 该类通过继承/ 实现与相关类型建立关系
+	 * ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final int BROKER_PORT = 6650;
 
 	private static final int ADMIN_PORT = 8080;

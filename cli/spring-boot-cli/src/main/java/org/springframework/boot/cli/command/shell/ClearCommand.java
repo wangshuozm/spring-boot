@@ -29,6 +29,26 @@ import org.springframework.boot.cli.command.status.ExitStatus;
  */
 class ClearCommand extends AbstractCommand {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ClearCommand
+	 *
+	 * - 继承: AbstractCommand
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractCommand, ExitStatus
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ClearCommand - 继承: AbstractCommand - 实现/混入: 无 - 关联类型:
+	 * AbstractCommand, ExitStatus - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final ConsoleReader consoleReader;
 
 	ClearCommand(ConsoleReader consoleReader) {

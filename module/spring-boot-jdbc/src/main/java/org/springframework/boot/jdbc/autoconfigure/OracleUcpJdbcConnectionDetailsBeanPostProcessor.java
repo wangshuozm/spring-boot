@@ -33,6 +33,27 @@ import org.springframework.beans.factory.ObjectProvider;
 class OracleUcpJdbcConnectionDetailsBeanPostProcessor
 		extends JdbcConnectionDetailsBeanPostProcessor<PoolDataSourceImpl> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OracleUcpJdbcConnectionDetailsBeanPostProcessor
+	 *
+	 * - 继承: JdbcConnectionDetailsBeanPostProcessor<PoolDataSourceImpl>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ObjectProvider
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OracleUcpJdbcConnectionDetailsBeanPostProcessor - 继承:
+	 * JdbcConnectionDetailsBeanPostProcessor < PoolDataSourceImpl> - 实现/混入: 无 - 关联类型:
+	 * ObjectProvider - 说明: 该类通过继承/ 实现与相关类型建立关系， 且在成员/ 方法中组合使用导入类型。
+	 */
+
 	OracleUcpJdbcConnectionDetailsBeanPostProcessor(ObjectProvider<JdbcConnectionDetails> connectionDetailsProvider) {
 		super(PoolDataSourceImpl.class, connectionDetailsProvider);
 	}

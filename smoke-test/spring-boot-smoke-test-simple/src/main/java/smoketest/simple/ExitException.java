@@ -20,6 +20,26 @@ import org.springframework.boot.ExitCodeGenerator;
 
 public class ExitException extends RuntimeException implements ExitCodeGenerator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ExitException
+	 *
+	 * - 继承: RuntimeException
+	 *
+	 * - 实现/混入: ExitCodeGenerator
+	 *
+	 * - 关联类型: ExitCodeGenerator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ExitException - 继承: RuntimeException - 实现/混入: ExitCodeGenerator -
+	 * 关联类型: ExitCodeGenerator - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public int getExitCode() {
 		return 10;

@@ -20,7 +20,14 @@ import io.micrometer.tracing.Tracer
 import org.springframework.stereotype.Component
 
 @Component
-class CreatingBaggage(private val tracer: Tracer) {
+class CreatingBaggage(private val tracer: Tracer) {    /* 中文注释-类关系
+  - 类名: CreatingBaggage
+  - 继承: Tracer)
+  - 实现/混入: 无
+  - 关联类型: Tracer, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	fun doSomething() {
 		tracer.createBaggageInScope("baggage1", "value1").use {

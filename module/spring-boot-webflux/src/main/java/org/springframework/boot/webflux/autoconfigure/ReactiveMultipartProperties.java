@@ -37,6 +37,28 @@ import org.springframework.util.unit.DataSize;
 @ConfigurationProperties("spring.webflux.multipart")
 public class ReactiveMultipartProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ReactiveMultipartProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, DefaultPartHttpMessageReader,
+	 * PartEventHttpMessageReader, DataSize
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ReactiveMultipartProperties - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurationProperties, DefaultPartHttpMessageReader, PartEventHttpMessageReader,
+	 * DataSize - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Maximum amount of memory allowed per part before it's written to disk. Set to -1 to
 	 * store all contents in memory.

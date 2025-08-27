@@ -42,6 +42,31 @@ import org.springframework.util.ConcurrentReferenceHashMap.ReferenceType;
  */
 class SpringConfigurationPropertySources implements Iterable<ConfigurationPropertySource> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringConfigurationPropertySources
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Iterable<ConfigurationPropertySource>
+	 *
+	 * - 关联类型: OriginLookup, ConfigurableEnvironment, MutablePropertySources,
+	 * PropertySource, StubPropertySource, Assert, ConcurrentReferenceHashMap,
+	 * ReferenceType
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringConfigurationPropertySources - 继承: 无 - 实现/混入:
+	 * Iterable<ConfigurationPropertySource> - 关联类型: OriginLookup,
+	 * ConfigurableEnvironment, MutablePropertySources, PropertySource,
+	 * StubPropertySource, Assert, ConcurrentReferenceHashMap, ReferenceType - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Iterable<PropertySource<?>> sources;
 
 	private final Map<PropertySource<?>, ConfigurationPropertySource> cache = new ConcurrentReferenceHashMap<>(16,

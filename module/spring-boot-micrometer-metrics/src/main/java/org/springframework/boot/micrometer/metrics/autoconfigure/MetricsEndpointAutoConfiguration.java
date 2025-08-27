@@ -39,6 +39,30 @@ import org.springframework.context.annotation.Bean;
 @ConditionalOnAvailableEndpoint(MetricsEndpoint.class)
 public final class MetricsEndpointAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MetricsEndpointAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Timed, MeterRegistry, ConditionalOnAvailableEndpoint, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * ConditionalOnMissingBean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MetricsEndpointAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型: Timed,
+	 * MeterRegistry, ConditionalOnAvailableEndpoint, AutoConfiguration,
+	 * EnableAutoConfiguration, ConditionalOnBean, ConditionalOnClass,
+	 * ConditionalOnMissingBean - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnBean(MeterRegistry.class)
 	@ConditionalOnMissingBean

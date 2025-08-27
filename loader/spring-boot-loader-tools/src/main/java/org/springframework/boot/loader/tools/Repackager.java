@@ -40,6 +40,26 @@ import org.springframework.util.Assert;
  */
 public class Repackager extends Packager {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Repackager
+	 *
+	 * - 继承: Packager
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Repackager - 继承: Packager - 实现/混入: 无 - 关联类型: Assert - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private boolean backupSource = true;
 
 	/**

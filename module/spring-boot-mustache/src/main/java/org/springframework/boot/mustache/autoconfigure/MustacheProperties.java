@@ -38,6 +38,27 @@ import org.springframework.util.MimeType;
 @ConfigurationProperties("spring.mustache")
 public class MustacheProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MustacheProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurationProperties, MediaType, MimeType
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MustacheProperties - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurationProperties, MediaType, MimeType - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final MimeType DEFAULT_CONTENT_TYPE = MimeType.valueOf("text/html");
 
 	private static final Charset DEFAULT_CHARSET = StandardCharsets.UTF_8;

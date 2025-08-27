@@ -44,6 +44,31 @@ import static org.springframework.security.config.Customizer.withDefaults;
 @ConditionalOnWebApplication(type = Type.SERVLET)
 class SpringBootWebSecurityConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringBootWebSecurityConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionalOnBean, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnWebApplication, Type, ConditionalOnDefaultWebSecurity,
+	 * SecurityProperties, DispatcherServletPath
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringBootWebSecurityConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConditionalOnBean, ConditionalOnClass, ConditionalOnMissingBean,
+	 * ConditionalOnWebApplication, Type, ConditionalOnDefaultWebSecurity,
+	 * SecurityProperties, DispatcherServletPath - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Configuration(proxyBeanMethods = false)
 	@ConditionalOnBean(DispatcherServletPath.class)
 	@ConditionalOnClass(DispatcherServletPath.class)

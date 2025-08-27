@@ -41,6 +41,26 @@ import org.springframework.util.MimeType;
  */
 public interface Producible<E extends Enum<E> & Producible<E>> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: Producible
+	 *
+	 * - 继承: Enum<E>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: DeleteOperation, ReadOperation, WriteOperation, MimeType
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: Producible - 继承: Enum<E> - 实现/混入: 无 - 关联类型: DeleteOperation,
+	 * ReadOperation, WriteOperation, MimeType - 说明: 该类通过继承/实现与相关类型建立关系， 且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Mime type that can be produced.
 	 * @return the producible mime type

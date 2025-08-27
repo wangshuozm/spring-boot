@@ -36,6 +36,28 @@ import org.springframework.util.Assert;
  */
 class ApplicationProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ApplicationProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RuntimeHints, RuntimeHintsRegistrar, Mode, BindableRuntimeHintsRegistrar,
+	 * LoggingSystemProperty, Environment, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ApplicationProperties - 继承: 无 - 实现/混入: 无 - 关联类型: RuntimeHints,
+	 * RuntimeHintsRegistrar, Mode, BindableRuntimeHintsRegistrar, LoggingSystemProperty,
+	 * Environment, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Whether bean definition overriding, by registering a definition with the same name
 	 * as an existing definition, is allowed.

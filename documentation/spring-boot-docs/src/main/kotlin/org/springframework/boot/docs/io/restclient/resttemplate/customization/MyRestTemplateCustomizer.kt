@@ -27,7 +27,14 @@ import org.springframework.boot.restclient.RestTemplateCustomizer
 import org.springframework.http.client.HttpComponentsClientHttpRequestFactory
 import org.springframework.web.client.RestTemplate
 
-class MyRestTemplateCustomizer : RestTemplateCustomizer {
+class MyRestTemplateCustomizer : RestTemplateCustomizer {    /* 中文注释-类关系
+  - 类名: MyRestTemplateCustomizer
+  - 继承: RestTemplateCustomizer
+  - 实现/混入: 无
+  - 关联类型: RestTemplateCustomizer, HttpComponentsClientHttpRequestFactory, RestTemplate
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	override fun customize(restTemplate: RestTemplate) {
 		val routePlanner: HttpRoutePlanner = CustomRoutePlanner(HttpHost("proxy.example.com"))

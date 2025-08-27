@@ -33,6 +33,29 @@ import org.springframework.boot.actuate.endpoint.annotation.EndpointDiscoverer;
 class DiscoveredControllerEndpoint extends AbstractDiscoveredEndpoint<Operation>
 		implements ExposableControllerEndpoint {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DiscoveredControllerEndpoint
+	 *
+	 * - 继承: AbstractDiscoveredEndpoint<Operation>
+	 *
+	 * - 实现/混入: ExposableControllerEndpoint
+	 *
+	 * - 关联类型: Access, EndpointId, Operation, AbstractDiscoveredEndpoint,
+	 * EndpointDiscoverer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DiscoveredControllerEndpoint - 继承:
+	 * AbstractDiscoveredEndpoint<Operation> - 实现/混入: ExposableControllerEndpoint - 关联类型:
+	 * Access, EndpointId, Operation, AbstractDiscoveredEndpoint, EndpointDiscoverer - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final String rootPath;
 
 	DiscoveredControllerEndpoint(EndpointDiscoverer<?, ?> discoverer, Object endpointBean, EndpointId id,

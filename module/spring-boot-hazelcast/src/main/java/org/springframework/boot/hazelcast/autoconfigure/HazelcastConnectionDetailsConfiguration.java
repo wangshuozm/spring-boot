@@ -35,6 +35,28 @@ import org.springframework.core.io.ResourceLoader;
 @ConditionalOnMissingBean(HazelcastConnectionDetails.class)
 class HazelcastConnectionDetailsConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: HazelcastConnectionDetailsConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionalOnMissingBean, ConditionalOnSingleCandidate, Bean, Conditional,
+	 * Configuration, ResourceLoader
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: HazelcastConnectionDetailsConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConditionalOnMissingBean, ConditionalOnSingleCandidate, Bean, Conditional,
+	 * Configuration, ResourceLoader - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Configuration(proxyBeanMethods = false)
 	@ConditionalOnMissingBean(ClientConfig.class)
 	@Conditional(HazelcastClientConfigAvailableCondition.class)

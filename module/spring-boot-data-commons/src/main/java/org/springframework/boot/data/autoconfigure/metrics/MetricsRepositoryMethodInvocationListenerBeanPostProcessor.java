@@ -33,6 +33,31 @@ import org.springframework.util.function.SingletonSupplier;
  */
 class MetricsRepositoryMethodInvocationListenerBeanPostProcessor implements BeanPostProcessor {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MetricsRepositoryMethodInvocationListenerBeanPostProcessor
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: BeanPostProcessor
+	 *
+	 * - 关联类型: BeansException, BeanPostProcessor,
+	 * MetricsRepositoryMethodInvocationListener, RepositoryFactoryBeanSupport,
+	 * RepositoryFactoryCustomizer, RepositoryFactorySupport, Assert, SingletonSupplier
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MetricsRepositoryMethodInvocationListenerBeanPostProcessor - 继承: 无 -
+	 * 实现/混入: BeanPostProcessor - 关联类型: BeansException, BeanPostProcessor,
+	 * MetricsRepositoryMethodInvocationListener, RepositoryFactoryBeanSupport,
+	 * RepositoryFactoryCustomizer, RepositoryFactorySupport, Assert, SingletonSupplier -
+	 * 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final RepositoryFactoryCustomizer customizer;
 
 	MetricsRepositoryMethodInvocationListenerBeanPostProcessor(

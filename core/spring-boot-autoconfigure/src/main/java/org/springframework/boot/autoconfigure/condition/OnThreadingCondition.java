@@ -35,6 +35,28 @@ import org.springframework.util.Assert;
  */
 class OnThreadingCondition extends SpringBootCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OnThreadingCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Threading, Condition, ConditionContext, Environment, AnnotatedTypeMetadata,
+	 * Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OnThreadingCondition - 继承: SpringBootCondition - 实现/混入: 无 - 关联类型:
+	 * Threading, Condition, ConditionContext, Environment, AnnotatedTypeMetadata, Assert
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public ConditionOutcome getMatchOutcome(ConditionContext context, AnnotatedTypeMetadata metadata) {
 		Map<String, @Nullable Object> attributes = metadata

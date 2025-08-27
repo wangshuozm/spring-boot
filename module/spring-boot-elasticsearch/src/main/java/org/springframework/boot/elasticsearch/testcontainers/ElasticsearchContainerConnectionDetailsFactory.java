@@ -50,6 +50,31 @@ import org.springframework.boot.testcontainers.service.connection.Ssl;
 class ElasticsearchContainerConnectionDetailsFactory
 		extends ContainerConnectionDetailsFactory<ElasticsearchContainer, ElasticsearchConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ElasticsearchContainerConnectionDetailsFactory
+	 *
+	 * - 继承: ContainerConnectionDetailsFactory<ElasticsearchContainer
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ElasticsearchConnectionDetails, Protocol, SslBundle, SslStoreBundle,
+	 * ContainerConnectionDetailsFactory, ContainerConnectionSource, ServiceConnection,
+	 * Ssl
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: ElasticsearchContainerConnectionDetailsFactory - 继承:
+	 * ContainerConnectionDetailsFactory < ElasticsearchContainer - 实现 / 混入: 无 - 关联类型:
+	 * ElasticsearchConnectionDetails, Protocol, SslBundle, SslStoreBundle,
+	 * ContainerConnectionDetailsFactory, ContainerConnectionSource, ServiceConnection,
+	 * Ssl - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 / 方法中组合使用导入类型。
+	 */
+
 	private static final int DEFAULT_PORT = 9200;
 
 	@Override

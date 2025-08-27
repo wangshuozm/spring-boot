@@ -44,6 +44,29 @@ import org.springframework.util.Assert;
  */
 public abstract class JsonObjectDeserializer<T> extends com.fasterxml.jackson.databind.JsonDeserializer<T> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: JsonObjectDeserializer
+	 *
+	 * - 继承: JsonDeserializer<T>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonParser, ObjectCodec, TreeNode, DeserializationContext,
+	 * JsonDeserializer, JsonMappingException, JsonNode, NullNode
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: JsonObjectDeserializer - 继承: JsonDeserializer<T> - 实现/混入: 无 - 关联类型:
+	 * JsonParser, ObjectCodec, TreeNode, DeserializationContext, JsonDeserializer,
+	 * JsonMappingException, JsonNode, NullNode - 说明: 该类通过继承/实现与相关类型建立关系，且在成员
+	 * /方法中组合使用导入类型。
+	 */
+
 	@Override
 	public final T deserialize(JsonParser jp, DeserializationContext ctxt) throws IOException {
 		try {

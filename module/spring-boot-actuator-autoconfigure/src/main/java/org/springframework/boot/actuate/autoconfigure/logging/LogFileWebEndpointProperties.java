@@ -32,6 +32,27 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 @ConfigurationProperties("management.endpoint.logfile")
 public class LogFileWebEndpointProperties {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LogFileWebEndpointProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: LogFileWebEndpoint, ConfigurationProperties
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LogFileWebEndpointProperties - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * LogFileWebEndpoint, ConfigurationProperties - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * External Logfile to be accessed. Can be used if the logfile is written by output
 	 * redirect and not by the logging system itself.

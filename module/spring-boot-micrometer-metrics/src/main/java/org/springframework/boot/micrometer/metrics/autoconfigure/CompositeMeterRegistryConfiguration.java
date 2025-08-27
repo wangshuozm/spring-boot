@@ -40,6 +40,31 @@ import org.springframework.context.annotation.Primary;
 @Conditional(MultipleNonPrimaryMeterRegistriesCondition.class)
 class CompositeMeterRegistryConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CompositeMeterRegistryConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Clock, MeterRegistry, CompositeMeterRegistry, ConditionalOnMissingBean,
+	 * ConditionalOnSingleCandidate, NoneNestedConditions,
+	 * MultipleNonPrimaryMeterRegistriesCondition, Bean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CompositeMeterRegistryConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * Clock, MeterRegistry, CompositeMeterRegistry, ConditionalOnMissingBean,
+	 * ConditionalOnSingleCandidate, NoneNestedConditions,
+	 * MultipleNonPrimaryMeterRegistriesCondition, Bean - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@Primary
 	AutoConfiguredCompositeMeterRegistry compositeMeterRegistry(Clock clock, List<MeterRegistry> registries) {

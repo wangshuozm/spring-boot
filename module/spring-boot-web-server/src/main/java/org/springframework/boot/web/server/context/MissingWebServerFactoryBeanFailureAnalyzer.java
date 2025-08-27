@@ -34,6 +34,28 @@ import org.springframework.util.Assert;
 @Order(0)
 class MissingWebServerFactoryBeanFailureAnalyzer extends AbstractFailureAnalyzer<MissingWebServerFactoryBeanException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MissingWebServerFactoryBeanFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<MissingWebServerFactoryBeanException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractFailureAnalyzer, FailureAnalysis, FailureAnalyzer, Order, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MissingWebServerFactoryBeanFailureAnalyzer - 继承:
+	 * AbstractFailureAnalyzer < MissingWebServerFactoryBeanException> - 实现/混入: 无 - 关联类型:
+	 * AbstractFailureAnalyzer, FailureAnalysis, FailureAnalyzer, Order, Assert - 说明:
+	 * 该类通过继承/ 实现与相关类型建立关系， 且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	protected FailureAnalysis analyze(Throwable rootFailure, MissingWebServerFactoryBeanException cause) {
 		Class<?> beanType = cause.getBeanType();

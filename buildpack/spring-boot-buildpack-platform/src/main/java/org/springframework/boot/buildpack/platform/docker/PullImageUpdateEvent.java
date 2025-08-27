@@ -27,6 +27,26 @@ import com.fasterxml.jackson.annotation.JsonCreator;
  */
 public class PullImageUpdateEvent extends ImageProgressUpdateEvent {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: PullImageUpdateEvent
+	 *
+	 * - 继承: ImageProgressUpdateEvent
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: JsonCreator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: PullImageUpdateEvent - 继承: ImageProgressUpdateEvent - 实现/混入: 无 -
+	 * 关联类型: JsonCreator - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@JsonCreator
 	public PullImageUpdateEvent(String id, String status, ProgressDetail progressDetail, String progress) {
 		super(id, status, progressDetail, progress);

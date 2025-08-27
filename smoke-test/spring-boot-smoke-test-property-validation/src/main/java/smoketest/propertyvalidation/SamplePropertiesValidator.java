@@ -24,6 +24,26 @@ import org.springframework.validation.Validator;
 
 public class SamplePropertiesValidator implements Validator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SamplePropertiesValidator
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Validator
+	 *
+	 * - 关联类型: Errors, ValidationUtils, Validator
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SamplePropertiesValidator - 继承: 无 - 实现/混入: Validator - 关联类型: Errors,
+	 * ValidationUtils, Validator - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	final Pattern pattern = Pattern.compile("^(?:[0-9]{1,3}\\.){3}[0-9]{1,3}$");
 
 	@Override

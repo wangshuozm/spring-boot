@@ -29,6 +29,26 @@ import org.springframework.transaction.TransactionStatus;
  */
 class SpringTransaction implements Transaction {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringTransaction
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: Transaction
+	 *
+	 * - 关联类型: TransactionStatus
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringTransaction - 继承: 无 - 实现/混入: Transaction - 关联类型:
+	 * TransactionStatus - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	// Based on the jOOQ-spring-example from https://github.com/jOOQ/jOOQ
 
 	private final TransactionStatus transactionStatus;

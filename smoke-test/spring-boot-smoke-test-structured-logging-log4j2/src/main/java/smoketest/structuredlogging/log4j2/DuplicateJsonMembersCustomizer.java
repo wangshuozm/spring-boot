@@ -23,6 +23,27 @@ import org.springframework.boot.logging.structured.StructuredLoggingJsonMembersC
 
 public class DuplicateJsonMembersCustomizer implements StructuredLoggingJsonMembersCustomizer<Object> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DuplicateJsonMembersCustomizer
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: StructuredLoggingJsonMembersCustomizer<Object>
+	 *
+	 * - 关联类型: Members, StructuredLoggingJsonMembersCustomizer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DuplicateJsonMembersCustomizer - 继承: 无 - 实现/混入:
+	 * StructuredLoggingJsonMembersCustomizer <Object> - 关联类型: Members,
+	 * StructuredLoggingJsonMembersCustomizer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	public void customize(Members<Object> members) {
 		members.add("test").as(Objects::toString);

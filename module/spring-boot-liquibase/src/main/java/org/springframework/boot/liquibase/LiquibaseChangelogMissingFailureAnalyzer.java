@@ -30,6 +30,28 @@ import org.springframework.boot.diagnostics.FailureAnalysis;
  */
 class LiquibaseChangelogMissingFailureAnalyzer extends AbstractFailureAnalyzer<ChangeLogParseException> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: LiquibaseChangelogMissingFailureAnalyzer
+	 *
+	 * - 继承: AbstractFailureAnalyzer<ChangeLogParseException>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractFailureAnalyzer, FailureAnalysis
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: LiquibaseChangelogMissingFailureAnalyzer - 继承:
+	 * AbstractFailureAnalyzer< ChangeLogParseException> - 实现/混入: 无 - 关联类型:
+	 * AbstractFailureAnalyzer, FailureAnalysis - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	private static final String MESSAGE_SUFFIX = " does not exist";
 
 	@Override

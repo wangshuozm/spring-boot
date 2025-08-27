@@ -129,6 +129,30 @@ import org.springframework.web.server.session.WebSessionManager;
 @ImportRuntimeHints(WebResourcesRuntimeHints.class)
 public final class WebFluxAutoConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: WebFluxAutoConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Mono, ListableBeanFactory, ObjectProvider, AutoConfiguration,
+	 * AutoConfigureOrder, EnableAutoConfiguration, ConditionalOnBooleanProperty,
+	 * ConditionalOnClass
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: WebFluxAutoConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型: Mono,
+	 * ListableBeanFactory, ObjectProvider, AutoConfiguration, AutoConfigureOrder,
+	 * EnableAutoConfiguration, ConditionalOnBooleanProperty, ConditionalOnClass - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean
 	@ConditionalOnMissingBean(HiddenHttpMethodFilter.class)
 	@ConditionalOnBooleanProperty("spring.webflux.hiddenmethod.filter.enabled")

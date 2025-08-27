@@ -55,6 +55,30 @@ import static org.assertj.core.api.Assertions.assertThat;
 public class ApplicationContextAssert<C extends ApplicationContext>
 		extends AbstractAssert<ApplicationContextAssert<C>, C> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ApplicationContextAssert
+	 *
+	 * - 继承: ApplicationContext>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeanFactoryUtils, NoSuchBeanDefinitionException,
+	 * ConfigurableListableBeanFactory, ApplicationContextRunner, ApplicationContext,
+	 * ConfigurableApplicationContext, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ApplicationContextAssert - 继承: ApplicationContext> - 实现/混入: 无 -
+	 * 关联类型: BeanFactoryUtils, NoSuchBeanDefinitionException,
+	 * ConfigurableListableBeanFactory, ApplicationContextRunner, ApplicationContext,
+	 * ConfigurableApplicationContext, Assert - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private final @Nullable Throwable startupFailure;
 
 	/**

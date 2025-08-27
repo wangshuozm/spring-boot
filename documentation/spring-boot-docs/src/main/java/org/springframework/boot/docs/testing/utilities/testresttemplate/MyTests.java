@@ -25,6 +25,26 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 class MyTests {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyTests
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: TestRestTemplate, ResponseEntity
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyTests - 继承: 无 - 实现/混入: 无 - 关联类型: TestRestTemplate, ResponseEntity
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final TestRestTemplate template = new TestRestTemplate();
 
 	@Test

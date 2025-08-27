@@ -32,6 +32,30 @@ import org.springframework.boot.zipkin.autoconfigure.ZipkinConnectionDetails;
 class ZipkinDockerComposeConnectionDetailsFactory
 		extends DockerComposeConnectionDetailsFactory<ZipkinConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ZipkinDockerComposeConnectionDetailsFactory
+	 *
+	 * - 继承: DockerComposeConnectionDetailsFactory<ZipkinConnectionDetails>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, ZipkinConnectionDetails
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ZipkinDockerComposeConnectionDetailsFactory - 继承:
+	 * DockerComposeConnectionDetailsFactory < ZipkinConnectionDetails> - 实现/混入: 无 - 关联类型:
+	 * RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource, ZipkinConnectionDetails - 说明: 该类通过继承/ 实现与相关类型建立关系
+	 * ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final int ZIPKIN_PORT = 9411;
 
 	ZipkinDockerComposeConnectionDetailsFactory() {

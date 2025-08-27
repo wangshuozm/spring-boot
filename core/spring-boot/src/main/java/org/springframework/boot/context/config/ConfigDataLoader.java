@@ -45,6 +45,28 @@ import org.springframework.boot.logging.DeferredLogFactory;
  */
 public interface ConfigDataLoader<R extends ConfigDataResource> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ConfigDataLoader
+	 *
+	 * - 继承: ConfigDataResource>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BootstrapContext, BootstrapRegistry, ConfigurableBootstrapContext,
+	 * DeferredLogFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ConfigDataLoader - 继承: ConfigDataResource> - 实现/混入: 无 - 关联类型:
+	 * BootstrapContext, BootstrapRegistry, ConfigurableBootstrapContext,
+	 * DeferredLogFactory - 说明: 该类通过继承/实现与相关类型建立关系， 且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Returns if the specified resource can be loaded by this instance.
 	 * @param context the loader context

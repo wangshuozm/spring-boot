@@ -36,6 +36,28 @@ import org.springframework.transaction.support.AbstractPlatformTransactionManage
 @ConfigurationProperties("spring.transaction")
 public class TransactionProperties implements TransactionManagerCustomizer<AbstractPlatformTransactionManager> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: TransactionProperties
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: TransactionManagerCustomizer<AbstractPlatformTransactionManager>
+	 *
+	 * - 关联类型: ConfigurationProperties, DurationUnit, AbstractPlatformTransactionManager
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: TransactionProperties - 继承: 无 - 实现/混入: TransactionManagerCustomizer
+	 * < AbstractPlatformTransactionManager> - 关联类型: ConfigurationProperties,
+	 * DurationUnit, AbstractPlatformTransactionManager - 说明: 该类通过继承/ 实现与相关类型建立关系 ，且在成员/
+	 * 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Default transaction timeout. If a duration suffix is not specified, seconds will be
 	 * used.

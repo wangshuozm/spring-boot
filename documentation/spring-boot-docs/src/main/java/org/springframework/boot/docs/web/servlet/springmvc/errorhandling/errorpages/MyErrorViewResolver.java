@@ -26,6 +26,27 @@ import org.springframework.web.servlet.ModelAndView;
 
 public class MyErrorViewResolver implements ErrorViewResolver {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MyErrorViewResolver
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: ErrorViewResolver
+	 *
+	 * - 关联类型: ErrorViewResolver, HttpStatus, ModelAndView
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MyErrorViewResolver - 继承: 无 - 实现/混入: ErrorViewResolver - 关联类型:
+	 * ErrorViewResolver, HttpStatus, ModelAndView - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Override
 	public ModelAndView resolveErrorView(HttpServletRequest request, HttpStatus status, Map<String, Object> model) {
 		// Use the request or status to optionally return a ModelAndView

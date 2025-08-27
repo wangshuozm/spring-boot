@@ -37,6 +37,29 @@ import org.springframework.data.elasticsearch.client.elc.ReactiveElasticsearchCl
  */
 public class ElasticsearchReactiveHealthIndicator extends AbstractReactiveHealthIndicator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ElasticsearchReactiveHealthIndicator
+	 *
+	 * - 继承: AbstractReactiveHealthIndicator
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: Mono, AbstractReactiveHealthIndicator, Health, HealthIndicator, Status,
+	 * ReactiveElasticsearchClient
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ElasticsearchReactiveHealthIndicator - 继承:
+	 * AbstractReactiveHealthIndicator - 实现/混入: 无 - 关联类型: Mono,
+	 * AbstractReactiveHealthIndicator, Health, HealthIndicator, Status,
+	 * ReactiveElasticsearchClient - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final ReactiveElasticsearchClient client;
 
 	public ElasticsearchReactiveHealthIndicator(ReactiveElasticsearchClient client) {

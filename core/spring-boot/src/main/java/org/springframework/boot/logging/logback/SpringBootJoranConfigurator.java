@@ -83,6 +83,30 @@ import org.springframework.util.function.ThrowingConsumer;
  */
 class SpringBootJoranConfigurator extends JoranConfigurator {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: SpringBootJoranConfigurator
+	 *
+	 * - 继承: JoranConfigurator
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: FileHandler, Kind, GenerationContext, MemberCategory, SerializationHints,
+	 * TypeReference, BeanFactoryInitializationAotContribution,
+	 * BeanFactoryInitializationCode
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: SpringBootJoranConfigurator - 继承: JoranConfigurator - 实现/混入: 无 -
+	 * 关联类型: FileHandler, Kind, GenerationContext, MemberCategory, SerializationHints,
+	 * TypeReference, BeanFactoryInitializationAotContribution,
+	 * BeanFactoryInitializationCode - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final LoggingInitializationContext initializationContext;
 
 	SpringBootJoranConfigurator(LoggingInitializationContext initializationContext) {

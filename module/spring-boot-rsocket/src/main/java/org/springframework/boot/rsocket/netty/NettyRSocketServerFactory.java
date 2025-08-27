@@ -69,6 +69,29 @@ import org.springframework.util.unit.DataSize;
  */
 public class NettyRSocketServerFactory implements RSocketServerFactory, ConfigurableRSocketServerFactory {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: NettyRSocketServerFactory
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: RSocketServerFactory, ConfigurableRSocketServerFactory
+	 *
+	 * - 关联类型: Mono, Http11SslContextSpec, HttpServer, AbstractProtocolSslContextSpec,
+	 * SslProvider, GenericSslContextSpec, SslContextSpec, TcpServer
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: NettyRSocketServerFactory - 继承: 无 - 实现/混入: RSocketServerFactory,
+	 * ConfigurableRSocketServerFactory - 关联类型: Mono, Http11SslContextSpec, HttpServer,
+	 * AbstractProtocolSslContextSpec, SslProvider, GenericSslContextSpec, SslContextSpec,
+	 * TcpServer - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private int port = 9898;
 
 	private @Nullable DataSize fragmentSize;

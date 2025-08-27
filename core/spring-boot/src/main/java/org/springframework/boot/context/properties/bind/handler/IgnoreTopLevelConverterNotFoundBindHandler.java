@@ -34,6 +34,29 @@ import org.springframework.core.convert.ConverterNotFoundException;
  */
 public class IgnoreTopLevelConverterNotFoundBindHandler extends AbstractBindHandler {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: IgnoreTopLevelConverterNotFoundBindHandler
+	 *
+	 * - 继承: AbstractBindHandler
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: AbstractBindHandler, BindContext, BindHandler, Bindable,
+	 * ConfigurationPropertyName, ConverterNotFoundException
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: IgnoreTopLevelConverterNotFoundBindHandler - 继承: AbstractBindHandler
+	 * - 实现/混入: 无 - 关联类型: AbstractBindHandler, BindContext, BindHandler, Bindable,
+	 * ConfigurationPropertyName, ConverterNotFoundException - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Create a new {@link IgnoreTopLevelConverterNotFoundBindHandler} instance.
 	 */

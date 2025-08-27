@@ -32,6 +32,26 @@ import org.springframework.util.Assert;
 @FunctionalInterface
 public interface ContextConsumer<C extends ApplicationContext> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ContextConsumer
+	 *
+	 * - 继承: ApplicationContext>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ApplicationContext, Assert
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ContextConsumer - 继承: ApplicationContext> - 实现/混入: 无 - 关联类型:
+	 * ApplicationContext, Assert - 说明: 该类通过继承/实现与相关类型建立关系， 且在成员/方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Performs this operation on the supplied {@code context}.
 	 * @param context the application context to consume

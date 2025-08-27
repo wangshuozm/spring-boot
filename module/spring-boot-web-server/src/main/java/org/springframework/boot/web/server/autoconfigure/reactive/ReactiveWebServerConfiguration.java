@@ -51,6 +51,30 @@ import org.springframework.web.server.adapter.ForwardedHeaderTransformer;
 @Import(ReactiveWebServerConfiguration.BeanPostProcessorsRegistrar.class)
 public class ReactiveWebServerConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ReactiveWebServerConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: BeansException, BeanFactory, BeanFactoryAware, ObjectProvider,
+	 * ConfigurableListableBeanFactory, BeanDefinitionRegistry, RootBeanDefinition,
+	 * ConditionalOnMissingBean
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: ReactiveWebServerConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * BeansException, BeanFactory, BeanFactoryAware, ObjectProvider,
+	 * ConfigurableListableBeanFactory, BeanDefinitionRegistry, RootBeanDefinition,
+	 * ConditionalOnMissingBean - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	@Bean
 	public ReactiveWebServerFactoryCustomizer reactiveWebServerFactoryCustomizer(ServerProperties serverProperties,
 			ObjectProvider<SslBundles> sslBundles) {

@@ -37,6 +37,29 @@ import org.springframework.boot.docker.compose.service.connection.DockerComposeC
 class RabbitDockerComposeConnectionDetailsFactory
 		extends DockerComposeConnectionDetailsFactory<RabbitConnectionDetails> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: RabbitDockerComposeConnectionDetailsFactory
+	 *
+	 * - 继承: DockerComposeConnectionDetailsFactory<RabbitConnectionDetails>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: RabbitConnectionDetails, RunningService,
+	 * DockerComposeConnectionDetailsFactory, DockerComposeConnectionSource
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: RabbitDockerComposeConnectionDetailsFactory - 继承:
+	 * DockerComposeConnectionDetailsFactory < RabbitConnectionDetails> - 实现/混入: 无 - 关联类型:
+	 * RabbitConnectionDetails, RunningService, DockerComposeConnectionDetailsFactory,
+	 * DockerComposeConnectionSource - 说明: 该类通过继承/ 实现与相关类型建立关系 ，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	private static final String[] RABBITMQ_CONTAINER_NAMES = { "rabbitmq", "bitnami/rabbitmq" };
 
 	private static final int RABBITMQ_PORT = 5672;

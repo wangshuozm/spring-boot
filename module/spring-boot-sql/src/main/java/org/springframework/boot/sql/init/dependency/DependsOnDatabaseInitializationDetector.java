@@ -30,6 +30,26 @@ import org.springframework.beans.factory.config.ConfigurableListableBeanFactory;
  */
 public interface DependsOnDatabaseInitializationDetector {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: DependsOnDatabaseInitializationDetector
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConfigurableListableBeanFactory
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: DependsOnDatabaseInitializationDetector - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConfigurableListableBeanFactory - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Detect beans defined in the given {@code beanFactory} that depend on database
 	 * initialization. If no beans are detected, an empty set is returned.

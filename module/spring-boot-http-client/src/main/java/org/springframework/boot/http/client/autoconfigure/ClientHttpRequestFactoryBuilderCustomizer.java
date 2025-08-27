@@ -28,6 +28,27 @@ import org.springframework.boot.http.client.ClientHttpRequestFactoryBuilder;
  */
 public interface ClientHttpRequestFactoryBuilderCustomizer<B extends ClientHttpRequestFactoryBuilder<?>> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ClientHttpRequestFactoryBuilderCustomizer
+	 *
+	 * - 继承: ClientHttpRequestFactoryBuilder<?>>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ClientHttpRequestFactoryBuilder
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: ClientHttpRequestFactoryBuilderCustomizer - 继承:
+	 * ClientHttpRequestFactoryBuilder < ? > > - 实现 / 混入: 无 - 关联类型:
+	 * ClientHttpRequestFactoryBuilder - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 / 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Customize the given builder.
 	 * @param builder the builder to customize

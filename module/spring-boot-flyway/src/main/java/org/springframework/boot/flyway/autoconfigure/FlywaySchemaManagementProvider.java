@@ -33,6 +33,27 @@ import org.springframework.boot.jdbc.SchemaManagementProvider;
  */
 class FlywaySchemaManagementProvider implements SchemaManagementProvider {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: FlywaySchemaManagementProvider
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: SchemaManagementProvider
+	 *
+	 * - 关联类型: SchemaManagement, SchemaManagementProvider
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: FlywaySchemaManagementProvider - 继承: 无 - 实现/混入:
+	 * SchemaManagementProvider - 关联类型: SchemaManagement, SchemaManagementProvider - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private final Iterable<Flyway> flywayInstances;
 
 	FlywaySchemaManagementProvider(Iterable<Flyway> flywayInstances) {

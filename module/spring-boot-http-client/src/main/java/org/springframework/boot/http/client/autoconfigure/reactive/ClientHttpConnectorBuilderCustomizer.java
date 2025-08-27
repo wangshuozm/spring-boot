@@ -28,6 +28,27 @@ import org.springframework.boot.http.client.reactive.ClientHttpConnectorBuilder;
  */
 public interface ClientHttpConnectorBuilderCustomizer<B extends ClientHttpConnectorBuilder<?>> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: ClientHttpConnectorBuilderCustomizer
+	 *
+	 * - 继承: ClientHttpConnectorBuilder<?>>
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ClientHttpConnectorBuilder
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释 - 类关系 - 类名: ClientHttpConnectorBuilderCustomizer - 继承:
+	 * ClientHttpConnectorBuilder < ? > > - 实现 / 混入: 无 - 关联类型: ClientHttpConnectorBuilder
+	 * - 说明: 该类通过继承 / 实现与相关类型建立关系 ， 且在成员 / 方法中组合使用导入类型。
+	 */
+
 	/**
 	 * Customize the given builder.
 	 * @param builder the builder to customize

@@ -37,6 +37,31 @@ import org.springframework.web.context.WebApplicationContext;
 @ConditionalOnClass(SecurityMockMvcRequestPostProcessors.class)
 class MockMvcSecurityConfiguration {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: MockMvcSecurityConfiguration
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: 无
+	 *
+	 * - 关联类型: ConditionalOnBean, ConditionalOnClass, Bean, Configuration,
+	 * TestSecurityContextHolder, SecurityMockMvcRequestPostProcessors,
+	 * AbstractSecurityWebApplicationInitializer, RequestPostProcessor
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: MockMvcSecurityConfiguration - 继承: 无 - 实现/混入: 无 - 关联类型:
+	 * ConditionalOnBean, ConditionalOnClass, Bean, Configuration,
+	 * TestSecurityContextHolder, SecurityMockMvcRequestPostProcessors,
+	 * AbstractSecurityWebApplicationInitializer, RequestPostProcessor - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	private static final String DEFAULT_SECURITY_FILTER_NAME = AbstractSecurityWebApplicationInitializer.DEFAULT_FILTER_NAME;
 
 	@Bean
@@ -52,6 +77,31 @@ class MockMvcSecurityConfiguration {
 	 * @see SecurityMockMvcRequestPostProcessors#testSecurityContext
 	 */
 	class SecurityMockMvcBuilderCustomizer implements MockMvcBuilderCustomizer {
+
+		/*
+		 * 中文注释-类关系
+		 *
+		 * - 类名: SecurityMockMvcBuilderCustomizer
+		 *
+		 * - 继承: 无
+		 *
+		 * - 实现/混入: MockMvcBuilderCustomizer
+		 *
+		 * - 关联类型: ConditionalOnBean, ConditionalOnClass, Bean, Configuration,
+		 * TestSecurityContextHolder, SecurityMockMvcRequestPostProcessors,
+		 * AbstractSecurityWebApplicationInitializer, RequestPostProcessor
+		 *
+		 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 *
+		 */
+
+		/*
+		 * 中文注释-类关系 - 类名: SecurityMockMvcBuilderCustomizer - 继承: 无 - 实现/混入:
+		 * MockMvcBuilderCustomizer - 关联类型: ConditionalOnBean, ConditionalOnClass, Bean,
+		 * Configuration, TestSecurityContextHolder, SecurityMockMvcRequestPostProcessors,
+		 * AbstractSecurityWebApplicationInitializer, RequestPostProcessor - 说明:
+		 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+		 */
 
 		@Override
 		public void customize(ConfigurableMockMvcBuilder<?> builder) {

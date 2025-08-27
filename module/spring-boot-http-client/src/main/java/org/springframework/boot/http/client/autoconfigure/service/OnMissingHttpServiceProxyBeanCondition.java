@@ -37,6 +37,31 @@ import org.springframework.core.type.AnnotatedTypeMetadata;
  */
 class OnMissingHttpServiceProxyBeanCondition extends SpringBootCondition implements ConfigurationCondition {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: OnMissingHttpServiceProxyBeanCondition
+	 *
+	 * - 继承: SpringBootCondition
+	 *
+	 * - 实现/混入: ConfigurationCondition
+	 *
+	 * - 关联类型: BeanFactory, HierarchicalBeanFactory, BeanDefinition,
+	 * ConfigurableListableBeanFactory, ConditionMessage, ConditionOutcome,
+	 * ConditionalOnJava, SpringBootCondition
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: OnMissingHttpServiceProxyBeanCondition - 继承: SpringBootCondition -
+	 * 实现/混入: ConfigurationCondition - 关联类型: BeanFactory, HierarchicalBeanFactory,
+	 * BeanDefinition, ConfigurableListableBeanFactory, ConditionMessage,
+	 * ConditionOutcome, ConditionalOnJava, SpringBootCondition - 说明:
+	 * 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 */
+
 	static final String HTTP_SERVICE_GROUP_NAME_ATTRIBUTE = "httpServiceGroupName";
 
 	@Override

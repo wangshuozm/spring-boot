@@ -20,7 +20,14 @@ import org.springframework.kafka.core.KafkaTemplate
 import org.springframework.stereotype.Component
 
 @Component
-class MyBean(private val kafkaTemplate: KafkaTemplate<String, String>) {
+class MyBean(private val kafkaTemplate: KafkaTemplate<String, String>) {    /* 中文注释-类关系
+  - 类名: MyBean
+  - 继承: KafkaTemplate<String, String>)
+  - 实现/混入: 无
+  - 关联类型: KafkaTemplate, Component
+  - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+  */
+
 
 	// @fold:on // ...
 	fun someMethod() {

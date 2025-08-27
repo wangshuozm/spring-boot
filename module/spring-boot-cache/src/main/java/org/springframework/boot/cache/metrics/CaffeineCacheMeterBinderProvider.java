@@ -30,6 +30,27 @@ import org.springframework.cache.caffeine.CaffeineCache;
  */
 public class CaffeineCacheMeterBinderProvider implements CacheMeterBinderProvider<CaffeineCache> {
 
+	/*
+	 * 中文注释-类关系
+	 *
+	 * - 类名: CaffeineCacheMeterBinderProvider
+	 *
+	 * - 继承: 无
+	 *
+	 * - 实现/混入: CacheMeterBinderProvider<CaffeineCache>
+	 *
+	 * - 关联类型: Tag, MeterBinder, CaffeineCacheMetrics, CaffeineCache
+	 *
+	 * - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/方法中组合使用导入类型。
+	 *
+	 */
+
+	/*
+	 * 中文注释-类关系 - 类名: CaffeineCacheMeterBinderProvider - 继承: 无 - 实现/混入:
+	 * CacheMeterBinderProvider< CaffeineCache> - 关联类型: Tag, MeterBinder,
+	 * CaffeineCacheMetrics, CaffeineCache - 说明: 该类通过继承/实现与相关类型建立关系，且在成员/ 方法中组合使用导入类型。
+	 */
+
 	@Override
 	public MeterBinder getMeterBinder(CaffeineCache cache, Iterable<Tag> tags) {
 		return new CaffeineCacheMetrics<>(cache.getNativeCache(), cache.getName(), tags);
